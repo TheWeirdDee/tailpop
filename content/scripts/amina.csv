@@ -16,10 +16,10 @@ line,start,end,speaker,text
 15,00:00:59.100,00:01:02.400,narrator,Now Amina sends an SMS after every call.
 16,00:01:02.800,00:01:07.300,narrator,"The SMS shows the name, the number of bags and the price."
 17,00:01:07.700,00:01:12.400,narrator,The customer must reply yes before anything leaves the shop.
-18,00:01:12.800,00:01:17.100,narrator,"Most people pay by bank transfer, and some use the POS."
-19,00:01:17.500,00:01:20.500,narrator,Every customer leaves with a receipt.
-20,00:01:20.900,00:01:24.500,narrator,"In the first month, Amina recorded 240 sales."
-21,00:01:24.900,00:01:27.600,narrator,She did not lose a single order.
-22,00:01:28.000,00:01:31.500,narrator,"In June, she opened a second shop in Ibadan."
-23,00:01:31.900,00:01:35.000,narrator,Her advice to other traders is simple.
-24,00:01:35.400,00:01:39.600,narrator,"Say the number, write the number, and check it again."
+18,00:01:12.800,00:01:17.700,narrator,"Most people pay by USSD or bank transfer, and some use the POS."
+19,00:01:18.100,00:01:22.800,narrator,"She never asks for a PIN, and every customer gets a receipt."
+20,00:01:23.200,00:01:26.800,narrator,"In the first month, Amina recorded 240 sales."
+21,00:01:27.200,00:01:29.900,narrator,She did not lose a single order.
+22,00:01:30.300,00:01:33.800,narrator,"In June, she opened a second shop in Ibadan."
+23,00:01:34.200,00:01:37.300,narrator,Her advice to other traders is simple.
+24,00:01:37.700,00:01:41.900,narrator,"Say the number, write the number, and check it again."
