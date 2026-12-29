@@ -7,9 +7,9 @@ export const seconds = (ms: number) => `${(ms / 1000).toFixed(1)} s`;
 
 export const copy = {
   site: {
-    name: "Twopop",
+    name: "Tailpop",
     description:
-      "Twopop listens to every dubbed line against the approved script and re-records the ones that came out wrong.",
+      "Tailpop listens to every dubbed line against the approved script and re-records the ones that came out wrong.",
   },
 
   states: {
@@ -56,7 +56,7 @@ export const copy = {
     hero: {
       label: "Dubbing that checks itself",
       claim: "It listens to every line it records.",
-      line: "Twopop voices your script in each language, hears every take back against the approved English, and re-records the ones that came out wrong.",
+      line: "Tailpop voices your script in each language, hears every take back against the approved English, and re-records the ones that came out wrong.",
       openRun: "Open a finished run",
       tryOne: "Try one sentence",
       noSignUp: "No sign-up.",
@@ -183,7 +183,7 @@ export const copy = {
       overlap: (a: number, b: number, ms: number) =>
         `Lines ${a} and ${b} overlap by ${seconds(ms)}.`,
       shortSlot: (line: number, ms: number) =>
-        `Line ${line} has a ${seconds(ms)} slot. The shortest slot Twopop voices is 1.0 s.`,
+        `Line ${line} has a ${seconds(ms)} slot. The shortest slot Tailpop voices is 1.0 s.`,
     },
     dictionaryLoaded: (entries: number, runs: number) =>
       `${plural(entries, "entry", "entries")} from ${plural(runs, "earlier run")}.`,
@@ -193,7 +193,7 @@ export const copy = {
     rights: {
       question: "Who wrote this script, or what licence is it under?",
       tick: "I wrote this or have the right to use it.",
-      blocked: "Twopop only voices scripts you have the right to use.",
+      blocked: "Tailpop only voices scripts you have the right to use.",
     },
     secondListener: { onProblem: "When the first hears a problem", always: "On every line" },
     start: "Start the run",
