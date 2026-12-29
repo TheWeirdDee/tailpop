@@ -1,0 +1,14 @@
+internal/
+gate/
+tests/
+.git
+.env*
+node_modules
+data/raw/
+docs/
+PRD-twopop.md
+start-twopop.txt
+Twopop_Master_Build_Prompt.md
+CLAUDE.md
+AGENTS.md
+.claude/
