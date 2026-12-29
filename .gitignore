@@ -1,0 +1,29 @@
+# private
+internal/
+gate/
+PRD-twopop.md
+start-twopop.txt
+Twopop_Master_Build_Prompt.md
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# build and tooling
+node_modules/
+.next/
+.vercel/
+.workflow-data/
+.swc/
+dist/
+coverage/
+next-env.d.ts
+*.tsbuildinfo
+*.log
+data/raw/
+
+# assistant files
+CLAUDE.md
+AGENTS.md
+.claude/
