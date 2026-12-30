@@ -5,7 +5,7 @@
  * npm run smoke -- --take            also records one real sentence, which uses the free allowance and one visitor run
  * npm run smoke -- --at http://...   another address
  */
-import { execFileSync } from "node:child_process";
+import { readFileSync } from "node:fs";
 import { site } from "@/config/site";
 
 const args = process.argv.slice(2);
@@ -17,7 +17,7 @@ const check = (name: string, ok: boolean, detail = "") => {
   process.stdout.write(`${ok ? "ok  " : "FAIL"} ${name}${detail ? `: ${detail}` : ""}\n`);
 };
 const ask = (path: string, body?: unknown) =>
-  fetch(`${base}${path}`, body === undefined ? {} : { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+  fetch(new URL(path, base), body === undefined ? {} : { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
 
 for (const path of ["/", "/runs", "/try", "/languages", "/evidence", "/docs", "/dictionary", "/tools", "/guardrails", "/records", "/new", "/llms.txt", `/runs/${run}`, `/runs/${run}/trace`, `/runs/${run}/qc?lang=yo`, `/runs/${run}/lines/3?lang=yo`]) {
   const r = await ask(path);
@@ -25,7 +25,8 @@ for (const path of ["/", "/runs", "/try", "/languages", "/evidence", "/docs", "/
 }
 
 const home = await (await ask("/")).text();
-const head = execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim();
+const ref = readFileSync(".git/HEAD", "utf8").trim();
+const head = ref.startsWith("ref: ") ? readFileSync(`.git/${ref.slice(5)}`, "utf8").trim() : ref;
 const built = home.match(/\/commit\/([0-9a-f]{40})/)?.[1];
 check("the site was built from this commit", built === head, `${built?.slice(0, 7) ?? "not stated"}, here ${head.slice(0, 7)}`);
 
@@ -50,8 +51,9 @@ for (const [name, path, body, status] of shut) {
 
 if (args.includes("--take")) {
   const reply = await ask("/api/try", { text: "One bag of rice costs 48,500 naira.", language: "fr", slotMs: 6000 });
-  const { id, error } = (await reply.json()) as { id?: string; error?: string };
-  check("a live sentence starts", reply.status === 201, id ?? error);
+  const { id: given = "", error } = (await reply.json()) as { id?: string; error?: string };
+  const id = /^run_[0-9a-f]{20}$/.test(given) ? encodeURIComponent(given) : null;
+  check("a live sentence starts", reply.status === 201 && id !== null, id ?? error);
   if (id) {
     const events = await (await ask(`/api/runs/${id}/events`)).text();
     const states = [...events.matchAll(/"state":"([\w-]+)"/g)].map((m) => m[1]);

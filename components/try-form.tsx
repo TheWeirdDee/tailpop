@@ -62,7 +62,7 @@ export function TryForm({ languages, chips, busy }: { languages: { code: string;
       </label>
       <p className="hint">{say.privacy}</p>
       <div className="flex flex-wrap items-center gap-4">
-        <button className="btn btn-go" disabled={sending || busy}>{sending || busy ? say.working : say.run}</button>
+        <button type="submit" className="btn btn-go" disabled={sending || busy}>{sending || busy ? say.working : say.run}</button>
         <p role="alert" className="error">{error}</p>
       </div>
     </form>

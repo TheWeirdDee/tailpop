@@ -44,7 +44,7 @@ export function ReviewForm({ token, items, language }: { token: string; items: R
           <input className="input" required minLength={2} maxLength={80} autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} />
           <span className="hint font-normal!">{say.nameHint}</span>
         </label>
-        <button className="btn btn-go justify-self-start">{say.begin}</button>
+        <button type="submit" className="btn btn-go justify-self-start">{say.begin}</button>
       </form>
     );
   if (!item) return <p className="font-display text-3xl" role="status">{say.done(items.length, wrong)}</p>;

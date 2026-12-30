@@ -26,7 +26,7 @@ type Cell = ReactNode;
 /** Columns named in `num` hold figures and line up on the right. */
 export function Table({ head, rows, num = [], label }: { head: readonly string[]; rows: Cell[][]; num?: number[]; label: string }) {
   return (
-    <div className="table-wrap" role="region" aria-label={label} tabIndex={0}>
+    <div className="table-wrap" role="region" aria-label={label} tabIndex={0}>{/* NOSONAR: Safari only lets the keyboard scroll a box that can take focus. */}
       <table>
         <thead>
           <tr>{head.map((h, i) => <th key={i} scope="col" className={num.includes(i) ? "num" : undefined}>{h}</th>)}</tr>

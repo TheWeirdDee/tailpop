@@ -14,7 +14,9 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
+      # Install scripts are off, except for the three packages that need theirs.
+      - run: npm ci --ignore-scripts
+      - run: npm rebuild ffmpeg-static esbuild @embedded-postgres/linux-x64
       - run: npm run typecheck
       - run: npm test
       - run: npm run test:integration

@@ -31,7 +31,7 @@ export default async function Tools({ searchParams }: { searchParams: Promise<{ 
               <select className="input" name={name} defaultValue={query[name] ?? ""}><option value="">{say.all}</option>{options.map(([v, t]) => <option key={v} value={v}>{t}</option>)}</select>
             </label>
           ))}
-          <button className="btn">{copy.trace.filter}</button>
+          <button type="submit" className="btn">{copy.trace.filter}</button>
         </form>
         {rows.length === 0 ? <Notice>{say.empty}</Notice> : (
           <Table

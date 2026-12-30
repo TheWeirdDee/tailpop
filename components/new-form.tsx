@@ -155,7 +155,7 @@ export function NewRun({ owner, loaded, choices, notOffered, capUsd }: Props) {
         {script && script.lines.length > 0 && (
           <>
             <p>{say.read(script.lines.length, seconds(script.lines.at(-1)?.endMs ?? 0))} {choices.map((c) => ({ c, n: script.lines.filter((l) => l.supplied[c.code]).length })).filter((x) => x.n).map(({ c, n }) => <span key={c.code}>{`${say.supplied(n, c.name)} `}</span>)}</p>
-            <ol className="max-h-64 overflow-auto border border-soft bg-s1" tabIndex={0} aria-label={say.steps.script}>
+            <ol className="max-h-64 overflow-auto border border-soft bg-s1" tabIndex={0} aria-label={say.steps.script}>{/* NOSONAR: Safari only lets the keyboard scroll a box that can take focus. */}
               {script.lines.map((l) => <li key={l.line} className="grid grid-cols-[3rem_6rem_1fr] gap-2 border-b border-soft px-3 py-2 text-[15px]"><span className="mono">{l.line}</span><span className="mono hint">{clock(l.startMs)}</span>{l.text}</li>)}
             </ol>
           </>
@@ -220,7 +220,7 @@ export function NewRun({ owner, loaded, choices, notOffered, capUsd }: Props) {
         </fieldset>
         <p className="hint">{`${say.privacy} ${say.keptPrivate} ${say.publicAudio}`}</p>
         <div className="flex flex-wrap items-center gap-4">
-          <button className="btn btn-go" disabled={!ready || Boolean(phase)}>{phase || say.start}</button>
+          <button type="submit" className="btn btn-go" disabled={!ready || Boolean(phase)}>{phase || say.start}</button>
           {!owner && <span className="hint">{say.needsKey}</span>}
           {error && <p role="alert" className="error">{error}</p>}
         </div>

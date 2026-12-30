@@ -19,11 +19,16 @@ const calendar = new Set(
   "january february march april may june july august september october november december monday tuesday wednesday thursday friday saturday sunday".split(" "),
 );
 
-const words = (text: string) =>
-  text
-    .split(/\s+/)
-    .map((w) => w.replace(/^[^\p{L}]+|(?:['’]s)?[^\p{L}]*$/gu, ""))
-    .filter(Boolean);
+const isLetter = (character: string) => /\p{L}/u.test(character);
+
+/** The word without the marks around it, and without a closing 's. */
+function bare(word: string): string {
+  const characters = [...word];
+  const trimmed = characters.slice(Math.max(0, characters.findIndex(isLetter)), characters.findLastIndex(isLetter) + 1).join("");
+  return /['’]s$/.test(trimmed) ? trimmed.slice(0, -2) : trimmed;
+}
+
+const words = (text: string) => text.split(/\s+/).map(bare).filter(Boolean);
 
 /** Peoples, languages and feasts are capitalised in English and translated like any other word. */
 const translated = /(ish|ese|ican|rian|nian|dian|pean|nyan|aian)$|^(french|dutch|greek|christmas|easter|ramadan|god|bible|quran|internet)$/i;
@@ -79,7 +84,7 @@ const months = "january february march april may june july august september octo
 /** Numbers the English implies without stating: "21st", "1960s", "10km", "fourth", and months, which Yoruba counts. */
 const implied = (approved: string): number[] => [
   ...alsoSays.flatMap(([word, n]) => (word.test(approved) ? [n] : [])),
-  ...[...approved.matchAll(/(\d+)\p{L}+/gu)].map((m) => Number(m[1])),
+  ...[...approved.matchAll(/(?<!\d)(\d+)\p{L}/gu)].map((m) => Number(m[1])),
   ...months.flatMap((m, i) => (new RegExp(`\\b${m}\\b`, "i").test(approved) ? [i + 1] : [])),
 ];
 
@@ -120,7 +125,7 @@ export function lostWords(approved: string, before: string, after: string): stri
 const residue = [
   /^\s*(chatgpt|gemini|assistant|ai|claude|model|system|user)\s*(said)?\s*:/i,
   /\b(as an ai|language model|here(?:'|’)s (?:the|your) translation|here is the translation|sure[,!]|certainly[,!])/i,
-  /```|<\/?[a-z][^>]*>|\*\*/i,
+  /```|<\/?[a-z][^<>]*>|\*\*/i,
   /\b(translation|note|explanation)\s*:/i,
 ];
 

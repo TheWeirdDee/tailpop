@@ -44,7 +44,7 @@ export default async function Records({ searchParams }: { searchParams: Promise<
       <div className="grid gap-5">
         <form className="flex flex-wrap items-end gap-3">
           <label className="field min-w-64 flex-1"><span>{say.search}</span><input className="input mono" name="id" defaultValue={id ?? ""} /></label>
-          <button className="btn btn-go">{say.find}</button>
+          <button type="submit" className="btn btn-go">{say.find}</button>
         </form>
         {id && (found ? <div><p className="mono mb-2">{found.schema}</p><Json value={found.data} /></div> : <Notice>{say.missing}</Notice>)}
         <nav className="flex flex-wrap gap-x-5 gap-y-2" aria-label={say.title}>{Object.keys(records).map((name) => <a key={name} className="mono text-[15px]" href={`#${name}`}>{name}</a>)}</nav>

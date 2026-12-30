@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 /** Draws the small set of blocks the docs use. */
 export function Prose({ text }: { text: string }) {
   const parts = text.split(/(```[\s\S]*?```)/).flatMap((part): ReactNode[] => {
-    if (part.startsWith("```")) return [<pre key={part} tabIndex={0} className="mono overflow-x-auto border border-soft bg-s1 p-4 text-sm">{part.slice(3, -3).trim()}</pre>];
+    if (part.startsWith("```")) return [<pre key={part} tabIndex={0} className="mono overflow-x-auto border border-soft bg-s1 p-4 text-sm">{part.slice(3, -3).trim()}</pre>]; // NOSONAR: Safari only lets the keyboard scroll a box that can take focus.
     return part.split(/\n{2,}/).filter((b) => b.trim()).flatMap((block) => {
       const rows = block.trim().split("\n");
       const heading = rows[0]?.startsWith("## ") ? rows.shift()?.slice(3) : null;

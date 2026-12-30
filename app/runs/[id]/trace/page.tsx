@@ -138,7 +138,7 @@ export default async function Trace({ params, searchParams }: Props) {
             </select>
           </label>
           <label className="field w-32"><span>{say.line}</span><input className="input" name="line" inputMode="numeric" defaultValue={line ?? ""} placeholder={copy.tools.all} /></label>
-          <button className="btn">{say.filter}</button>
+          <button type="submit" className="btn">{say.filter}</button>
         </form>
         <Tabs label={say.title} items={tabs.map((t) => ({ href: link({ tab: t }), text: say.tabs[t], on: t === tab }))} />
         {tab === "memory" && run.tracks.some((t) => t.ratesAfter.length) && (
