@@ -58,7 +58,10 @@ Add a column named ${languages.map((l) => `text_${l.code}`).join(", ")}. Tailpop
 - More than ${policy.script.maxLines} lines, or a file over 1 MB.
 - The same line number twice.
 
-Each problem names its line, so you can fix the file and upload it again.`,
+Each problem names its line, so you can fix the file and upload it again.
+
+## Where it goes
+The file itself isn't stored. Its lines are saved in your workspace, and only your edit link and your reviewer links open them. The audio made from them is different: each recording has a long, unguessable address that anyone who has it can play.`,
   },
   {
     slug: "dictionary-format",
@@ -125,7 +128,7 @@ A language is offered when a voice can speak it and two listeners from two provi
 ${notOffered.map((l) => `- ${l.name}. ${l.reason}`).join("\n")}
 
 ## Labels
-- Human-checked means named people have listened to its lines. The label says who and how many.
+- Human-checked means people have listened to its lines. The label says who and how many. They type their own names, and Tailpop doesn't verify them.
 - Machine-only means no one has reviewed it yet.
 
 ## Checks that are off
@@ -186,7 +189,9 @@ A line that hasn't passed is silent in the track and left out of the SRT. The QC
 
 They give their name and hear one line at a time. For each they press Right, Wrong or Not sure, and can say what was wrong.
 
-The link works for 14 days and opens one language of one run. The reviewer's name is shown next to that language.`,
+The link works for 14 days and opens one language of one run. The reviewer's name is shown next to that language.
+
+Tailpop doesn't verify who a reviewer is or that they speak the language. Anyone with the link can answer under any name, so send it only to someone you know. An answer from one link never replaces an answer from another.`,
   },
   {
     slug: "running-it-yourself",
@@ -201,6 +206,7 @@ npm run db:migrate
 npm run workspace
 npm run dev
 npm test
+npm run test:integration
 ${fence}
 
 The workspace command prints the id to put in TAILPOP_PUBLIC_WORKSPACE, and your edit link.

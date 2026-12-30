@@ -26,9 +26,9 @@ export function route<C>(work: (request: Request, context: C) => Promise<Respons
   };
 }
 
-export async function body<T>(request: Request, schema: z.ZodType<T>): Promise<T> {
+export async function body<T>(request: Request, schema: z.ZodType<T>, maxChars = 20_000): Promise<T> {
   const text = await request.text();
-  if (text.length > 20_000) throw new z.ZodError([]);
+  if (text.length > maxChars) throw new z.ZodError([]);
   let value: unknown = null;
   try {
     value = JSON.parse(text);

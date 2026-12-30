@@ -115,7 +115,7 @@ export default async function Evidence() {
           </details>
         </Section>
       )}
-      <Section title={say.people}>
+      <Section title={say.people} note={say.peopleNote}>
         {judged.length === 0 ? <p className="text-ink2">{say.peopleNone}</p> : (
           <>
             <Table label={say.people} head={say.peopleColumns} num={[1, 2, 3, 4]} rows={judged.map(({ l, own }) => [l.name, own.length, own.filter((r) => r.answer === "right").length, own.filter((r) => r.answer === "wrong").length, own.filter((r) => r.answer === "not-sure").length])} />

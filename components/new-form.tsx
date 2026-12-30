@@ -1,6 +1,5 @@
 "use client";
 
-import { upload } from "@vercel/blob/client";
 import { useRouter } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { policy } from "@/config/policy";
@@ -101,8 +100,8 @@ const Pick = ({ id, accept, onFile, label, name }: { id: string; accept: string;
 
 export function NewRun({ owner, loaded, choices, notOffered, capUsd }: Props) {
   const router = useRouter();
-  const [script, setScript] = useState<(Parsed & { file: File }) | null>(null);
-  const [words, setWords] = useState<{ file: File; count: number; problems: Parsed["problems"] } | null>(null);
+  const [script, setScript] = useState<(Parsed & { name: string; text: string }) | null>(null);
+  const [words, setWords] = useState<{ name: string; text: string; count: number; problems: Parsed["problems"] } | null>(null);
   const [title, setTitle] = useState("");
   const [picked, setPicked] = useState<string[]>([choices[0]?.code ?? ""]);
   const [numbers, setNumbers] = useState<Record<string, NumberStyle>>(Object.fromEntries(choices.map((c) => [c.code, c.numbers])));
@@ -114,35 +113,24 @@ export function NewRun({ owner, loaded, choices, notOffered, capUsd }: Props) {
 
   const cleared = rights.confirmed && rights.statement.trim().length >= 3;
   const ready = owner && script && script.problems.length === 0 && cleared && title.trim() && picked.length > 0 && !words?.problems.length;
-  const put = (file: File) => {
-    const kind = file.name.toLowerCase().endsWith(".srt") ? "srt" : "csv";
-    const name = file.name.replace(/\.[^.]*$/, "").replace(/[^\w-]+/g, "-").slice(0, 60) || "script";
-    return upload(`scripts/${name}.${kind}`, file, { access: "public", handleUploadUrl: "/api/blob/upload", contentType: kind === "srt" ? "application/x-subrip" : "text/csv" });
-  };
   const go = async () => {
     if (!script || !ready) return;
     setError("");
-    setPhase(say.uploading);
-    try {
-      const [main, dictionary] = await Promise.all([put(script.file), words ? put(words.file) : null]);
-      setPhase(say.starting);
-      const reply = await send("/api/runs", {
-        title: title.trim(),
-        scriptUrl: main.url,
-        dictionaryUrl: dictionary?.url ?? null,
-        languages: picked,
-        numbers: Object.fromEntries(picked.map((c) => [c, numbers[c]])),
-        firstVoice: Object.fromEntries(picked.flatMap((c) => (voices[c] ? [[c, voices[c]]] : []))),
-        rights: { ...rights, url: rights.url.trim() || null },
-        takeLimit: limits.takes,
-        capUsd: limits.cap,
-        secondListener: limits.second,
-      });
-      if (reply.ok) return router.push(`/runs/${String(reply.data.id)}`);
-      setError(reply.error);
-    } catch {
-      setError(copy.errors.unexpected);
-    }
+    setPhase(say.starting);
+    const reply = await send("/api/runs", {
+      title: title.trim(),
+      script: script.text,
+      dictionary: words?.text ?? null,
+      languages: picked,
+      numbers: Object.fromEntries(picked.map((c) => [c, numbers[c]])),
+      firstVoice: Object.fromEntries(picked.flatMap((c) => (voices[c] ? [[c, voices[c]]] : []))),
+      rights: { ...rights, url: rights.url.trim() || null },
+      takeLimit: limits.takes,
+      capUsd: limits.cap,
+      secondListener: limits.second,
+    });
+    if (reply.ok) return router.push(`/runs/${String(reply.data.id)}`);
+    setError(reply.error);
     setPhase("");
   };
 
@@ -157,9 +145,9 @@ export function NewRun({ owner, loaded, choices, notOffered, capUsd }: Props) {
       <Step n={1} title={say.steps.script}>
         <p className="hint">{say.scriptHint}</p>
         <Pick
-          id="script" accept=".srt,.csv" label={say.steps.script} name={script?.file.name ?? ""}
+          id="script" accept=".srt,.csv" label={say.steps.script} name={script?.name ?? ""}
           onFile={(file) => void file.text().then((t) => {
-            setScript({ ...parseScript(t), file });
+            setScript({ ...parseScript(t), name: file.name, text: t });
             setTitle((now) => now || file.name.replace(/\.[^.]*$/, ""));
           })}
         />
@@ -177,7 +165,7 @@ export function NewRun({ owner, loaded, choices, notOffered, capUsd }: Props) {
       <Step n={2} title={say.steps.dictionary}>
         {loaded.entries > 0 && <p>{say.dictionaryLoaded(loaded.entries, loaded.runs)}</p>}
         <p className="hint">{say.dictionaryHint}</p>
-        <Pick id="dictionary" accept=".csv" label={say.steps.dictionary} name={words?.file.name ?? ""} onFile={(file) => void file.text().then((t) => { const p = parseDictionary(t); setWords({ file, count: p.entries.length, problems: p.problems }); })} />
+        <Pick id="dictionary" accept=".csv" label={say.steps.dictionary} name={words?.name ?? ""} onFile={(file) => void file.text().then((t) => { const p = parseDictionary(t); setWords({ name: file.name, text: t, count: p.entries.length, problems: p.problems }); })} />
         {words && (words.problems.length ? <ul className="error" role="alert">{words.problems.slice(0, 8).map((p, i) => <li key={i}>{p.message}</li>)}</ul> : <p>{say.entries(words.count)}</p>)}
       </Step>
       <Step n={3} title={say.steps.languages}>
@@ -230,7 +218,7 @@ export function NewRun({ owner, loaded, choices, notOffered, capUsd }: Props) {
             <label key={value} className="flex min-h-11 items-center gap-3"><input type="radio" name="second" checked={limits.second === value} onChange={() => setLimits({ ...limits, second: value })} />{text}</label>
           ))}
         </fieldset>
-        <p className="hint">{`${say.privacy} ${say.publicAudio}`}</p>
+        <p className="hint">{`${say.privacy} ${say.keptPrivate} ${say.publicAudio}`}</p>
         <div className="flex flex-wrap items-center gap-4">
           <button className="btn btn-go" disabled={!ready || Boolean(phase)}>{phase || say.start}</button>
           {!owner && <span className="hint">{say.needsKey}</span>}

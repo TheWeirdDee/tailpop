@@ -17,14 +17,18 @@ const Input = z.object({
   reviewer: z.string().trim().min(2).max(80),
 });
 
-/** Answering a line again replaces that person's earlier answer. */
+/**
+ * Answering a line again on the same link replaces the earlier answer under that name.
+ * Names aren't verified, so an answer from another link is kept apart and can't overwrite it.
+ */
 export const POST = route<{ params: Promise<{ token: string }> }>(async (request, { params }) => {
   const input = await body(request, Input);
-  const found = await openReview((await params).token);
+  const { token } = await params;
+  const found = await openReview(token);
   if (!found) return refuse(copy.review.invalid, 404);
   const kept = found.lines.find((l) => l.n === input.line);
   if (!kept?.kept) return refuse(copy.errors.input);
-  const place = `${found.runId}:${found.language}:${input.line}:${input.reviewer.toLowerCase()}`;
+  const place = `${hash(token)}:${found.runId}:${found.language}:${input.line}:${input.reviewer.toLowerCase()}`;
   const row = Review.parse({
     ...input,
     wrongAbout: input.answer === "wrong" ? input.wrongAbout : [],

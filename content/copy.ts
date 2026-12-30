@@ -41,7 +41,7 @@ export const copy = {
 
   languageLabels: {
     human: "Human-checked",
-    humanBy: (names: readonly string[], lines: number) => `Human-checked by ${list(names)}, ${plural(lines, "line")}`,
+    humanBy: (names: readonly string[], lines: number) => `Human-checked by ${list(names)}, ${plural(lines, "line")}. Name not verified`,
     machine: "Machine-only",
     notOffered: "Not offered",
   },
@@ -93,6 +93,7 @@ export const copy = {
     project: "Project",
     source: "Source code",
     llms: "Text for language models",
+    version: (commit: string) => `Built from ${commit}`,
   },
 
   player: {
@@ -361,9 +362,9 @@ export const copy = {
     copyLink: "Copy the link",
     copied: "Copied",
     open: "Workspace open.",
-    uploading: "Uploading the script",
     starting: "Starting the run",
     privacy: "Your script is sent to Google, Spitch and ElevenLabs. Google may use it to improve its products, so don't upload anything secret.",
+    keptPrivate: "Only your edit link and the reviewer links you make open its lines.",
     publicAudio: "Audio files get long, unguessable addresses. Anyone you give an address to can play it.",
     script: {
       endsBeforeStart: (line: number) => `Line ${line} ends before it starts.`,
@@ -390,6 +391,7 @@ export const copy = {
     },
     secondListener: { onProblem: "When the first hears a problem", always: "On every line" },
     start: "Start the run",
+    workspacesFull: "No more workspaces can be made today. Try one sentence, or open a finished run.",
     badKey: "That edit link doesn't open a workspace.",
     needsKey:
       "Starting a full run needs a workspace key. Try one sentence, or open the finished run.",
@@ -542,7 +544,7 @@ export const copy = {
   review: {
     title: "Review",
     name: "Your name",
-    nameHint: "Your name is shown next to the language you checked.",
+    nameHint: "Your name is shown next to the language you checked. Tailpop shows it as you type it and doesn't verify it.",
     begin: "Start listening",
     ask: "Does the recording say what the English says?",
     about: "What is wrong?",
@@ -551,7 +553,7 @@ export const copy = {
     send: "Next line",
     invalid: "This review link has expired or was never made.",
     makeLink: "Make a review link",
-    linkReady: "Send this link to someone who speaks the language. It works for 14 days.",
+    linkReady: "Send this link only to someone who speaks the language. Anyone who has it can answer under any name. It works for 14 days.",
     right: "Right",
     wrong: "Wrong",
     notSure: "Not sure",
@@ -586,6 +588,7 @@ export const copy = {
     plantedColumns: ["Language", "Fault", "Caught", "Tested"],
     people: "People against the machine",
     peopleColumns: ["Language", "Heard", "Right", "Wrong", "Not sure"],
+    peopleNote: "Reviewers type their own names. Tailpop doesn't verify who they are or that they speak the language.",
     peopleNone: "No one has reviewed a full run yet.",
     memory: "Memory",
     memoryNone: "Shown once the same script has run twice.",
