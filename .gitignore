@@ -15,6 +15,7 @@ node_modules/
 .next/
 .vercel/
 .workflow-data/
+.workflow-vitest/
 .swc/
 dist/
 coverage/
