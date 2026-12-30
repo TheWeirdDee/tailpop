@@ -18,7 +18,7 @@ On 30 Dec 2026 it finished four full runs in Yoruba, French and Hausa: 141 lines
 
 ## Try it in 60 seconds, no sign-up
 
-1. Open [tailpop.vercel.app](https://tailpop.vercel.app). Play the rejected take, then the kept one.
+1. Open [tailpop.vercel.app](https://tailpop.vercel.app). Play the voice that got the year wrong, then the one that got it right.
 2. Press **Open a finished run**. Open a line marked *Passed on retake* and read why its first take was refused.
 3. Press **Try one sentence**. Pick an example, drag the slot short, press **Run it** and watch the steps.
 4. Press **See the trace for this run** and open the five tabs.
@@ -183,7 +183,7 @@ The two Yoruba runs reused 31 and 34 recordings from earlier runs of the same te
 
 **A mistake nobody planted.** Given "2011" in digits, `eleven_v4` said a different number in Yoruba. Both listeners heard it. Divine Dilibe, who speaks Yoruba, confirmed it on 29 Dec 2026, and confirmed that two takes with the year in words are right. All three are on the page.
 
-**Memory.** In the first Yoruba run, two lines were retaken because the voice blurred "Wangari". The respelling that fixed it was saved. In the second run both lines passed on the first take, and retakes fell from 7 to 5. Line 3 said exactly what the first run had kept, so that recording was reused. Line 7 used the saved respelling too.
+**Memory.** In the first Yoruba run, two lines were retaken because the voice blurred "Wangari". Divine Dilibe listened on 30 Dec 2026 and confirmed that both rejected takes say the name badly and both kept takes say it right. The difference is small, most of all on line 7. The respelling that fixed it was saved. In the second run both lines passed on the first take, and retakes fell from 7 to 5. Line 3 said exactly what the first run had kept, so that recording was reused. Line 7 used the saved respelling too.
 
 **What it got wrong.** In the Hausa run the translator added a number the script didn't have on lines 9, 15 and 16, and the takes were kept. On line 14 the listener heard "Logozi" for Ngozi, and that was kept too, because a name opening a sentence wasn't checked. Both are now refused ([lib/checks/expect.ts](lib/checks/expect.ts)). Every saved transcript of the four runs was put through the newer checks, and line 14 was the only verdict that changed. The runs stay public as they were.
 
@@ -225,6 +225,7 @@ The first commit is dated 29 Dec 2026. Nothing here existed before the event.
 - All three languages are Machine-only. One Yoruba speaker has confirmed a few test clips, not a full run. No Hausa or French speaker has heard anything.
 - Nobody outside the project has tested it yet.
 - The dropped-words check is off for Hausa. It failed 1 of 5 good takes. Of the 17 Hausa lines that passed, 8 had no number, name or fixed term, so only their timing and audio were judged. A Hausa take with under 40% of its words is now refused.
+- Some rejected takes sound nearly right. The rejected take of Yoruba line 3 was judged wrong by a Yoruba speaker on one listen and acceptable on another. Most rejections are for length, not for words.
 - One short missing word, such as "not", can pass, because up to 20% of the words may go unheard.
 - A take approved by a person can run over the start of the next line.
 - Anyone can make a workspace, and all full runs share one daily limit, so a busy day can stop new ones.
