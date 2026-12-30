@@ -16,6 +16,7 @@ export const policy = {
   trySlotMs: { min: 2000, max: 15_000, default: 6000 },
 
   visitor: { takesPerHour: 5, running: 3, dayCapUsd: 0.06 },
+  workspacesPerDay: 100,
   runCapUsd: 0.5,
   dayCapUsd: 0.6,
   linesAtOnce: 3,

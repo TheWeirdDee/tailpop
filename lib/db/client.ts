@@ -1,5 +1,6 @@
 import { neon } from "@neondatabase/serverless";
 import { drizzle, type NeonHttpDatabase } from "drizzle-orm/neon-http";
+import { sql } from "drizzle-orm";
 import * as schema from "./schema";
 
 let open: NeonHttpDatabase<typeof schema> | null = null;
@@ -12,3 +13,6 @@ export function db() {
   }
   return open;
 }
+
+/** Goes first in a batch. Requests that hold the same name wait for each other, so a count made after it can't go stale. */
+export const oneAtATime = (name: string) => db().execute(sql`select pg_advisory_xact_lock(hashtext(${name}))`);

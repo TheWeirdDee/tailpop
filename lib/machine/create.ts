@@ -1,8 +1,8 @@
-import { and, count, eq, gt, inArray } from "drizzle-orm";
+import { and, count, eq, gt, inArray, sql } from "drizzle-orm";
 import { start } from "workflow/api";
 import { languageName } from "@/config/languages";
 import { policy } from "@/config/policy";
-import { db } from "@/lib/db/client";
+import { db, oneAtATime } from "@/lib/db/client";
 import { newId, recordBlock, runCap } from "@/lib/db/log";
 import * as t from "@/lib/db/schema";
 import { Blocked, fingerprint, guardLanguage, guardRights, guardVisitor, guardVisitorSentence } from "@/lib/guardrails";
@@ -36,17 +36,9 @@ async function insertRun(input: NewRun) {
       supplied: l.supplied[language] ?? null,
     })),
   );
-  await db().batch([
-    db().insert(t.run).values({
-      id,
-      workspaceId: input.workspaceId,
-      kind: input.kind,
-      title: input.title,
-      rights: input.rights,
-      settings,
-      capUsd: input.capUsd,
-      visitor: input.visitor ?? null,
-    }),
+  const { visitor } = input;
+  const row = { id, workspaceId: input.workspaceId, kind: input.kind, title: input.title, rights: input.rights, settings, capUsd: input.capUsd };
+  const lines = [
     db().insert(t.line).values(
       input.lines.map((l) => ({
         runId: id,
@@ -59,13 +51,51 @@ async function insertRun(input: NewRun) {
       })),
     ),
     db().insert(t.unit).values(units),
-  ]);
+  ] as const;
+  if (!visitor) await db().batch([db().insert(t.run).values(row), ...lines]);
+  else
+    try {
+      await db().batch([oneAtATime("visitor runs"), visitorRun({ ...row, visitor }), ...lines]);
+    } catch (error) {
+      if (!lostItsRun(error)) throw error;
+      const use = await visitorUse(visitor);
+      guardVisitor(use.thisHour, use.running);
+      throw new Blocked("G3", "Too many live runs were started at once.");
+    }
   return { id, units };
+}
+
+const hourAgo = sql`now() - interval '1 hour'`;
+/** A visitor run takes under a minute. One that has been going longer than this has died and holds no place. */
+const fresh = sql`now() - interval '6 minutes'`;
+
+/** Adds the run only while both visitor limits have room. The limits are read in the same statement that takes the place. */
+const visitorRun = (run: { id: string; workspaceId: string; kind: string; title: string; rights: Rights; settings: Settings; capUsd: number; visitor: string }) =>
+  db().execute(sql`
+    insert into run (id, workspace_id, kind, title, rights, settings, cap_usd, visitor)
+    select ${run.id}, ${run.workspaceId}, ${run.kind}, ${run.title}, ${JSON.stringify(run.rights)}::jsonb, ${JSON.stringify(run.settings)}::jsonb, ${run.capUsd}::float8, ${run.visitor}
+    where (select count(*) from run where visitor = ${run.visitor} and created_at > ${hourAgo}) < ${policy.visitor.takesPerHour}
+      and (select count(*) from run where kind = 'try' and state = 'running' and created_at > ${fresh}) < ${policy.visitor.running}`);
+
+/** When no run was added, its lines have nothing to belong to, so Postgres refuses them and undoes the whole batch. */
+function lostItsRun(error: unknown): boolean {
+  if (!(error instanceof Error)) return false;
+  return ("code" in error && error.code === "23503") || lostItsRun(error.cause);
+}
+
+/** A run whose workflow never started is closed, so it doesn't hold a place or look alive. */
+async function launch(runId: string, begin: () => Promise<unknown>) {
+  try {
+    await begin();
+  } catch (error) {
+    await db().update(t.run).set({ state: "failed" }).where(eq(t.run.id, runId));
+    throw error;
+  }
 }
 
 export async function startRun(input: Omit<NewRun, "kind" | "visitor">) {
   const { id } = await insertRun({ ...input, kind: "full", capUsd: Math.min(input.capUsd, runCap()) });
-  await start(runWorkflow, [id]);
+  await launch(id, () => start(runWorkflow, [id]));
   return id;
 }
 
@@ -80,8 +110,6 @@ export interface TryInput {
 }
 
 export async function visitorUse(visitor: string) {
-  const hourAgo = new Date(Date.now() - 3_600_000).toISOString();
-  const fresh = new Date(Date.now() - 6 * 60_000).toISOString();
   const [[mine], [running]] = await Promise.all([
     db().select({ n: count() }).from(t.run).where(and(eq(t.run.visitor, visitor), gt(t.run.createdAt, hourAgo))),
     db().select({ n: count() }).from(t.run).where(and(eq(t.run.kind, "try"), eq(t.run.state, "running"), gt(t.run.createdAt, fresh))),
@@ -120,7 +148,7 @@ export async function startTry(input: TryInput) {
     });
     const unit = units[0];
     if (!unit) throw new Error(`No line for ${languageName(input.language)}`);
-    await start(tryWorkflow, [id, unit.id]);
+    await launch(id, () => start(tryWorkflow, [id, unit.id]));
     return id;
   } catch (error) {
     if (error instanceof Blocked) await recordBlock(error, null);
