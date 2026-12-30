@@ -1,0 +1,5431 @@
+{
+  "savedAt": "2026-12-30T07:05:27.423Z",
+  "home": {
+    "finishedRun": {
+      "id": "run_f1375f33eeb948f59448",
+      "title": "A Tiny Seed: The Story of Wangari Maathai"
+    },
+    "hero": {
+      "runId": "run_f1375f33eeb948f59448",
+      "title": "A Tiny Seed: The Story of Wangari Maathai",
+      "date": "2026-12-30 06:46:15.630345+00",
+      "language": "yo",
+      "line": {
+        "unitId": "run_f1375f33eeb948f59448.yo.3",
+        "n": 3,
+        "startMs": 12000,
+        "endMs": 14400,
+        "approved": "Wangari loved being outside.",
+        "written": "Wangari fẹ́ràn láti wà ní ìta.",
+        "names": [
+          "Wangari"
+        ],
+        "state": "passedOnRetake",
+        "raw": "passed",
+        "reason": null,
+        "disagreed": false,
+        "approvedBy": null,
+        "takes": [
+          {
+            "take": {
+              "id": "run_f1375f33eeb948f59448.yo.3.t1",
+              "unitId": "run_f1375f33eeb948f59448.yo.3",
+              "draftId": "run_f1375f33eeb948f59448.yo.3.d1",
+              "number": 1,
+              "lane": "run",
+              "voice": {
+                "provider": "spitch",
+                "model": "spitch-tts",
+                "voiceId": "funmi"
+              },
+              "spoken": "Wangari fẹ́ràn láti wà ní ìta.",
+              "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_0501d3a709494a298e0c/run_0501d3a709494a298e0c.yo.3.t1-Ju8ekgnTKhfv8KP0n3MYF1vmPLl3Ma.mp3",
+              "tempo": 1,
+              "reusedFrom": "run_0501d3a709494a298e0c.yo.3.t1",
+              "measurement": {
+                "durationMs": 1920,
+                "speechMs": 1920,
+                "leadSilenceMs": 0,
+                "tailSilenceMs": 0,
+                "loudnessLufs": -18.7,
+                "peakDb": -4.2,
+                "slotMs": 2400,
+                "overrunMs": 0
+              },
+              "createdAt": "2026-12-30T06:46:48.266Z"
+            },
+            "peaks": [
+              0,
+              0,
+              0,
+              0,
+              0.123,
+              0.277,
+              0.437,
+              0.456,
+              0.476,
+              0.5,
+              0.448,
+              0.477,
+              0.465,
+              0.347,
+              0.168,
+              0.178,
+              0.159,
+              0.127,
+              0.101,
+              0.074,
+              0.189,
+              0.222,
+              0.234,
+              0.298,
+              0.333,
+              0.371,
+              0.351,
+              0.32,
+              0.215,
+              0.059,
+              0.032,
+              0.026,
+              0.028,
+              0.02,
+              0.052,
+              0.036,
+              0.409,
+              0.533,
+              0.463,
+              0.481,
+              0.467,
+              0.417,
+              0.409,
+              0.405,
+              0.439,
+              0.476,
+              0.502,
+              0.455,
+              0.417,
+              0.38,
+              0.256,
+              0.27,
+              0.352,
+              0.5,
+              0.491,
+              0.453,
+              0.581,
+              0.485,
+              0.406,
+              0.355,
+              0.201,
+              0.021,
+              0.007,
+              0.006,
+              0.021,
+              0.024,
+              0.023,
+              0.03,
+              0.341,
+              0.328,
+              0.292,
+              0.249,
+              0.24,
+              0.25,
+              0.331,
+              0.37,
+              0.364,
+              0.361,
+              0.345,
+              0.322,
+              0.353,
+              0.276,
+              0.291,
+              0.295,
+              0.167,
+              0.13,
+              0.141,
+              0.139,
+              0.152,
+              0.195,
+              0.229,
+              0.239,
+              0.273,
+              0.263,
+              0.254,
+              0.236,
+              0.205,
+              0.11,
+              0.03,
+              0.006,
+              0.001,
+              0,
+              0,
+              0,
+              0,
+              0.027,
+              0.425,
+              0.409,
+              0.347,
+              0.354,
+              0.351,
+              0.246,
+              0.126,
+              0.05,
+              0.027,
+              0.005,
+              0,
+              0,
+              0,
+              0
+            ],
+            "hearings": [
+              {
+                "id": "run_f1375f33eeb948f59448.yo.3.t1.h1",
+                "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+                "listener": {
+                  "provider": "elevenlabs",
+                  "model": "scribe_v3"
+                },
+                "sharesProviderWithVoice": false,
+                "transcript": "Wangu fẹ́ràn láti wà ní ìta.",
+                "detectedLanguage": "yor",
+                "backTranslation": "",
+                "numbersHeard": [],
+                "namesHeard": []
+              },
+              {
+                "id": "run_f1375f33eeb948f59448.yo.3.t1.h2",
+                "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+                "listener": {
+                  "provider": "google",
+                  "model": "gemini-transcribe-1"
+                },
+                "sharesProviderWithVoice": false,
+                "transcript": "Wọn gbé ìfẹ́hàn láti wà ní ìtà.",
+                "detectedLanguage": null,
+                "backTranslation": "",
+                "numbersHeard": [],
+                "namesHeard": []
+              }
+            ],
+            "verdict": {
+              "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+              "outcome": "rejected",
+              "reasons": [
+                "wrong-name",
+                "words-dropped"
+              ],
+              "checks": [
+                {
+                  "check": "audio",
+                  "passed": true,
+                  "expected": "clear speech",
+                  "observed": "clear speech"
+                },
+                {
+                  "check": "timing",
+                  "passed": true,
+                  "expected": "2400 ms",
+                  "observed": "1920 ms"
+                },
+                {
+                  "check": "names",
+                  "passed": false,
+                  "expected": "Wangari",
+                  "observed": "not heard"
+                },
+                {
+                  "check": "dropped-words",
+                  "passed": true,
+                  "expected": "80% of words",
+                  "observed": "83% of words"
+                }
+              ],
+              "skipped": [
+                {
+                  "check": "meaning",
+                  "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+                }
+              ]
+            },
+            "decision": {
+              "id": "route_1dc632878ad04271a3b9",
+              "unitId": "run_f1375f33eeb948f59448.yo.3",
+              "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+              "rule": "R6",
+              "next": "respell the term",
+              "route": {
+                "provider": "spitch",
+                "model": "spitch-tts"
+              },
+              "measured": {
+                "take": 1,
+                "names": "heard not heard, expected Wangari",
+                "overrunMs": 0,
+                "takeLimit": 4,
+                "overrunShare": 0
+              },
+              "createdAt": "2026-12-30T06:46:50.124Z"
+            },
+            "plan": {
+              "rule": "R6",
+              "kind": "respell",
+              "writtenText": null,
+              "spokenText": "Wángárì fẹ́ràn láti wà ní ìta.",
+              "respellings": [
+                {
+                  "term": "Wangari",
+                  "spoken": "Wángárì"
+                }
+              ]
+            }
+          },
+          {
+            "take": {
+              "id": "run_f1375f33eeb948f59448.yo.3.t2",
+              "unitId": "run_f1375f33eeb948f59448.yo.3",
+              "draftId": "run_f1375f33eeb948f59448.yo.3.d1",
+              "number": 2,
+              "lane": "run",
+              "voice": {
+                "provider": "spitch",
+                "model": "spitch-tts",
+                "voiceId": "funmi"
+              },
+              "spoken": "Wángárì fẹ́ràn láti wà ní ìta.",
+              "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_f1375f33eeb948f59448/run_f1375f33eeb948f59448.yo.3.t2-seO9WgoAoichDFADgs46ONA8AFaa9i.mp3",
+              "tempo": 1,
+              "reusedFrom": null,
+              "measurement": {
+                "durationMs": 2064,
+                "speechMs": 2064,
+                "leadSilenceMs": 0,
+                "tailSilenceMs": 0,
+                "loudnessLufs": -18.6,
+                "peakDb": -4.5,
+                "slotMs": 2400,
+                "overrunMs": 0
+              },
+              "createdAt": "2026-12-30T06:47:02.080Z"
+            },
+            "peaks": [
+              0,
+              0,
+              0,
+              0.012,
+              0.251,
+              0.349,
+              0.417,
+              0.412,
+              0.382,
+              0.41,
+              0.417,
+              0.339,
+              0.278,
+              0.196,
+              0.217,
+              0.202,
+              0.189,
+              0.091,
+              0.253,
+              0.408,
+              0.468,
+              0.478,
+              0.526,
+              0.505,
+              0.507,
+              0.477,
+              0.363,
+              0.36,
+              0.228,
+              0.256,
+              0.257,
+              0.21,
+              0.185,
+              0.104,
+              0.033,
+              0.042,
+              0.036,
+              0.032,
+              0.024,
+              0.015,
+              0.508,
+              0.499,
+              0.496,
+              0.539,
+              0.554,
+              0.542,
+              0.526,
+              0.415,
+              0.398,
+              0.435,
+              0.44,
+              0.406,
+              0.324,
+              0.35,
+              0.239,
+              0.223,
+              0.281,
+              0.349,
+              0.444,
+              0.508,
+              0.465,
+              0.463,
+              0.451,
+              0.398,
+              0.116,
+              0.01,
+              0.004,
+              0.003,
+              0.009,
+              0.023,
+              0.022,
+              0.315,
+              0.308,
+              0.269,
+              0.228,
+              0.222,
+              0.231,
+              0.262,
+              0.343,
+              0.374,
+              0.416,
+              0.436,
+              0.381,
+              0.352,
+              0.349,
+              0.318,
+              0.249,
+              0.119,
+              0.127,
+              0.132,
+              0.133,
+              0.137,
+              0.206,
+              0.258,
+              0.312,
+              0.276,
+              0.313,
+              0.281,
+              0.249,
+              0.189,
+              0.115,
+              0.012,
+              0.003,
+              0,
+              0,
+              0,
+              0,
+              0.014,
+              0.349,
+              0.44,
+              0.417,
+              0.397,
+              0.305,
+              0.185,
+              0.081,
+              0.044,
+              0.009,
+              0,
+              0,
+              0
+            ],
+            "hearings": [
+              {
+                "id": "run_f1375f33eeb948f59448.yo.3.t2.h1",
+                "takeId": "run_f1375f33eeb948f59448.yo.3.t2",
+                "listener": {
+                  "provider": "elevenlabs",
+                  "model": "scribe_v3"
+                },
+                "sharesProviderWithVoice": false,
+                "transcript": "Wọ́n ń gàrí fẹ́ràn láti wà ní ìta.",
+                "detectedLanguage": "yor",
+                "backTranslation": "",
+                "numbersHeard": [],
+                "namesHeard": [
+                  "Wangari"
+                ]
+              }
+            ],
+            "verdict": {
+              "takeId": "run_f1375f33eeb948f59448.yo.3.t2",
+              "outcome": "passed",
+              "reasons": [],
+              "checks": [
+                {
+                  "check": "audio",
+                  "passed": true,
+                  "expected": "clear speech",
+                  "observed": "clear speech"
+                },
+                {
+                  "check": "timing",
+                  "passed": true,
+                  "expected": "2400 ms",
+                  "observed": "2064 ms"
+                },
+                {
+                  "check": "names",
+                  "passed": true,
+                  "expected": "Wangari",
+                  "observed": "Wangari"
+                },
+                {
+                  "check": "dropped-words",
+                  "passed": true,
+                  "expected": "80% of words",
+                  "observed": "100% of words"
+                }
+              ],
+              "skipped": [
+                {
+                  "check": "meaning",
+                  "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+                }
+              ]
+            },
+            "decision": null,
+            "plan": null
+          }
+        ],
+        "kept": {
+          "take": {
+            "id": "run_f1375f33eeb948f59448.yo.3.t2",
+            "unitId": "run_f1375f33eeb948f59448.yo.3",
+            "draftId": "run_f1375f33eeb948f59448.yo.3.d1",
+            "number": 2,
+            "lane": "run",
+            "voice": {
+              "provider": "spitch",
+              "model": "spitch-tts",
+              "voiceId": "funmi"
+            },
+            "spoken": "Wángárì fẹ́ràn láti wà ní ìta.",
+            "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_f1375f33eeb948f59448/run_f1375f33eeb948f59448.yo.3.t2-seO9WgoAoichDFADgs46ONA8AFaa9i.mp3",
+            "tempo": 1,
+            "reusedFrom": null,
+            "measurement": {
+              "durationMs": 2064,
+              "speechMs": 2064,
+              "leadSilenceMs": 0,
+              "tailSilenceMs": 0,
+              "loudnessLufs": -18.6,
+              "peakDb": -4.5,
+              "slotMs": 2400,
+              "overrunMs": 0
+            },
+            "createdAt": "2026-12-30T06:47:02.080Z"
+          },
+          "peaks": [
+            0,
+            0,
+            0,
+            0.012,
+            0.251,
+            0.349,
+            0.417,
+            0.412,
+            0.382,
+            0.41,
+            0.417,
+            0.339,
+            0.278,
+            0.196,
+            0.217,
+            0.202,
+            0.189,
+            0.091,
+            0.253,
+            0.408,
+            0.468,
+            0.478,
+            0.526,
+            0.505,
+            0.507,
+            0.477,
+            0.363,
+            0.36,
+            0.228,
+            0.256,
+            0.257,
+            0.21,
+            0.185,
+            0.104,
+            0.033,
+            0.042,
+            0.036,
+            0.032,
+            0.024,
+            0.015,
+            0.508,
+            0.499,
+            0.496,
+            0.539,
+            0.554,
+            0.542,
+            0.526,
+            0.415,
+            0.398,
+            0.435,
+            0.44,
+            0.406,
+            0.324,
+            0.35,
+            0.239,
+            0.223,
+            0.281,
+            0.349,
+            0.444,
+            0.508,
+            0.465,
+            0.463,
+            0.451,
+            0.398,
+            0.116,
+            0.01,
+            0.004,
+            0.003,
+            0.009,
+            0.023,
+            0.022,
+            0.315,
+            0.308,
+            0.269,
+            0.228,
+            0.222,
+            0.231,
+            0.262,
+            0.343,
+            0.374,
+            0.416,
+            0.436,
+            0.381,
+            0.352,
+            0.349,
+            0.318,
+            0.249,
+            0.119,
+            0.127,
+            0.132,
+            0.133,
+            0.137,
+            0.206,
+            0.258,
+            0.312,
+            0.276,
+            0.313,
+            0.281,
+            0.249,
+            0.189,
+            0.115,
+            0.012,
+            0.003,
+            0,
+            0,
+            0,
+            0,
+            0.014,
+            0.349,
+            0.44,
+            0.417,
+            0.397,
+            0.305,
+            0.185,
+            0.081,
+            0.044,
+            0.009,
+            0,
+            0,
+            0
+          ],
+          "hearings": [
+            {
+              "id": "run_f1375f33eeb948f59448.yo.3.t2.h1",
+              "takeId": "run_f1375f33eeb948f59448.yo.3.t2",
+              "listener": {
+                "provider": "elevenlabs",
+                "model": "scribe_v3"
+              },
+              "sharesProviderWithVoice": false,
+              "transcript": "Wọ́n ń gàrí fẹ́ràn láti wà ní ìta.",
+              "detectedLanguage": "yor",
+              "backTranslation": "",
+              "numbersHeard": [],
+              "namesHeard": [
+                "Wangari"
+              ]
+            }
+          ],
+          "verdict": {
+            "takeId": "run_f1375f33eeb948f59448.yo.3.t2",
+            "outcome": "passed",
+            "reasons": [],
+            "checks": [
+              {
+                "check": "audio",
+                "passed": true,
+                "expected": "clear speech",
+                "observed": "clear speech"
+              },
+              {
+                "check": "timing",
+                "passed": true,
+                "expected": "2400 ms",
+                "observed": "2064 ms"
+              },
+              {
+                "check": "names",
+                "passed": true,
+                "expected": "Wangari",
+                "observed": "Wangari"
+              },
+              {
+                "check": "dropped-words",
+                "passed": true,
+                "expected": "80% of words",
+                "observed": "100% of words"
+              }
+            ],
+            "skipped": [
+              {
+                "check": "meaning",
+                "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+              }
+            ]
+          },
+          "decision": null,
+          "plan": null
+        }
+      },
+      "rejected": {
+        "take": {
+          "id": "run_f1375f33eeb948f59448.yo.3.t1",
+          "unitId": "run_f1375f33eeb948f59448.yo.3",
+          "draftId": "run_f1375f33eeb948f59448.yo.3.d1",
+          "number": 1,
+          "lane": "run",
+          "voice": {
+            "provider": "spitch",
+            "model": "spitch-tts",
+            "voiceId": "funmi"
+          },
+          "spoken": "Wangari fẹ́ràn láti wà ní ìta.",
+          "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_0501d3a709494a298e0c/run_0501d3a709494a298e0c.yo.3.t1-Ju8ekgnTKhfv8KP0n3MYF1vmPLl3Ma.mp3",
+          "tempo": 1,
+          "reusedFrom": "run_0501d3a709494a298e0c.yo.3.t1",
+          "measurement": {
+            "durationMs": 1920,
+            "speechMs": 1920,
+            "leadSilenceMs": 0,
+            "tailSilenceMs": 0,
+            "loudnessLufs": -18.7,
+            "peakDb": -4.2,
+            "slotMs": 2400,
+            "overrunMs": 0
+          },
+          "createdAt": "2026-12-30T06:46:48.266Z"
+        },
+        "peaks": [
+          0,
+          0,
+          0,
+          0,
+          0.123,
+          0.277,
+          0.437,
+          0.456,
+          0.476,
+          0.5,
+          0.448,
+          0.477,
+          0.465,
+          0.347,
+          0.168,
+          0.178,
+          0.159,
+          0.127,
+          0.101,
+          0.074,
+          0.189,
+          0.222,
+          0.234,
+          0.298,
+          0.333,
+          0.371,
+          0.351,
+          0.32,
+          0.215,
+          0.059,
+          0.032,
+          0.026,
+          0.028,
+          0.02,
+          0.052,
+          0.036,
+          0.409,
+          0.533,
+          0.463,
+          0.481,
+          0.467,
+          0.417,
+          0.409,
+          0.405,
+          0.439,
+          0.476,
+          0.502,
+          0.455,
+          0.417,
+          0.38,
+          0.256,
+          0.27,
+          0.352,
+          0.5,
+          0.491,
+          0.453,
+          0.581,
+          0.485,
+          0.406,
+          0.355,
+          0.201,
+          0.021,
+          0.007,
+          0.006,
+          0.021,
+          0.024,
+          0.023,
+          0.03,
+          0.341,
+          0.328,
+          0.292,
+          0.249,
+          0.24,
+          0.25,
+          0.331,
+          0.37,
+          0.364,
+          0.361,
+          0.345,
+          0.322,
+          0.353,
+          0.276,
+          0.291,
+          0.295,
+          0.167,
+          0.13,
+          0.141,
+          0.139,
+          0.152,
+          0.195,
+          0.229,
+          0.239,
+          0.273,
+          0.263,
+          0.254,
+          0.236,
+          0.205,
+          0.11,
+          0.03,
+          0.006,
+          0.001,
+          0,
+          0,
+          0,
+          0,
+          0.027,
+          0.425,
+          0.409,
+          0.347,
+          0.354,
+          0.351,
+          0.246,
+          0.126,
+          0.05,
+          0.027,
+          0.005,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hearings": [
+          {
+            "id": "run_f1375f33eeb948f59448.yo.3.t1.h1",
+            "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+            "listener": {
+              "provider": "elevenlabs",
+              "model": "scribe_v3"
+            },
+            "sharesProviderWithVoice": false,
+            "transcript": "Wangu fẹ́ràn láti wà ní ìta.",
+            "detectedLanguage": "yor",
+            "backTranslation": "",
+            "numbersHeard": [],
+            "namesHeard": []
+          },
+          {
+            "id": "run_f1375f33eeb948f59448.yo.3.t1.h2",
+            "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+            "listener": {
+              "provider": "google",
+              "model": "gemini-transcribe-1"
+            },
+            "sharesProviderWithVoice": false,
+            "transcript": "Wọn gbé ìfẹ́hàn láti wà ní ìtà.",
+            "detectedLanguage": null,
+            "backTranslation": "",
+            "numbersHeard": [],
+            "namesHeard": []
+          }
+        ],
+        "verdict": {
+          "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+          "outcome": "rejected",
+          "reasons": [
+            "wrong-name",
+            "words-dropped"
+          ],
+          "checks": [
+            {
+              "check": "audio",
+              "passed": true,
+              "expected": "clear speech",
+              "observed": "clear speech"
+            },
+            {
+              "check": "timing",
+              "passed": true,
+              "expected": "2400 ms",
+              "observed": "1920 ms"
+            },
+            {
+              "check": "names",
+              "passed": false,
+              "expected": "Wangari",
+              "observed": "not heard"
+            },
+            {
+              "check": "dropped-words",
+              "passed": true,
+              "expected": "80% of words",
+              "observed": "83% of words"
+            }
+          ],
+          "skipped": [
+            {
+              "check": "meaning",
+              "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+            }
+          ]
+        },
+        "decision": {
+          "id": "route_1dc632878ad04271a3b9",
+          "unitId": "run_f1375f33eeb948f59448.yo.3",
+          "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+          "rule": "R6",
+          "next": "respell the term",
+          "route": {
+            "provider": "spitch",
+            "model": "spitch-tts"
+          },
+          "measured": {
+            "take": 1,
+            "names": "heard not heard, expected Wangari",
+            "overrunMs": 0,
+            "takeLimit": 4,
+            "overrunShare": 0
+          },
+          "createdAt": "2026-12-30T06:46:50.124Z"
+        },
+        "plan": {
+          "rule": "R6",
+          "kind": "respell",
+          "writtenText": null,
+          "spokenText": "Wángárì fẹ́ràn láti wà ní ìta.",
+          "respellings": [
+            {
+              "term": "Wangari",
+              "spoken": "Wángárì"
+            }
+          ]
+        }
+      },
+      "kept": {
+        "take": {
+          "id": "run_f1375f33eeb948f59448.yo.3.t2",
+          "unitId": "run_f1375f33eeb948f59448.yo.3",
+          "draftId": "run_f1375f33eeb948f59448.yo.3.d1",
+          "number": 2,
+          "lane": "run",
+          "voice": {
+            "provider": "spitch",
+            "model": "spitch-tts",
+            "voiceId": "funmi"
+          },
+          "spoken": "Wángárì fẹ́ràn láti wà ní ìta.",
+          "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_f1375f33eeb948f59448/run_f1375f33eeb948f59448.yo.3.t2-seO9WgoAoichDFADgs46ONA8AFaa9i.mp3",
+          "tempo": 1,
+          "reusedFrom": null,
+          "measurement": {
+            "durationMs": 2064,
+            "speechMs": 2064,
+            "leadSilenceMs": 0,
+            "tailSilenceMs": 0,
+            "loudnessLufs": -18.6,
+            "peakDb": -4.5,
+            "slotMs": 2400,
+            "overrunMs": 0
+          },
+          "createdAt": "2026-12-30T06:47:02.080Z"
+        },
+        "peaks": [
+          0,
+          0,
+          0,
+          0.012,
+          0.251,
+          0.349,
+          0.417,
+          0.412,
+          0.382,
+          0.41,
+          0.417,
+          0.339,
+          0.278,
+          0.196,
+          0.217,
+          0.202,
+          0.189,
+          0.091,
+          0.253,
+          0.408,
+          0.468,
+          0.478,
+          0.526,
+          0.505,
+          0.507,
+          0.477,
+          0.363,
+          0.36,
+          0.228,
+          0.256,
+          0.257,
+          0.21,
+          0.185,
+          0.104,
+          0.033,
+          0.042,
+          0.036,
+          0.032,
+          0.024,
+          0.015,
+          0.508,
+          0.499,
+          0.496,
+          0.539,
+          0.554,
+          0.542,
+          0.526,
+          0.415,
+          0.398,
+          0.435,
+          0.44,
+          0.406,
+          0.324,
+          0.35,
+          0.239,
+          0.223,
+          0.281,
+          0.349,
+          0.444,
+          0.508,
+          0.465,
+          0.463,
+          0.451,
+          0.398,
+          0.116,
+          0.01,
+          0.004,
+          0.003,
+          0.009,
+          0.023,
+          0.022,
+          0.315,
+          0.308,
+          0.269,
+          0.228,
+          0.222,
+          0.231,
+          0.262,
+          0.343,
+          0.374,
+          0.416,
+          0.436,
+          0.381,
+          0.352,
+          0.349,
+          0.318,
+          0.249,
+          0.119,
+          0.127,
+          0.132,
+          0.133,
+          0.137,
+          0.206,
+          0.258,
+          0.312,
+          0.276,
+          0.313,
+          0.281,
+          0.249,
+          0.189,
+          0.115,
+          0.012,
+          0.003,
+          0,
+          0,
+          0,
+          0,
+          0.014,
+          0.349,
+          0.44,
+          0.417,
+          0.397,
+          0.305,
+          0.185,
+          0.081,
+          0.044,
+          0.009,
+          0,
+          0,
+          0
+        ],
+        "hearings": [
+          {
+            "id": "run_f1375f33eeb948f59448.yo.3.t2.h1",
+            "takeId": "run_f1375f33eeb948f59448.yo.3.t2",
+            "listener": {
+              "provider": "elevenlabs",
+              "model": "scribe_v3"
+            },
+            "sharesProviderWithVoice": false,
+            "transcript": "Wọ́n ń gàrí fẹ́ràn láti wà ní ìta.",
+            "detectedLanguage": "yor",
+            "backTranslation": "",
+            "numbersHeard": [],
+            "namesHeard": [
+              "Wangari"
+            ]
+          }
+        ],
+        "verdict": {
+          "takeId": "run_f1375f33eeb948f59448.yo.3.t2",
+          "outcome": "passed",
+          "reasons": [],
+          "checks": [
+            {
+              "check": "audio",
+              "passed": true,
+              "expected": "clear speech",
+              "observed": "clear speech"
+            },
+            {
+              "check": "timing",
+              "passed": true,
+              "expected": "2400 ms",
+              "observed": "2064 ms"
+            },
+            {
+              "check": "names",
+              "passed": true,
+              "expected": "Wangari",
+              "observed": "Wangari"
+            },
+            {
+              "check": "dropped-words",
+              "passed": true,
+              "expected": "80% of words",
+              "observed": "100% of words"
+            }
+          ],
+          "skipped": [
+            {
+              "check": "meaning",
+              "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+            }
+          ]
+        },
+        "decision": null,
+        "plan": null
+      }
+    },
+    "before": {
+      "runId": "run_f1375f33eeb948f59448",
+      "title": "A Tiny Seed: The Story of Wangari Maathai",
+      "date": "2026-12-30 06:46:15.630345+00",
+      "language": "yo",
+      "line": {
+        "unitId": "run_f1375f33eeb948f59448.yo.7",
+        "n": 7,
+        "startMs": 28500,
+        "endMs": 34300,
+        "approved": "When it got too dark to see the plants, Wangari knew it was time to go home.",
+        "written": "Nígbà tí alẹ́ bá ti lẹ́ jù, Wangari mọ̀ pé àkókò ti tó láti lọlé.",
+        "names": [
+          "Wangari"
+        ],
+        "state": "passedOnRetake",
+        "raw": "passed",
+        "reason": null,
+        "disagreed": false,
+        "approvedBy": null,
+        "takes": [
+          {
+            "take": {
+              "id": "run_f1375f33eeb948f59448.yo.7.t1",
+              "unitId": "run_f1375f33eeb948f59448.yo.7",
+              "draftId": "run_f1375f33eeb948f59448.yo.7.d1",
+              "number": 1,
+              "lane": "run",
+              "voice": {
+                "provider": "spitch",
+                "model": "spitch-tts",
+                "voiceId": "funmi"
+              },
+              "spoken": "Nígbà tí alẹ́ bá ti lẹ́ jù, Wangari mọ̀ pé àkókò ti tó láti lọlé.",
+              "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_0501d3a709494a298e0c/run_0501d3a709494a298e0c.yo.7.t1-f1HjkrXpe2CGXCU1vvy5ZNoKeIFh1N.mp3",
+              "tempo": 1,
+              "reusedFrom": "run_0501d3a709494a298e0c.yo.7.t1",
+              "measurement": {
+                "durationMs": 4488,
+                "speechMs": 4488,
+                "leadSilenceMs": 0,
+                "tailSilenceMs": 0,
+                "loudnessLufs": -18.9,
+                "peakDb": -3.2,
+                "slotMs": 5800,
+                "overrunMs": 0
+              },
+              "createdAt": "2026-12-30T06:46:30.839Z"
+            },
+            "peaks": [
+              0,
+              0.059,
+              0.307,
+              0.394,
+              0.367,
+              0.096,
+              0.092,
+              0.502,
+              0.458,
+              0.377,
+              0.336,
+              0.011,
+              0.026,
+              0.029,
+              0.435,
+              0.461,
+              0.52,
+              0.333,
+              0.331,
+              0.543,
+              0.512,
+              0.401,
+              0.058,
+              0.116,
+              0.515,
+              0.454,
+              0.352,
+              0.04,
+              0.036,
+              0.038,
+              0.22,
+              0.111,
+              0.16,
+              0.444,
+              0.521,
+              0.497,
+              0.382,
+              0.094,
+              0.065,
+              0.08,
+              0.167,
+              0.175,
+              0.133,
+              0.034,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0.328,
+              0.424,
+              0.477,
+              0.407,
+              0.17,
+              0.16,
+              0.557,
+              0.489,
+              0.611,
+              0.491,
+              0.376,
+              0.377,
+              0.347,
+              0.209,
+              0.192,
+              0.411,
+              0.401,
+              0.317,
+              0.01,
+              0,
+              0.001,
+              0.477,
+              0.414,
+              0.442,
+              0.413,
+              0.536,
+              0.421,
+              0.305,
+              0.004,
+              0.003,
+              0.509,
+              0.339,
+              0.033,
+              0.009,
+              0.447,
+              0.407,
+              0.384,
+              0.032,
+              0.005,
+              0.024,
+              0.127,
+              0.103,
+              0.008,
+              0,
+              0.044,
+              0.444,
+              0.407,
+              0.43,
+              0.269,
+              0.459,
+              0.523,
+              0.502,
+              0.43,
+              0.135,
+              0.005,
+              0.021,
+              0.216,
+              0.24,
+              0.19,
+              0.167,
+              0.31,
+              0.395,
+              0.42,
+              0.394,
+              0.157,
+              0.152,
+              0.338,
+              0.307,
+              0.195,
+              0.002,
+              0
+            ],
+            "hearings": [
+              {
+                "id": "run_f1375f33eeb948f59448.yo.7.t1.h1",
+                "takeId": "run_f1375f33eeb948f59448.yo.7.t1",
+                "listener": {
+                  "provider": "elevenlabs",
+                  "model": "scribe_v3"
+                },
+                "sharesProviderWithVoice": false,
+                "transcript": "Nígbà tí alẹ́ bá ti lẹ́jú, wọ́n á rí i mọ̀ pé àkókò ti tó láti lọlé.",
+                "detectedLanguage": "yor",
+                "backTranslation": "",
+                "numbersHeard": [],
+                "namesHeard": []
+              },
+              {
+                "id": "run_f1375f33eeb948f59448.yo.7.t1.h2",
+                "takeId": "run_f1375f33eeb948f59448.yo.7.t1",
+                "listener": {
+                  "provider": "google",
+                  "model": "gemini-transcribe-1"
+                },
+                "sharesProviderWithVoice": false,
+                "transcript": "Nigba ti ale ba ti le ju, won a gari mo pe akoko ti to lati lo ile.",
+                "detectedLanguage": null,
+                "backTranslation": "",
+                "numbersHeard": [],
+                "namesHeard": []
+              }
+            ],
+            "verdict": {
+              "takeId": "run_f1375f33eeb948f59448.yo.7.t1",
+              "outcome": "rejected",
+              "reasons": [
+                "wrong-name"
+              ],
+              "checks": [
+                {
+                  "check": "audio",
+                  "passed": true,
+                  "expected": "clear speech",
+                  "observed": "clear speech"
+                },
+                {
+                  "check": "timing",
+                  "passed": true,
+                  "expected": "5800 ms",
+                  "observed": "4488 ms"
+                },
+                {
+                  "check": "names",
+                  "passed": false,
+                  "expected": "Wangari",
+                  "observed": "not heard"
+                },
+                {
+                  "check": "dropped-words",
+                  "passed": true,
+                  "expected": "80% of words",
+                  "observed": "93% of words"
+                }
+              ],
+              "skipped": [
+                {
+                  "check": "meaning",
+                  "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+                }
+              ]
+            },
+            "decision": {
+              "id": "route_96b1768a3f344076b6d5",
+              "unitId": "run_f1375f33eeb948f59448.yo.7",
+              "takeId": "run_f1375f33eeb948f59448.yo.7.t1",
+              "rule": "R6",
+              "next": "respell the term",
+              "route": {
+                "provider": "spitch",
+                "model": "spitch-tts"
+              },
+              "measured": {
+                "take": 1,
+                "names": "heard not heard, expected Wangari",
+                "overrunMs": 0,
+                "takeLimit": 4,
+                "overrunShare": 0
+              },
+              "createdAt": "2026-12-30T06:46:32.912Z"
+            },
+            "plan": {
+              "rule": "R6",
+              "kind": "respell",
+              "writtenText": null,
+              "spokenText": "Nígbà tí alẹ́ bá ti lẹ́ jù, Wàngárì mọ̀ pé àkókò ti tó láti lọlé.",
+              "respellings": [
+                {
+                  "term": "Wangari",
+                  "spoken": "Wàngárì"
+                }
+              ]
+            }
+          },
+          {
+            "take": {
+              "id": "run_f1375f33eeb948f59448.yo.7.t2",
+              "unitId": "run_f1375f33eeb948f59448.yo.7",
+              "draftId": "run_f1375f33eeb948f59448.yo.7.d1",
+              "number": 2,
+              "lane": "run",
+              "voice": {
+                "provider": "spitch",
+                "model": "spitch-tts",
+                "voiceId": "funmi"
+              },
+              "spoken": "Nígbà tí alẹ́ bá ti lẹ́ jù, Wàngárì mọ̀ pé àkókò ti tó láti lọlé.",
+              "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_f1375f33eeb948f59448/run_f1375f33eeb948f59448.yo.7.t2-DF5mF2f10B3Ro5AHNaqQoOaTA4NT5u.mp3",
+              "tempo": 1,
+              "reusedFrom": null,
+              "measurement": {
+                "durationMs": 4440,
+                "speechMs": 4440,
+                "leadSilenceMs": 0,
+                "tailSilenceMs": 0,
+                "loudnessLufs": -18.8,
+                "peakDb": -3.3,
+                "slotMs": 5800,
+                "overrunMs": 0
+              },
+              "createdAt": "2026-12-30T06:46:35.463Z"
+            },
+            "peaks": [
+              0,
+              0.057,
+              0.35,
+              0.419,
+              0.231,
+              0.111,
+              0.466,
+              0.534,
+              0.485,
+              0.406,
+              0.086,
+              0.018,
+              0.053,
+              0.3,
+              0.451,
+              0.603,
+              0.489,
+              0.393,
+              0.299,
+              0.502,
+              0.552,
+              0.432,
+              0.068,
+              0.084,
+              0.463,
+              0.497,
+              0.414,
+              0.314,
+              0.011,
+              0.038,
+              0.09,
+              0.185,
+              0.087,
+              0.132,
+              0.422,
+              0.428,
+              0.374,
+              0.266,
+              0.043,
+              0.031,
+              0.135,
+              0.163,
+              0.132,
+              0.025,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0.177,
+              0.482,
+              0.456,
+              0.442,
+              0.278,
+              0.133,
+              0.435,
+              0.55,
+              0.544,
+              0.606,
+              0.472,
+              0.361,
+              0.392,
+              0.374,
+              0.204,
+              0.202,
+              0.432,
+              0.375,
+              0.299,
+              0.004,
+              0,
+              0.435,
+              0.412,
+              0.387,
+              0.352,
+              0.392,
+              0.039,
+              0.052,
+              0.539,
+              0.379,
+              0.242,
+              0.007,
+              0.151,
+              0.461,
+              0.338,
+              0.008,
+              0.097,
+              0.487,
+              0.462,
+              0.286,
+              0.01,
+              0.037,
+              0.17,
+              0.067,
+              0.003,
+              0.377,
+              0.402,
+              0.429,
+              0.214,
+              0.411,
+              0.519,
+              0.554,
+              0.507,
+              0.051,
+              0.009,
+              0.018,
+              0.218,
+              0.206,
+              0.137,
+              0.245,
+              0.423,
+              0.387,
+              0.325,
+              0.152,
+              0.116,
+              0.339,
+              0.353,
+              0.252,
+              0.014,
+              0.001,
+              0
+            ],
+            "hearings": [
+              {
+                "id": "run_f1375f33eeb948f59448.yo.7.t2.h1",
+                "takeId": "run_f1375f33eeb948f59448.yo.7.t2",
+                "listener": {
+                  "provider": "elevenlabs",
+                  "model": "scribe_v3"
+                },
+                "sharesProviderWithVoice": false,
+                "transcript": "Nígbà tí alẹ́ bá ti lẹ́jú, Wọ́n gàrí mọ̀ pé àkókò ti tó láti lọlé.",
+                "detectedLanguage": "yor",
+                "backTranslation": "",
+                "numbersHeard": [],
+                "namesHeard": [
+                  "Wangari"
+                ]
+              }
+            ],
+            "verdict": {
+              "takeId": "run_f1375f33eeb948f59448.yo.7.t2",
+              "outcome": "passed",
+              "reasons": [],
+              "checks": [
+                {
+                  "check": "audio",
+                  "passed": true,
+                  "expected": "clear speech",
+                  "observed": "clear speech"
+                },
+                {
+                  "check": "timing",
+                  "passed": true,
+                  "expected": "5800 ms",
+                  "observed": "4440 ms"
+                },
+                {
+                  "check": "names",
+                  "passed": true,
+                  "expected": "Wangari",
+                  "observed": "Wangari"
+                },
+                {
+                  "check": "dropped-words",
+                  "passed": true,
+                  "expected": "80% of words",
+                  "observed": "100% of words"
+                }
+              ],
+              "skipped": [
+                {
+                  "check": "meaning",
+                  "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+                }
+              ]
+            },
+            "decision": null,
+            "plan": null
+          }
+        ],
+        "kept": {
+          "take": {
+            "id": "run_f1375f33eeb948f59448.yo.7.t2",
+            "unitId": "run_f1375f33eeb948f59448.yo.7",
+            "draftId": "run_f1375f33eeb948f59448.yo.7.d1",
+            "number": 2,
+            "lane": "run",
+            "voice": {
+              "provider": "spitch",
+              "model": "spitch-tts",
+              "voiceId": "funmi"
+            },
+            "spoken": "Nígbà tí alẹ́ bá ti lẹ́ jù, Wàngárì mọ̀ pé àkókò ti tó láti lọlé.",
+            "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_f1375f33eeb948f59448/run_f1375f33eeb948f59448.yo.7.t2-DF5mF2f10B3Ro5AHNaqQoOaTA4NT5u.mp3",
+            "tempo": 1,
+            "reusedFrom": null,
+            "measurement": {
+              "durationMs": 4440,
+              "speechMs": 4440,
+              "leadSilenceMs": 0,
+              "tailSilenceMs": 0,
+              "loudnessLufs": -18.8,
+              "peakDb": -3.3,
+              "slotMs": 5800,
+              "overrunMs": 0
+            },
+            "createdAt": "2026-12-30T06:46:35.463Z"
+          },
+          "peaks": [
+            0,
+            0.057,
+            0.35,
+            0.419,
+            0.231,
+            0.111,
+            0.466,
+            0.534,
+            0.485,
+            0.406,
+            0.086,
+            0.018,
+            0.053,
+            0.3,
+            0.451,
+            0.603,
+            0.489,
+            0.393,
+            0.299,
+            0.502,
+            0.552,
+            0.432,
+            0.068,
+            0.084,
+            0.463,
+            0.497,
+            0.414,
+            0.314,
+            0.011,
+            0.038,
+            0.09,
+            0.185,
+            0.087,
+            0.132,
+            0.422,
+            0.428,
+            0.374,
+            0.266,
+            0.043,
+            0.031,
+            0.135,
+            0.163,
+            0.132,
+            0.025,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.177,
+            0.482,
+            0.456,
+            0.442,
+            0.278,
+            0.133,
+            0.435,
+            0.55,
+            0.544,
+            0.606,
+            0.472,
+            0.361,
+            0.392,
+            0.374,
+            0.204,
+            0.202,
+            0.432,
+            0.375,
+            0.299,
+            0.004,
+            0,
+            0.435,
+            0.412,
+            0.387,
+            0.352,
+            0.392,
+            0.039,
+            0.052,
+            0.539,
+            0.379,
+            0.242,
+            0.007,
+            0.151,
+            0.461,
+            0.338,
+            0.008,
+            0.097,
+            0.487,
+            0.462,
+            0.286,
+            0.01,
+            0.037,
+            0.17,
+            0.067,
+            0.003,
+            0.377,
+            0.402,
+            0.429,
+            0.214,
+            0.411,
+            0.519,
+            0.554,
+            0.507,
+            0.051,
+            0.009,
+            0.018,
+            0.218,
+            0.206,
+            0.137,
+            0.245,
+            0.423,
+            0.387,
+            0.325,
+            0.152,
+            0.116,
+            0.339,
+            0.353,
+            0.252,
+            0.014,
+            0.001,
+            0
+          ],
+          "hearings": [
+            {
+              "id": "run_f1375f33eeb948f59448.yo.7.t2.h1",
+              "takeId": "run_f1375f33eeb948f59448.yo.7.t2",
+              "listener": {
+                "provider": "elevenlabs",
+                "model": "scribe_v3"
+              },
+              "sharesProviderWithVoice": false,
+              "transcript": "Nígbà tí alẹ́ bá ti lẹ́jú, Wọ́n gàrí mọ̀ pé àkókò ti tó láti lọlé.",
+              "detectedLanguage": "yor",
+              "backTranslation": "",
+              "numbersHeard": [],
+              "namesHeard": [
+                "Wangari"
+              ]
+            }
+          ],
+          "verdict": {
+            "takeId": "run_f1375f33eeb948f59448.yo.7.t2",
+            "outcome": "passed",
+            "reasons": [],
+            "checks": [
+              {
+                "check": "audio",
+                "passed": true,
+                "expected": "clear speech",
+                "observed": "clear speech"
+              },
+              {
+                "check": "timing",
+                "passed": true,
+                "expected": "5800 ms",
+                "observed": "4440 ms"
+              },
+              {
+                "check": "names",
+                "passed": true,
+                "expected": "Wangari",
+                "observed": "Wangari"
+              },
+              {
+                "check": "dropped-words",
+                "passed": true,
+                "expected": "80% of words",
+                "observed": "100% of words"
+              }
+            ],
+            "skipped": [
+              {
+                "check": "meaning",
+                "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+              }
+            ]
+          },
+          "decision": null,
+          "plan": null
+        }
+      },
+      "rejected": {
+        "take": {
+          "id": "run_f1375f33eeb948f59448.yo.7.t1",
+          "unitId": "run_f1375f33eeb948f59448.yo.7",
+          "draftId": "run_f1375f33eeb948f59448.yo.7.d1",
+          "number": 1,
+          "lane": "run",
+          "voice": {
+            "provider": "spitch",
+            "model": "spitch-tts",
+            "voiceId": "funmi"
+          },
+          "spoken": "Nígbà tí alẹ́ bá ti lẹ́ jù, Wangari mọ̀ pé àkókò ti tó láti lọlé.",
+          "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_0501d3a709494a298e0c/run_0501d3a709494a298e0c.yo.7.t1-f1HjkrXpe2CGXCU1vvy5ZNoKeIFh1N.mp3",
+          "tempo": 1,
+          "reusedFrom": "run_0501d3a709494a298e0c.yo.7.t1",
+          "measurement": {
+            "durationMs": 4488,
+            "speechMs": 4488,
+            "leadSilenceMs": 0,
+            "tailSilenceMs": 0,
+            "loudnessLufs": -18.9,
+            "peakDb": -3.2,
+            "slotMs": 5800,
+            "overrunMs": 0
+          },
+          "createdAt": "2026-12-30T06:46:30.839Z"
+        },
+        "peaks": [
+          0,
+          0.059,
+          0.307,
+          0.394,
+          0.367,
+          0.096,
+          0.092,
+          0.502,
+          0.458,
+          0.377,
+          0.336,
+          0.011,
+          0.026,
+          0.029,
+          0.435,
+          0.461,
+          0.52,
+          0.333,
+          0.331,
+          0.543,
+          0.512,
+          0.401,
+          0.058,
+          0.116,
+          0.515,
+          0.454,
+          0.352,
+          0.04,
+          0.036,
+          0.038,
+          0.22,
+          0.111,
+          0.16,
+          0.444,
+          0.521,
+          0.497,
+          0.382,
+          0.094,
+          0.065,
+          0.08,
+          0.167,
+          0.175,
+          0.133,
+          0.034,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.328,
+          0.424,
+          0.477,
+          0.407,
+          0.17,
+          0.16,
+          0.557,
+          0.489,
+          0.611,
+          0.491,
+          0.376,
+          0.377,
+          0.347,
+          0.209,
+          0.192,
+          0.411,
+          0.401,
+          0.317,
+          0.01,
+          0,
+          0.001,
+          0.477,
+          0.414,
+          0.442,
+          0.413,
+          0.536,
+          0.421,
+          0.305,
+          0.004,
+          0.003,
+          0.509,
+          0.339,
+          0.033,
+          0.009,
+          0.447,
+          0.407,
+          0.384,
+          0.032,
+          0.005,
+          0.024,
+          0.127,
+          0.103,
+          0.008,
+          0,
+          0.044,
+          0.444,
+          0.407,
+          0.43,
+          0.269,
+          0.459,
+          0.523,
+          0.502,
+          0.43,
+          0.135,
+          0.005,
+          0.021,
+          0.216,
+          0.24,
+          0.19,
+          0.167,
+          0.31,
+          0.395,
+          0.42,
+          0.394,
+          0.157,
+          0.152,
+          0.338,
+          0.307,
+          0.195,
+          0.002,
+          0
+        ],
+        "hearings": [
+          {
+            "id": "run_f1375f33eeb948f59448.yo.7.t1.h1",
+            "takeId": "run_f1375f33eeb948f59448.yo.7.t1",
+            "listener": {
+              "provider": "elevenlabs",
+              "model": "scribe_v3"
+            },
+            "sharesProviderWithVoice": false,
+            "transcript": "Nígbà tí alẹ́ bá ti lẹ́jú, wọ́n á rí i mọ̀ pé àkókò ti tó láti lọlé.",
+            "detectedLanguage": "yor",
+            "backTranslation": "",
+            "numbersHeard": [],
+            "namesHeard": []
+          },
+          {
+            "id": "run_f1375f33eeb948f59448.yo.7.t1.h2",
+            "takeId": "run_f1375f33eeb948f59448.yo.7.t1",
+            "listener": {
+              "provider": "google",
+              "model": "gemini-transcribe-1"
+            },
+            "sharesProviderWithVoice": false,
+            "transcript": "Nigba ti ale ba ti le ju, won a gari mo pe akoko ti to lati lo ile.",
+            "detectedLanguage": null,
+            "backTranslation": "",
+            "numbersHeard": [],
+            "namesHeard": []
+          }
+        ],
+        "verdict": {
+          "takeId": "run_f1375f33eeb948f59448.yo.7.t1",
+          "outcome": "rejected",
+          "reasons": [
+            "wrong-name"
+          ],
+          "checks": [
+            {
+              "check": "audio",
+              "passed": true,
+              "expected": "clear speech",
+              "observed": "clear speech"
+            },
+            {
+              "check": "timing",
+              "passed": true,
+              "expected": "5800 ms",
+              "observed": "4488 ms"
+            },
+            {
+              "check": "names",
+              "passed": false,
+              "expected": "Wangari",
+              "observed": "not heard"
+            },
+            {
+              "check": "dropped-words",
+              "passed": true,
+              "expected": "80% of words",
+              "observed": "93% of words"
+            }
+          ],
+          "skipped": [
+            {
+              "check": "meaning",
+              "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+            }
+          ]
+        },
+        "decision": {
+          "id": "route_96b1768a3f344076b6d5",
+          "unitId": "run_f1375f33eeb948f59448.yo.7",
+          "takeId": "run_f1375f33eeb948f59448.yo.7.t1",
+          "rule": "R6",
+          "next": "respell the term",
+          "route": {
+            "provider": "spitch",
+            "model": "spitch-tts"
+          },
+          "measured": {
+            "take": 1,
+            "names": "heard not heard, expected Wangari",
+            "overrunMs": 0,
+            "takeLimit": 4,
+            "overrunShare": 0
+          },
+          "createdAt": "2026-12-30T06:46:32.912Z"
+        },
+        "plan": {
+          "rule": "R6",
+          "kind": "respell",
+          "writtenText": null,
+          "spokenText": "Nígbà tí alẹ́ bá ti lẹ́ jù, Wàngárì mọ̀ pé àkókò ti tó láti lọlé.",
+          "respellings": [
+            {
+              "term": "Wangari",
+              "spoken": "Wàngárì"
+            }
+          ]
+        }
+      },
+      "kept": {
+        "take": {
+          "id": "run_f1375f33eeb948f59448.yo.7.t2",
+          "unitId": "run_f1375f33eeb948f59448.yo.7",
+          "draftId": "run_f1375f33eeb948f59448.yo.7.d1",
+          "number": 2,
+          "lane": "run",
+          "voice": {
+            "provider": "spitch",
+            "model": "spitch-tts",
+            "voiceId": "funmi"
+          },
+          "spoken": "Nígbà tí alẹ́ bá ti lẹ́ jù, Wàngárì mọ̀ pé àkókò ti tó láti lọlé.",
+          "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_f1375f33eeb948f59448/run_f1375f33eeb948f59448.yo.7.t2-DF5mF2f10B3Ro5AHNaqQoOaTA4NT5u.mp3",
+          "tempo": 1,
+          "reusedFrom": null,
+          "measurement": {
+            "durationMs": 4440,
+            "speechMs": 4440,
+            "leadSilenceMs": 0,
+            "tailSilenceMs": 0,
+            "loudnessLufs": -18.8,
+            "peakDb": -3.3,
+            "slotMs": 5800,
+            "overrunMs": 0
+          },
+          "createdAt": "2026-12-30T06:46:35.463Z"
+        },
+        "peaks": [
+          0,
+          0.057,
+          0.35,
+          0.419,
+          0.231,
+          0.111,
+          0.466,
+          0.534,
+          0.485,
+          0.406,
+          0.086,
+          0.018,
+          0.053,
+          0.3,
+          0.451,
+          0.603,
+          0.489,
+          0.393,
+          0.299,
+          0.502,
+          0.552,
+          0.432,
+          0.068,
+          0.084,
+          0.463,
+          0.497,
+          0.414,
+          0.314,
+          0.011,
+          0.038,
+          0.09,
+          0.185,
+          0.087,
+          0.132,
+          0.422,
+          0.428,
+          0.374,
+          0.266,
+          0.043,
+          0.031,
+          0.135,
+          0.163,
+          0.132,
+          0.025,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.177,
+          0.482,
+          0.456,
+          0.442,
+          0.278,
+          0.133,
+          0.435,
+          0.55,
+          0.544,
+          0.606,
+          0.472,
+          0.361,
+          0.392,
+          0.374,
+          0.204,
+          0.202,
+          0.432,
+          0.375,
+          0.299,
+          0.004,
+          0,
+          0.435,
+          0.412,
+          0.387,
+          0.352,
+          0.392,
+          0.039,
+          0.052,
+          0.539,
+          0.379,
+          0.242,
+          0.007,
+          0.151,
+          0.461,
+          0.338,
+          0.008,
+          0.097,
+          0.487,
+          0.462,
+          0.286,
+          0.01,
+          0.037,
+          0.17,
+          0.067,
+          0.003,
+          0.377,
+          0.402,
+          0.429,
+          0.214,
+          0.411,
+          0.519,
+          0.554,
+          0.507,
+          0.051,
+          0.009,
+          0.018,
+          0.218,
+          0.206,
+          0.137,
+          0.245,
+          0.423,
+          0.387,
+          0.325,
+          0.152,
+          0.116,
+          0.339,
+          0.353,
+          0.252,
+          0.014,
+          0.001,
+          0
+        ],
+        "hearings": [
+          {
+            "id": "run_f1375f33eeb948f59448.yo.7.t2.h1",
+            "takeId": "run_f1375f33eeb948f59448.yo.7.t2",
+            "listener": {
+              "provider": "elevenlabs",
+              "model": "scribe_v3"
+            },
+            "sharesProviderWithVoice": false,
+            "transcript": "Nígbà tí alẹ́ bá ti lẹ́jú, Wọ́n gàrí mọ̀ pé àkókò ti tó láti lọlé.",
+            "detectedLanguage": "yor",
+            "backTranslation": "",
+            "numbersHeard": [],
+            "namesHeard": [
+              "Wangari"
+            ]
+          }
+        ],
+        "verdict": {
+          "takeId": "run_f1375f33eeb948f59448.yo.7.t2",
+          "outcome": "passed",
+          "reasons": [],
+          "checks": [
+            {
+              "check": "audio",
+              "passed": true,
+              "expected": "clear speech",
+              "observed": "clear speech"
+            },
+            {
+              "check": "timing",
+              "passed": true,
+              "expected": "5800 ms",
+              "observed": "4440 ms"
+            },
+            {
+              "check": "names",
+              "passed": true,
+              "expected": "Wangari",
+              "observed": "Wangari"
+            },
+            {
+              "check": "dropped-words",
+              "passed": true,
+              "expected": "80% of words",
+              "observed": "100% of words"
+            }
+          ],
+          "skipped": [
+            {
+              "check": "meaning",
+              "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+            }
+          ]
+        },
+        "decision": null,
+        "plan": null
+      }
+    },
+    "heard": {
+      "runId": "run_f1375f33eeb948f59448",
+      "title": "A Tiny Seed: The Story of Wangari Maathai",
+      "date": "2026-12-30 06:46:15.630345+00",
+      "language": "yo",
+      "line": {
+        "unitId": "run_f1375f33eeb948f59448.yo.3",
+        "n": 3,
+        "startMs": 12000,
+        "endMs": 14400,
+        "approved": "Wangari loved being outside.",
+        "written": "Wangari fẹ́ràn láti wà ní ìta.",
+        "names": [
+          "Wangari"
+        ],
+        "state": "passedOnRetake",
+        "raw": "passed",
+        "reason": null,
+        "disagreed": false,
+        "approvedBy": null,
+        "takes": [
+          {
+            "take": {
+              "id": "run_f1375f33eeb948f59448.yo.3.t1",
+              "unitId": "run_f1375f33eeb948f59448.yo.3",
+              "draftId": "run_f1375f33eeb948f59448.yo.3.d1",
+              "number": 1,
+              "lane": "run",
+              "voice": {
+                "provider": "spitch",
+                "model": "spitch-tts",
+                "voiceId": "funmi"
+              },
+              "spoken": "Wangari fẹ́ràn láti wà ní ìta.",
+              "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_0501d3a709494a298e0c/run_0501d3a709494a298e0c.yo.3.t1-Ju8ekgnTKhfv8KP0n3MYF1vmPLl3Ma.mp3",
+              "tempo": 1,
+              "reusedFrom": "run_0501d3a709494a298e0c.yo.3.t1",
+              "measurement": {
+                "durationMs": 1920,
+                "speechMs": 1920,
+                "leadSilenceMs": 0,
+                "tailSilenceMs": 0,
+                "loudnessLufs": -18.7,
+                "peakDb": -4.2,
+                "slotMs": 2400,
+                "overrunMs": 0
+              },
+              "createdAt": "2026-12-30T06:46:48.266Z"
+            },
+            "peaks": [
+              0,
+              0,
+              0,
+              0,
+              0.123,
+              0.277,
+              0.437,
+              0.456,
+              0.476,
+              0.5,
+              0.448,
+              0.477,
+              0.465,
+              0.347,
+              0.168,
+              0.178,
+              0.159,
+              0.127,
+              0.101,
+              0.074,
+              0.189,
+              0.222,
+              0.234,
+              0.298,
+              0.333,
+              0.371,
+              0.351,
+              0.32,
+              0.215,
+              0.059,
+              0.032,
+              0.026,
+              0.028,
+              0.02,
+              0.052,
+              0.036,
+              0.409,
+              0.533,
+              0.463,
+              0.481,
+              0.467,
+              0.417,
+              0.409,
+              0.405,
+              0.439,
+              0.476,
+              0.502,
+              0.455,
+              0.417,
+              0.38,
+              0.256,
+              0.27,
+              0.352,
+              0.5,
+              0.491,
+              0.453,
+              0.581,
+              0.485,
+              0.406,
+              0.355,
+              0.201,
+              0.021,
+              0.007,
+              0.006,
+              0.021,
+              0.024,
+              0.023,
+              0.03,
+              0.341,
+              0.328,
+              0.292,
+              0.249,
+              0.24,
+              0.25,
+              0.331,
+              0.37,
+              0.364,
+              0.361,
+              0.345,
+              0.322,
+              0.353,
+              0.276,
+              0.291,
+              0.295,
+              0.167,
+              0.13,
+              0.141,
+              0.139,
+              0.152,
+              0.195,
+              0.229,
+              0.239,
+              0.273,
+              0.263,
+              0.254,
+              0.236,
+              0.205,
+              0.11,
+              0.03,
+              0.006,
+              0.001,
+              0,
+              0,
+              0,
+              0,
+              0.027,
+              0.425,
+              0.409,
+              0.347,
+              0.354,
+              0.351,
+              0.246,
+              0.126,
+              0.05,
+              0.027,
+              0.005,
+              0,
+              0,
+              0,
+              0
+            ],
+            "hearings": [
+              {
+                "id": "run_f1375f33eeb948f59448.yo.3.t1.h1",
+                "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+                "listener": {
+                  "provider": "elevenlabs",
+                  "model": "scribe_v3"
+                },
+                "sharesProviderWithVoice": false,
+                "transcript": "Wangu fẹ́ràn láti wà ní ìta.",
+                "detectedLanguage": "yor",
+                "backTranslation": "",
+                "numbersHeard": [],
+                "namesHeard": []
+              },
+              {
+                "id": "run_f1375f33eeb948f59448.yo.3.t1.h2",
+                "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+                "listener": {
+                  "provider": "google",
+                  "model": "gemini-transcribe-1"
+                },
+                "sharesProviderWithVoice": false,
+                "transcript": "Wọn gbé ìfẹ́hàn láti wà ní ìtà.",
+                "detectedLanguage": null,
+                "backTranslation": "",
+                "numbersHeard": [],
+                "namesHeard": []
+              }
+            ],
+            "verdict": {
+              "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+              "outcome": "rejected",
+              "reasons": [
+                "wrong-name",
+                "words-dropped"
+              ],
+              "checks": [
+                {
+                  "check": "audio",
+                  "passed": true,
+                  "expected": "clear speech",
+                  "observed": "clear speech"
+                },
+                {
+                  "check": "timing",
+                  "passed": true,
+                  "expected": "2400 ms",
+                  "observed": "1920 ms"
+                },
+                {
+                  "check": "names",
+                  "passed": false,
+                  "expected": "Wangari",
+                  "observed": "not heard"
+                },
+                {
+                  "check": "dropped-words",
+                  "passed": true,
+                  "expected": "80% of words",
+                  "observed": "83% of words"
+                }
+              ],
+              "skipped": [
+                {
+                  "check": "meaning",
+                  "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+                }
+              ]
+            },
+            "decision": {
+              "id": "route_1dc632878ad04271a3b9",
+              "unitId": "run_f1375f33eeb948f59448.yo.3",
+              "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+              "rule": "R6",
+              "next": "respell the term",
+              "route": {
+                "provider": "spitch",
+                "model": "spitch-tts"
+              },
+              "measured": {
+                "take": 1,
+                "names": "heard not heard, expected Wangari",
+                "overrunMs": 0,
+                "takeLimit": 4,
+                "overrunShare": 0
+              },
+              "createdAt": "2026-12-30T06:46:50.124Z"
+            },
+            "plan": {
+              "rule": "R6",
+              "kind": "respell",
+              "writtenText": null,
+              "spokenText": "Wángárì fẹ́ràn láti wà ní ìta.",
+              "respellings": [
+                {
+                  "term": "Wangari",
+                  "spoken": "Wángárì"
+                }
+              ]
+            }
+          },
+          {
+            "take": {
+              "id": "run_f1375f33eeb948f59448.yo.3.t2",
+              "unitId": "run_f1375f33eeb948f59448.yo.3",
+              "draftId": "run_f1375f33eeb948f59448.yo.3.d1",
+              "number": 2,
+              "lane": "run",
+              "voice": {
+                "provider": "spitch",
+                "model": "spitch-tts",
+                "voiceId": "funmi"
+              },
+              "spoken": "Wángárì fẹ́ràn láti wà ní ìta.",
+              "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_f1375f33eeb948f59448/run_f1375f33eeb948f59448.yo.3.t2-seO9WgoAoichDFADgs46ONA8AFaa9i.mp3",
+              "tempo": 1,
+              "reusedFrom": null,
+              "measurement": {
+                "durationMs": 2064,
+                "speechMs": 2064,
+                "leadSilenceMs": 0,
+                "tailSilenceMs": 0,
+                "loudnessLufs": -18.6,
+                "peakDb": -4.5,
+                "slotMs": 2400,
+                "overrunMs": 0
+              },
+              "createdAt": "2026-12-30T06:47:02.080Z"
+            },
+            "peaks": [
+              0,
+              0,
+              0,
+              0.012,
+              0.251,
+              0.349,
+              0.417,
+              0.412,
+              0.382,
+              0.41,
+              0.417,
+              0.339,
+              0.278,
+              0.196,
+              0.217,
+              0.202,
+              0.189,
+              0.091,
+              0.253,
+              0.408,
+              0.468,
+              0.478,
+              0.526,
+              0.505,
+              0.507,
+              0.477,
+              0.363,
+              0.36,
+              0.228,
+              0.256,
+              0.257,
+              0.21,
+              0.185,
+              0.104,
+              0.033,
+              0.042,
+              0.036,
+              0.032,
+              0.024,
+              0.015,
+              0.508,
+              0.499,
+              0.496,
+              0.539,
+              0.554,
+              0.542,
+              0.526,
+              0.415,
+              0.398,
+              0.435,
+              0.44,
+              0.406,
+              0.324,
+              0.35,
+              0.239,
+              0.223,
+              0.281,
+              0.349,
+              0.444,
+              0.508,
+              0.465,
+              0.463,
+              0.451,
+              0.398,
+              0.116,
+              0.01,
+              0.004,
+              0.003,
+              0.009,
+              0.023,
+              0.022,
+              0.315,
+              0.308,
+              0.269,
+              0.228,
+              0.222,
+              0.231,
+              0.262,
+              0.343,
+              0.374,
+              0.416,
+              0.436,
+              0.381,
+              0.352,
+              0.349,
+              0.318,
+              0.249,
+              0.119,
+              0.127,
+              0.132,
+              0.133,
+              0.137,
+              0.206,
+              0.258,
+              0.312,
+              0.276,
+              0.313,
+              0.281,
+              0.249,
+              0.189,
+              0.115,
+              0.012,
+              0.003,
+              0,
+              0,
+              0,
+              0,
+              0.014,
+              0.349,
+              0.44,
+              0.417,
+              0.397,
+              0.305,
+              0.185,
+              0.081,
+              0.044,
+              0.009,
+              0,
+              0,
+              0
+            ],
+            "hearings": [
+              {
+                "id": "run_f1375f33eeb948f59448.yo.3.t2.h1",
+                "takeId": "run_f1375f33eeb948f59448.yo.3.t2",
+                "listener": {
+                  "provider": "elevenlabs",
+                  "model": "scribe_v3"
+                },
+                "sharesProviderWithVoice": false,
+                "transcript": "Wọ́n ń gàrí fẹ́ràn láti wà ní ìta.",
+                "detectedLanguage": "yor",
+                "backTranslation": "",
+                "numbersHeard": [],
+                "namesHeard": [
+                  "Wangari"
+                ]
+              }
+            ],
+            "verdict": {
+              "takeId": "run_f1375f33eeb948f59448.yo.3.t2",
+              "outcome": "passed",
+              "reasons": [],
+              "checks": [
+                {
+                  "check": "audio",
+                  "passed": true,
+                  "expected": "clear speech",
+                  "observed": "clear speech"
+                },
+                {
+                  "check": "timing",
+                  "passed": true,
+                  "expected": "2400 ms",
+                  "observed": "2064 ms"
+                },
+                {
+                  "check": "names",
+                  "passed": true,
+                  "expected": "Wangari",
+                  "observed": "Wangari"
+                },
+                {
+                  "check": "dropped-words",
+                  "passed": true,
+                  "expected": "80% of words",
+                  "observed": "100% of words"
+                }
+              ],
+              "skipped": [
+                {
+                  "check": "meaning",
+                  "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+                }
+              ]
+            },
+            "decision": null,
+            "plan": null
+          }
+        ],
+        "kept": {
+          "take": {
+            "id": "run_f1375f33eeb948f59448.yo.3.t2",
+            "unitId": "run_f1375f33eeb948f59448.yo.3",
+            "draftId": "run_f1375f33eeb948f59448.yo.3.d1",
+            "number": 2,
+            "lane": "run",
+            "voice": {
+              "provider": "spitch",
+              "model": "spitch-tts",
+              "voiceId": "funmi"
+            },
+            "spoken": "Wángárì fẹ́ràn láti wà ní ìta.",
+            "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_f1375f33eeb948f59448/run_f1375f33eeb948f59448.yo.3.t2-seO9WgoAoichDFADgs46ONA8AFaa9i.mp3",
+            "tempo": 1,
+            "reusedFrom": null,
+            "measurement": {
+              "durationMs": 2064,
+              "speechMs": 2064,
+              "leadSilenceMs": 0,
+              "tailSilenceMs": 0,
+              "loudnessLufs": -18.6,
+              "peakDb": -4.5,
+              "slotMs": 2400,
+              "overrunMs": 0
+            },
+            "createdAt": "2026-12-30T06:47:02.080Z"
+          },
+          "peaks": [
+            0,
+            0,
+            0,
+            0.012,
+            0.251,
+            0.349,
+            0.417,
+            0.412,
+            0.382,
+            0.41,
+            0.417,
+            0.339,
+            0.278,
+            0.196,
+            0.217,
+            0.202,
+            0.189,
+            0.091,
+            0.253,
+            0.408,
+            0.468,
+            0.478,
+            0.526,
+            0.505,
+            0.507,
+            0.477,
+            0.363,
+            0.36,
+            0.228,
+            0.256,
+            0.257,
+            0.21,
+            0.185,
+            0.104,
+            0.033,
+            0.042,
+            0.036,
+            0.032,
+            0.024,
+            0.015,
+            0.508,
+            0.499,
+            0.496,
+            0.539,
+            0.554,
+            0.542,
+            0.526,
+            0.415,
+            0.398,
+            0.435,
+            0.44,
+            0.406,
+            0.324,
+            0.35,
+            0.239,
+            0.223,
+            0.281,
+            0.349,
+            0.444,
+            0.508,
+            0.465,
+            0.463,
+            0.451,
+            0.398,
+            0.116,
+            0.01,
+            0.004,
+            0.003,
+            0.009,
+            0.023,
+            0.022,
+            0.315,
+            0.308,
+            0.269,
+            0.228,
+            0.222,
+            0.231,
+            0.262,
+            0.343,
+            0.374,
+            0.416,
+            0.436,
+            0.381,
+            0.352,
+            0.349,
+            0.318,
+            0.249,
+            0.119,
+            0.127,
+            0.132,
+            0.133,
+            0.137,
+            0.206,
+            0.258,
+            0.312,
+            0.276,
+            0.313,
+            0.281,
+            0.249,
+            0.189,
+            0.115,
+            0.012,
+            0.003,
+            0,
+            0,
+            0,
+            0,
+            0.014,
+            0.349,
+            0.44,
+            0.417,
+            0.397,
+            0.305,
+            0.185,
+            0.081,
+            0.044,
+            0.009,
+            0,
+            0,
+            0
+          ],
+          "hearings": [
+            {
+              "id": "run_f1375f33eeb948f59448.yo.3.t2.h1",
+              "takeId": "run_f1375f33eeb948f59448.yo.3.t2",
+              "listener": {
+                "provider": "elevenlabs",
+                "model": "scribe_v3"
+              },
+              "sharesProviderWithVoice": false,
+              "transcript": "Wọ́n ń gàrí fẹ́ràn láti wà ní ìta.",
+              "detectedLanguage": "yor",
+              "backTranslation": "",
+              "numbersHeard": [],
+              "namesHeard": [
+                "Wangari"
+              ]
+            }
+          ],
+          "verdict": {
+            "takeId": "run_f1375f33eeb948f59448.yo.3.t2",
+            "outcome": "passed",
+            "reasons": [],
+            "checks": [
+              {
+                "check": "audio",
+                "passed": true,
+                "expected": "clear speech",
+                "observed": "clear speech"
+              },
+              {
+                "check": "timing",
+                "passed": true,
+                "expected": "2400 ms",
+                "observed": "2064 ms"
+              },
+              {
+                "check": "names",
+                "passed": true,
+                "expected": "Wangari",
+                "observed": "Wangari"
+              },
+              {
+                "check": "dropped-words",
+                "passed": true,
+                "expected": "80% of words",
+                "observed": "100% of words"
+              }
+            ],
+            "skipped": [
+              {
+                "check": "meaning",
+                "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+              }
+            ]
+          },
+          "decision": null,
+          "plan": null
+        }
+      },
+      "rejected": {
+        "take": {
+          "id": "run_f1375f33eeb948f59448.yo.3.t1",
+          "unitId": "run_f1375f33eeb948f59448.yo.3",
+          "draftId": "run_f1375f33eeb948f59448.yo.3.d1",
+          "number": 1,
+          "lane": "run",
+          "voice": {
+            "provider": "spitch",
+            "model": "spitch-tts",
+            "voiceId": "funmi"
+          },
+          "spoken": "Wangari fẹ́ràn láti wà ní ìta.",
+          "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_0501d3a709494a298e0c/run_0501d3a709494a298e0c.yo.3.t1-Ju8ekgnTKhfv8KP0n3MYF1vmPLl3Ma.mp3",
+          "tempo": 1,
+          "reusedFrom": "run_0501d3a709494a298e0c.yo.3.t1",
+          "measurement": {
+            "durationMs": 1920,
+            "speechMs": 1920,
+            "leadSilenceMs": 0,
+            "tailSilenceMs": 0,
+            "loudnessLufs": -18.7,
+            "peakDb": -4.2,
+            "slotMs": 2400,
+            "overrunMs": 0
+          },
+          "createdAt": "2026-12-30T06:46:48.266Z"
+        },
+        "peaks": [
+          0,
+          0,
+          0,
+          0,
+          0.123,
+          0.277,
+          0.437,
+          0.456,
+          0.476,
+          0.5,
+          0.448,
+          0.477,
+          0.465,
+          0.347,
+          0.168,
+          0.178,
+          0.159,
+          0.127,
+          0.101,
+          0.074,
+          0.189,
+          0.222,
+          0.234,
+          0.298,
+          0.333,
+          0.371,
+          0.351,
+          0.32,
+          0.215,
+          0.059,
+          0.032,
+          0.026,
+          0.028,
+          0.02,
+          0.052,
+          0.036,
+          0.409,
+          0.533,
+          0.463,
+          0.481,
+          0.467,
+          0.417,
+          0.409,
+          0.405,
+          0.439,
+          0.476,
+          0.502,
+          0.455,
+          0.417,
+          0.38,
+          0.256,
+          0.27,
+          0.352,
+          0.5,
+          0.491,
+          0.453,
+          0.581,
+          0.485,
+          0.406,
+          0.355,
+          0.201,
+          0.021,
+          0.007,
+          0.006,
+          0.021,
+          0.024,
+          0.023,
+          0.03,
+          0.341,
+          0.328,
+          0.292,
+          0.249,
+          0.24,
+          0.25,
+          0.331,
+          0.37,
+          0.364,
+          0.361,
+          0.345,
+          0.322,
+          0.353,
+          0.276,
+          0.291,
+          0.295,
+          0.167,
+          0.13,
+          0.141,
+          0.139,
+          0.152,
+          0.195,
+          0.229,
+          0.239,
+          0.273,
+          0.263,
+          0.254,
+          0.236,
+          0.205,
+          0.11,
+          0.03,
+          0.006,
+          0.001,
+          0,
+          0,
+          0,
+          0,
+          0.027,
+          0.425,
+          0.409,
+          0.347,
+          0.354,
+          0.351,
+          0.246,
+          0.126,
+          0.05,
+          0.027,
+          0.005,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hearings": [
+          {
+            "id": "run_f1375f33eeb948f59448.yo.3.t1.h1",
+            "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+            "listener": {
+              "provider": "elevenlabs",
+              "model": "scribe_v3"
+            },
+            "sharesProviderWithVoice": false,
+            "transcript": "Wangu fẹ́ràn láti wà ní ìta.",
+            "detectedLanguage": "yor",
+            "backTranslation": "",
+            "numbersHeard": [],
+            "namesHeard": []
+          },
+          {
+            "id": "run_f1375f33eeb948f59448.yo.3.t1.h2",
+            "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+            "listener": {
+              "provider": "google",
+              "model": "gemini-transcribe-1"
+            },
+            "sharesProviderWithVoice": false,
+            "transcript": "Wọn gbé ìfẹ́hàn láti wà ní ìtà.",
+            "detectedLanguage": null,
+            "backTranslation": "",
+            "numbersHeard": [],
+            "namesHeard": []
+          }
+        ],
+        "verdict": {
+          "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+          "outcome": "rejected",
+          "reasons": [
+            "wrong-name",
+            "words-dropped"
+          ],
+          "checks": [
+            {
+              "check": "audio",
+              "passed": true,
+              "expected": "clear speech",
+              "observed": "clear speech"
+            },
+            {
+              "check": "timing",
+              "passed": true,
+              "expected": "2400 ms",
+              "observed": "1920 ms"
+            },
+            {
+              "check": "names",
+              "passed": false,
+              "expected": "Wangari",
+              "observed": "not heard"
+            },
+            {
+              "check": "dropped-words",
+              "passed": true,
+              "expected": "80% of words",
+              "observed": "83% of words"
+            }
+          ],
+          "skipped": [
+            {
+              "check": "meaning",
+              "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+            }
+          ]
+        },
+        "decision": {
+          "id": "route_1dc632878ad04271a3b9",
+          "unitId": "run_f1375f33eeb948f59448.yo.3",
+          "takeId": "run_f1375f33eeb948f59448.yo.3.t1",
+          "rule": "R6",
+          "next": "respell the term",
+          "route": {
+            "provider": "spitch",
+            "model": "spitch-tts"
+          },
+          "measured": {
+            "take": 1,
+            "names": "heard not heard, expected Wangari",
+            "overrunMs": 0,
+            "takeLimit": 4,
+            "overrunShare": 0
+          },
+          "createdAt": "2026-12-30T06:46:50.124Z"
+        },
+        "plan": {
+          "rule": "R6",
+          "kind": "respell",
+          "writtenText": null,
+          "spokenText": "Wángárì fẹ́ràn láti wà ní ìta.",
+          "respellings": [
+            {
+              "term": "Wangari",
+              "spoken": "Wángárì"
+            }
+          ]
+        }
+      },
+      "kept": {
+        "take": {
+          "id": "run_f1375f33eeb948f59448.yo.3.t2",
+          "unitId": "run_f1375f33eeb948f59448.yo.3",
+          "draftId": "run_f1375f33eeb948f59448.yo.3.d1",
+          "number": 2,
+          "lane": "run",
+          "voice": {
+            "provider": "spitch",
+            "model": "spitch-tts",
+            "voiceId": "funmi"
+          },
+          "spoken": "Wángárì fẹ́ràn láti wà ní ìta.",
+          "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_f1375f33eeb948f59448/run_f1375f33eeb948f59448.yo.3.t2-seO9WgoAoichDFADgs46ONA8AFaa9i.mp3",
+          "tempo": 1,
+          "reusedFrom": null,
+          "measurement": {
+            "durationMs": 2064,
+            "speechMs": 2064,
+            "leadSilenceMs": 0,
+            "tailSilenceMs": 0,
+            "loudnessLufs": -18.6,
+            "peakDb": -4.5,
+            "slotMs": 2400,
+            "overrunMs": 0
+          },
+          "createdAt": "2026-12-30T06:47:02.080Z"
+        },
+        "peaks": [
+          0,
+          0,
+          0,
+          0.012,
+          0.251,
+          0.349,
+          0.417,
+          0.412,
+          0.382,
+          0.41,
+          0.417,
+          0.339,
+          0.278,
+          0.196,
+          0.217,
+          0.202,
+          0.189,
+          0.091,
+          0.253,
+          0.408,
+          0.468,
+          0.478,
+          0.526,
+          0.505,
+          0.507,
+          0.477,
+          0.363,
+          0.36,
+          0.228,
+          0.256,
+          0.257,
+          0.21,
+          0.185,
+          0.104,
+          0.033,
+          0.042,
+          0.036,
+          0.032,
+          0.024,
+          0.015,
+          0.508,
+          0.499,
+          0.496,
+          0.539,
+          0.554,
+          0.542,
+          0.526,
+          0.415,
+          0.398,
+          0.435,
+          0.44,
+          0.406,
+          0.324,
+          0.35,
+          0.239,
+          0.223,
+          0.281,
+          0.349,
+          0.444,
+          0.508,
+          0.465,
+          0.463,
+          0.451,
+          0.398,
+          0.116,
+          0.01,
+          0.004,
+          0.003,
+          0.009,
+          0.023,
+          0.022,
+          0.315,
+          0.308,
+          0.269,
+          0.228,
+          0.222,
+          0.231,
+          0.262,
+          0.343,
+          0.374,
+          0.416,
+          0.436,
+          0.381,
+          0.352,
+          0.349,
+          0.318,
+          0.249,
+          0.119,
+          0.127,
+          0.132,
+          0.133,
+          0.137,
+          0.206,
+          0.258,
+          0.312,
+          0.276,
+          0.313,
+          0.281,
+          0.249,
+          0.189,
+          0.115,
+          0.012,
+          0.003,
+          0,
+          0,
+          0,
+          0,
+          0.014,
+          0.349,
+          0.44,
+          0.417,
+          0.397,
+          0.305,
+          0.185,
+          0.081,
+          0.044,
+          0.009,
+          0,
+          0,
+          0
+        ],
+        "hearings": [
+          {
+            "id": "run_f1375f33eeb948f59448.yo.3.t2.h1",
+            "takeId": "run_f1375f33eeb948f59448.yo.3.t2",
+            "listener": {
+              "provider": "elevenlabs",
+              "model": "scribe_v3"
+            },
+            "sharesProviderWithVoice": false,
+            "transcript": "Wọ́n ń gàrí fẹ́ràn láti wà ní ìta.",
+            "detectedLanguage": "yor",
+            "backTranslation": "",
+            "numbersHeard": [],
+            "namesHeard": [
+              "Wangari"
+            ]
+          }
+        ],
+        "verdict": {
+          "takeId": "run_f1375f33eeb948f59448.yo.3.t2",
+          "outcome": "passed",
+          "reasons": [],
+          "checks": [
+            {
+              "check": "audio",
+              "passed": true,
+              "expected": "clear speech",
+              "observed": "clear speech"
+            },
+            {
+              "check": "timing",
+              "passed": true,
+              "expected": "2400 ms",
+              "observed": "2064 ms"
+            },
+            {
+              "check": "names",
+              "passed": true,
+              "expected": "Wangari",
+              "observed": "Wangari"
+            },
+            {
+              "check": "dropped-words",
+              "passed": true,
+              "expected": "80% of words",
+              "observed": "100% of words"
+            }
+          ],
+          "skipped": [
+            {
+              "check": "meaning",
+              "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+            }
+          ]
+        },
+        "decision": null,
+        "plan": null
+      }
+    },
+    "slot": {
+      "runId": "run_e7d90c1c732d4becb75d",
+      "title": "Say the Number",
+      "date": "2026-12-30 06:54:26.921434+00",
+      "language": "ha",
+      "line": {
+        "unitId": "run_e7d90c1c732d4becb75d.ha.6",
+        "n": 6,
+        "startMs": 22500,
+        "endMs": 26200,
+        "approved": "For 3 years, they agreed every order by phone.",
+        "written": "Shekaru 3 suna amincewa da kowane umarni ta waya.",
+        "names": [],
+        "state": "passedOnRetake",
+        "raw": "passed",
+        "reason": null,
+        "disagreed": false,
+        "approvedBy": null,
+        "takes": [
+          {
+            "take": {
+              "id": "run_e7d90c1c732d4becb75d.ha.6.t1",
+              "unitId": "run_e7d90c1c732d4becb75d.ha.6",
+              "draftId": "run_e7d90c1c732d4becb75d.ha.6.d1",
+              "number": 1,
+              "lane": "run",
+              "voice": {
+                "provider": "elevenlabs",
+                "model": "eleven_v4",
+                "voiceId": "JBFqnCBsd6RMkjVDRZzb"
+              },
+              "spoken": "Shekaru 3 suna amincewa da kowane umarni ta waya.",
+              "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_e7d90c1c732d4becb75d/run_e7d90c1c732d4becb75d.ha.6.t1-G2IJTNMD3aHtCkZK4GRmJY2bZamgfz.mp3",
+              "tempo": 1,
+              "reusedFrom": null,
+              "measurement": {
+                "durationMs": 4127,
+                "speechMs": 3929,
+                "leadSilenceMs": 0,
+                "tailSilenceMs": 198,
+                "loudnessLufs": -21.3,
+                "peakDb": -4.1,
+                "slotMs": 3700,
+                "overrunMs": 229
+              },
+              "createdAt": "2026-12-30T06:54:53.338Z"
+            },
+            "peaks": [
+              0.003,
+              0.044,
+              0.081,
+              0.147,
+              0.376,
+              0.565,
+              0.212,
+              0.17,
+              0.225,
+              0.369,
+              0.43,
+              0.55,
+              0.491,
+              0.401,
+              0.406,
+              0.366,
+              0.185,
+              0.047,
+              0.199,
+              0.237,
+              0.069,
+              0.009,
+              0.043,
+              0.136,
+              0.212,
+              0.206,
+              0.114,
+              0.074,
+              0.047,
+              0.037,
+              0.25,
+              0.268,
+              0.304,
+              0.345,
+              0.164,
+              0.011,
+              0.326,
+              0.504,
+              0.286,
+              0.234,
+              0.346,
+              0.298,
+              0.312,
+              0.246,
+              0.094,
+              0.029,
+              0.093,
+              0.118,
+              0.225,
+              0.204,
+              0.235,
+              0.295,
+              0.264,
+              0.305,
+              0.361,
+              0.281,
+              0.245,
+              0.259,
+              0.118,
+              0.022,
+              0.003,
+              0.034,
+              0.169,
+              0.267,
+              0.161,
+              0.008,
+              0.001,
+              0.001,
+              0.035,
+              0.085,
+              0.065,
+              0.194,
+              0.221,
+              0.186,
+              0.23,
+              0.197,
+              0.186,
+              0.372,
+              0.414,
+              0.362,
+              0.283,
+              0.266,
+              0.35,
+              0.105,
+              0.016,
+              0.105,
+              0.324,
+              0.285,
+              0.306,
+              0.35,
+              0.346,
+              0.307,
+              0.281,
+              0.153,
+              0.194,
+              0.298,
+              0.317,
+              0.273,
+              0.212,
+              0.047,
+              0.117,
+              0.092,
+              0.285,
+              0.331,
+              0.316,
+              0.186,
+              0.176,
+              0.265,
+              0.282,
+              0.151,
+              0.159,
+              0.158,
+              0.115,
+              0.093,
+              0.071,
+              0.018,
+              0.008,
+              0.001,
+              0,
+              0
+            ],
+            "hearings": [
+              {
+                "id": "run_e7d90c1c732d4becb75d.ha.6.t1.h1",
+                "takeId": "run_e7d90c1c732d4becb75d.ha.6.t1",
+                "listener": {
+                  "provider": "google",
+                  "model": "gemini-transcribe-1"
+                },
+                "sharesProviderWithVoice": false,
+                "transcript": "Shekaru uku su na amincewa da kowane umarni ta waya.",
+                "detectedLanguage": null,
+                "backTranslation": "",
+                "numbersHeard": [
+                  "3"
+                ],
+                "namesHeard": []
+              }
+            ],
+            "verdict": {
+              "takeId": "run_e7d90c1c732d4becb75d.ha.6.t1",
+              "outcome": "rejected",
+              "reasons": [
+                "overrun"
+              ],
+              "checks": [
+                {
+                  "check": "audio",
+                  "passed": true,
+                  "expected": "clear speech",
+                  "observed": "clear speech"
+                },
+                {
+                  "check": "timing",
+                  "passed": false,
+                  "expected": "3700 ms",
+                  "observed": "3929 ms"
+                },
+                {
+                  "check": "numbers",
+                  "passed": true,
+                  "expected": "3",
+                  "observed": "3"
+                }
+              ],
+              "skipped": [
+                {
+                  "check": "meaning",
+                  "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+                },
+                {
+                  "check": "dropped-words",
+                  "why": "It failed 1 of 5 clean takes, so it is off for Hausa."
+                }
+              ]
+            },
+            "decision": {
+              "id": "route_96cb7d76f99047448ccf",
+              "unitId": "run_e7d90c1c732d4becb75d.ha.6",
+              "takeId": "run_e7d90c1c732d4becb75d.ha.6.t1",
+              "rule": "R3",
+              "next": "tighten the take, then listen again",
+              "route": {
+                "provider": "elevenlabs",
+                "model": "eleven_v4"
+              },
+              "measured": {
+                "take": 1,
+                "timing": "heard 3929 ms, expected 3700 ms",
+                "overrunMs": 229,
+                "takeLimit": 4,
+                "overrunShare": 0.062
+              },
+              "createdAt": "2026-12-30T06:54:54.620Z"
+            },
+            "plan": {
+              "rule": "R3",
+              "kind": "fit",
+              "writtenText": null,
+              "spokenText": "Shekaru 3 suna amincewa da kowane umarni ta waya.",
+              "respellings": []
+            }
+          },
+          {
+            "take": {
+              "id": "run_e7d90c1c732d4becb75d.ha.6.t2",
+              "unitId": "run_e7d90c1c732d4becb75d.ha.6",
+              "draftId": "run_e7d90c1c732d4becb75d.ha.6.d1",
+              "number": 2,
+              "lane": "run",
+              "voice": {
+                "provider": "elevenlabs",
+                "model": "eleven_v4",
+                "voiceId": "JBFqnCBsd6RMkjVDRZzb"
+              },
+              "spoken": "Shekaru 3 suna amincewa da kowane umarni ta waya.",
+              "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_e7d90c1c732d4becb75d/run_e7d90c1c732d4becb75d.ha.6.t2-YNov5p5kEJqZjL4oXIj08YLeDPrOeS.mp3",
+              "tempo": 1.0618918918918918,
+              "reusedFrom": null,
+              "measurement": {
+                "durationMs": 3892,
+                "speechMs": 3892,
+                "leadSilenceMs": 0,
+                "tailSilenceMs": 0,
+                "loudnessLufs": -21.7,
+                "peakDb": -4.6,
+                "slotMs": 3700,
+                "overrunMs": 192
+              },
+              "createdAt": "2026-12-30T06:54:54.816Z"
+            },
+            "peaks": [
+              0.005,
+              0.042,
+              0.121,
+              0.144,
+              0.358,
+              0.555,
+              0.195,
+              0.167,
+              0.219,
+              0.351,
+              0.387,
+              0.509,
+              0.488,
+              0.378,
+              0.384,
+              0.367,
+              0.195,
+              0.045,
+              0.148,
+              0.225,
+              0.098,
+              0.04,
+              0.041,
+              0.169,
+              0.201,
+              0.196,
+              0.11,
+              0.066,
+              0.048,
+              0.039,
+              0.235,
+              0.251,
+              0.28,
+              0.336,
+              0.184,
+              0.01,
+              0.285,
+              0.451,
+              0.325,
+              0.225,
+              0.324,
+              0.251,
+              0.299,
+              0.244,
+              0.103,
+              0.026,
+              0.051,
+              0.105,
+              0.135,
+              0.196,
+              0.225,
+              0.28,
+              0.263,
+              0.287,
+              0.34,
+              0.269,
+              0.23,
+              0.246,
+              0.114,
+              0.023,
+              0.005,
+              0.033,
+              0.155,
+              0.251,
+              0.152,
+              0.008,
+              0.002,
+              0.001,
+              0.033,
+              0.081,
+              0.061,
+              0.169,
+              0.21,
+              0.174,
+              0.217,
+              0.186,
+              0.177,
+              0.356,
+              0.393,
+              0.354,
+              0.269,
+              0.241,
+              0.339,
+              0.17,
+              0.015,
+              0.14,
+              0.308,
+              0.273,
+              0.292,
+              0.323,
+              0.333,
+              0.3,
+              0.254,
+              0.095,
+              0.184,
+              0.207,
+              0.297,
+              0.273,
+              0.215,
+              0.08,
+              0.112,
+              0.089,
+              0.269,
+              0.303,
+              0.313,
+              0.224,
+              0.156,
+              0.257,
+              0.268,
+              0.175,
+              0.139,
+              0.163,
+              0.135,
+              0.089,
+              0.081,
+              0.029,
+              0.015,
+              0.005,
+              0,
+              0
+            ],
+            "hearings": [
+              {
+                "id": "run_e7d90c1c732d4becb75d.ha.6.t2.h1",
+                "takeId": "run_e7d90c1c732d4becb75d.ha.6.t2",
+                "listener": {
+                  "provider": "google",
+                  "model": "gemini-transcribe-1"
+                },
+                "sharesProviderWithVoice": false,
+                "transcript": "Shekaru uku suna amincewa da kowanne umarni ta waya.",
+                "detectedLanguage": null,
+                "backTranslation": "",
+                "numbersHeard": [
+                  "3"
+                ],
+                "namesHeard": []
+              }
+            ],
+            "verdict": {
+              "takeId": "run_e7d90c1c732d4becb75d.ha.6.t2",
+              "outcome": "rejected",
+              "reasons": [
+                "overrun"
+              ],
+              "checks": [
+                {
+                  "check": "audio",
+                  "passed": true,
+                  "expected": "clear speech",
+                  "observed": "clear speech"
+                },
+                {
+                  "check": "timing",
+                  "passed": false,
+                  "expected": "3700 ms",
+                  "observed": "3892 ms"
+                },
+                {
+                  "check": "numbers",
+                  "passed": true,
+                  "expected": "3",
+                  "observed": "3"
+                }
+              ],
+              "skipped": [
+                {
+                  "check": "meaning",
+                  "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+                },
+                {
+                  "check": "dropped-words",
+                  "why": "It failed 1 of 5 clean takes, so it is off for Hausa."
+                }
+              ]
+            },
+            "decision": {
+              "id": "route_b878957828f0448ea178",
+              "unitId": "run_e7d90c1c732d4becb75d.ha.6",
+              "takeId": "run_e7d90c1c732d4becb75d.ha.6.t2",
+              "rule": "R3",
+              "next": "tighten the take, then listen again",
+              "route": {
+                "provider": "elevenlabs",
+                "model": "eleven_v4"
+              },
+              "measured": {
+                "take": 2,
+                "timing": "heard 3892 ms, expected 3700 ms",
+                "overrunMs": 192,
+                "takeLimit": 4,
+                "overrunShare": 0.052
+              },
+              "createdAt": "2026-12-30T06:54:56.171Z"
+            },
+            "plan": {
+              "rule": "R3",
+              "kind": "fit",
+              "writtenText": null,
+              "spokenText": "Shekaru 3 suna amincewa da kowane umarni ta waya.",
+              "respellings": []
+            }
+          },
+          {
+            "take": {
+              "id": "run_e7d90c1c732d4becb75d.ha.6.t3",
+              "unitId": "run_e7d90c1c732d4becb75d.ha.6",
+              "draftId": "run_e7d90c1c732d4becb75d.ha.6.d1",
+              "number": 3,
+              "lane": "run",
+              "voice": {
+                "provider": "elevenlabs",
+                "model": "eleven_v4",
+                "voiceId": "JBFqnCBsd6RMkjVDRZzb"
+              },
+              "spoken": "Shekaru 3 suna amincewa da kowane umarni ta waya.",
+              "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_e7d90c1c732d4becb75d/run_e7d90c1c732d4becb75d.ha.6.t3-IroHlI0wuLRwAoSMDWwWAkaa0zpw6x.mp3",
+              "tempo": 1.0518918918918918,
+              "reusedFrom": null,
+              "measurement": {
+                "durationMs": 3683,
+                "speechMs": 3683,
+                "leadSilenceMs": 0,
+                "tailSilenceMs": 0,
+                "loudnessLufs": -22.1,
+                "peakDb": -5,
+                "slotMs": 3700,
+                "overrunMs": 0
+              },
+              "createdAt": "2026-12-30T06:54:56.357Z"
+            },
+            "peaks": [
+              0.004,
+              0.039,
+              0.065,
+              0.137,
+              0.227,
+              0.523,
+              0.374,
+              0.204,
+              0.224,
+              0.323,
+              0.361,
+              0.464,
+              0.472,
+              0.361,
+              0.354,
+              0.374,
+              0.184,
+              0.042,
+              0.142,
+              0.214,
+              0.193,
+              0.012,
+              0.039,
+              0.16,
+              0.191,
+              0.187,
+              0.12,
+              0.08,
+              0.045,
+              0.035,
+              0.225,
+              0.228,
+              0.25,
+              0.321,
+              0.241,
+              0.066,
+              0.276,
+              0.438,
+              0.392,
+              0.212,
+              0.306,
+              0.24,
+              0.284,
+              0.252,
+              0.13,
+              0.028,
+              0.053,
+              0.093,
+              0.104,
+              0.2,
+              0.22,
+              0.249,
+              0.265,
+              0.235,
+              0.321,
+              0.257,
+              0.213,
+              0.234,
+              0.205,
+              0.054,
+              0.011,
+              0.03,
+              0.153,
+              0.237,
+              0.145,
+              0.009,
+              0.003,
+              0.001,
+              0.031,
+              0.077,
+              0.056,
+              0.054,
+              0.199,
+              0.16,
+              0.208,
+              0.175,
+              0.161,
+              0.338,
+              0.372,
+              0.369,
+              0.255,
+              0.228,
+              0.32,
+              0.19,
+              0.064,
+              0.201,
+              0.291,
+              0.26,
+              0.275,
+              0.276,
+              0.316,
+              0.311,
+              0.252,
+              0.165,
+              0.156,
+              0.198,
+              0.287,
+              0.256,
+              0.213,
+              0.165,
+              0.109,
+              0.078,
+              0.245,
+              0.27,
+              0.298,
+              0.272,
+              0.148,
+              0.167,
+              0.25,
+              0.225,
+              0.126,
+              0.145,
+              0.14,
+              0.106,
+              0.084,
+              0.06,
+              0.016,
+              0.006,
+              0.002,
+              0
+            ],
+            "hearings": [
+              {
+                "id": "run_e7d90c1c732d4becb75d.ha.6.t3.h1",
+                "takeId": "run_e7d90c1c732d4becb75d.ha.6.t3",
+                "listener": {
+                  "provider": "google",
+                  "model": "gemini-transcribe-1"
+                },
+                "sharesProviderWithVoice": false,
+                "transcript": "Shekaru uku suna amincewa da kowanne umarni ta waya.",
+                "detectedLanguage": null,
+                "backTranslation": "",
+                "numbersHeard": [
+                  "3"
+                ],
+                "namesHeard": []
+              }
+            ],
+            "verdict": {
+              "takeId": "run_e7d90c1c732d4becb75d.ha.6.t3",
+              "outcome": "passed",
+              "reasons": [],
+              "checks": [
+                {
+                  "check": "audio",
+                  "passed": true,
+                  "expected": "clear speech",
+                  "observed": "clear speech"
+                },
+                {
+                  "check": "timing",
+                  "passed": true,
+                  "expected": "3700 ms",
+                  "observed": "3683 ms"
+                },
+                {
+                  "check": "numbers",
+                  "passed": true,
+                  "expected": "3",
+                  "observed": "3"
+                }
+              ],
+              "skipped": [
+                {
+                  "check": "meaning",
+                  "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+                },
+                {
+                  "check": "dropped-words",
+                  "why": "It failed 1 of 5 clean takes, so it is off for Hausa."
+                }
+              ]
+            },
+            "decision": null,
+            "plan": null
+          }
+        ],
+        "kept": {
+          "take": {
+            "id": "run_e7d90c1c732d4becb75d.ha.6.t3",
+            "unitId": "run_e7d90c1c732d4becb75d.ha.6",
+            "draftId": "run_e7d90c1c732d4becb75d.ha.6.d1",
+            "number": 3,
+            "lane": "run",
+            "voice": {
+              "provider": "elevenlabs",
+              "model": "eleven_v4",
+              "voiceId": "JBFqnCBsd6RMkjVDRZzb"
+            },
+            "spoken": "Shekaru 3 suna amincewa da kowane umarni ta waya.",
+            "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_e7d90c1c732d4becb75d/run_e7d90c1c732d4becb75d.ha.6.t3-IroHlI0wuLRwAoSMDWwWAkaa0zpw6x.mp3",
+            "tempo": 1.0518918918918918,
+            "reusedFrom": null,
+            "measurement": {
+              "durationMs": 3683,
+              "speechMs": 3683,
+              "leadSilenceMs": 0,
+              "tailSilenceMs": 0,
+              "loudnessLufs": -22.1,
+              "peakDb": -5,
+              "slotMs": 3700,
+              "overrunMs": 0
+            },
+            "createdAt": "2026-12-30T06:54:56.357Z"
+          },
+          "peaks": [
+            0.004,
+            0.039,
+            0.065,
+            0.137,
+            0.227,
+            0.523,
+            0.374,
+            0.204,
+            0.224,
+            0.323,
+            0.361,
+            0.464,
+            0.472,
+            0.361,
+            0.354,
+            0.374,
+            0.184,
+            0.042,
+            0.142,
+            0.214,
+            0.193,
+            0.012,
+            0.039,
+            0.16,
+            0.191,
+            0.187,
+            0.12,
+            0.08,
+            0.045,
+            0.035,
+            0.225,
+            0.228,
+            0.25,
+            0.321,
+            0.241,
+            0.066,
+            0.276,
+            0.438,
+            0.392,
+            0.212,
+            0.306,
+            0.24,
+            0.284,
+            0.252,
+            0.13,
+            0.028,
+            0.053,
+            0.093,
+            0.104,
+            0.2,
+            0.22,
+            0.249,
+            0.265,
+            0.235,
+            0.321,
+            0.257,
+            0.213,
+            0.234,
+            0.205,
+            0.054,
+            0.011,
+            0.03,
+            0.153,
+            0.237,
+            0.145,
+            0.009,
+            0.003,
+            0.001,
+            0.031,
+            0.077,
+            0.056,
+            0.054,
+            0.199,
+            0.16,
+            0.208,
+            0.175,
+            0.161,
+            0.338,
+            0.372,
+            0.369,
+            0.255,
+            0.228,
+            0.32,
+            0.19,
+            0.064,
+            0.201,
+            0.291,
+            0.26,
+            0.275,
+            0.276,
+            0.316,
+            0.311,
+            0.252,
+            0.165,
+            0.156,
+            0.198,
+            0.287,
+            0.256,
+            0.213,
+            0.165,
+            0.109,
+            0.078,
+            0.245,
+            0.27,
+            0.298,
+            0.272,
+            0.148,
+            0.167,
+            0.25,
+            0.225,
+            0.126,
+            0.145,
+            0.14,
+            0.106,
+            0.084,
+            0.06,
+            0.016,
+            0.006,
+            0.002,
+            0
+          ],
+          "hearings": [
+            {
+              "id": "run_e7d90c1c732d4becb75d.ha.6.t3.h1",
+              "takeId": "run_e7d90c1c732d4becb75d.ha.6.t3",
+              "listener": {
+                "provider": "google",
+                "model": "gemini-transcribe-1"
+              },
+              "sharesProviderWithVoice": false,
+              "transcript": "Shekaru uku suna amincewa da kowanne umarni ta waya.",
+              "detectedLanguage": null,
+              "backTranslation": "",
+              "numbersHeard": [
+                "3"
+              ],
+              "namesHeard": []
+            }
+          ],
+          "verdict": {
+            "takeId": "run_e7d90c1c732d4becb75d.ha.6.t3",
+            "outcome": "passed",
+            "reasons": [],
+            "checks": [
+              {
+                "check": "audio",
+                "passed": true,
+                "expected": "clear speech",
+                "observed": "clear speech"
+              },
+              {
+                "check": "timing",
+                "passed": true,
+                "expected": "3700 ms",
+                "observed": "3683 ms"
+              },
+              {
+                "check": "numbers",
+                "passed": true,
+                "expected": "3",
+                "observed": "3"
+              }
+            ],
+            "skipped": [
+              {
+                "check": "meaning",
+                "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+              },
+              {
+                "check": "dropped-words",
+                "why": "It failed 1 of 5 clean takes, so it is off for Hausa."
+              }
+            ]
+          },
+          "decision": null,
+          "plan": null
+        }
+      },
+      "rejected": {
+        "take": {
+          "id": "run_e7d90c1c732d4becb75d.ha.6.t1",
+          "unitId": "run_e7d90c1c732d4becb75d.ha.6",
+          "draftId": "run_e7d90c1c732d4becb75d.ha.6.d1",
+          "number": 1,
+          "lane": "run",
+          "voice": {
+            "provider": "elevenlabs",
+            "model": "eleven_v4",
+            "voiceId": "JBFqnCBsd6RMkjVDRZzb"
+          },
+          "spoken": "Shekaru 3 suna amincewa da kowane umarni ta waya.",
+          "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_e7d90c1c732d4becb75d/run_e7d90c1c732d4becb75d.ha.6.t1-G2IJTNMD3aHtCkZK4GRmJY2bZamgfz.mp3",
+          "tempo": 1,
+          "reusedFrom": null,
+          "measurement": {
+            "durationMs": 4127,
+            "speechMs": 3929,
+            "leadSilenceMs": 0,
+            "tailSilenceMs": 198,
+            "loudnessLufs": -21.3,
+            "peakDb": -4.1,
+            "slotMs": 3700,
+            "overrunMs": 229
+          },
+          "createdAt": "2026-12-30T06:54:53.338Z"
+        },
+        "peaks": [
+          0.003,
+          0.044,
+          0.081,
+          0.147,
+          0.376,
+          0.565,
+          0.212,
+          0.17,
+          0.225,
+          0.369,
+          0.43,
+          0.55,
+          0.491,
+          0.401,
+          0.406,
+          0.366,
+          0.185,
+          0.047,
+          0.199,
+          0.237,
+          0.069,
+          0.009,
+          0.043,
+          0.136,
+          0.212,
+          0.206,
+          0.114,
+          0.074,
+          0.047,
+          0.037,
+          0.25,
+          0.268,
+          0.304,
+          0.345,
+          0.164,
+          0.011,
+          0.326,
+          0.504,
+          0.286,
+          0.234,
+          0.346,
+          0.298,
+          0.312,
+          0.246,
+          0.094,
+          0.029,
+          0.093,
+          0.118,
+          0.225,
+          0.204,
+          0.235,
+          0.295,
+          0.264,
+          0.305,
+          0.361,
+          0.281,
+          0.245,
+          0.259,
+          0.118,
+          0.022,
+          0.003,
+          0.034,
+          0.169,
+          0.267,
+          0.161,
+          0.008,
+          0.001,
+          0.001,
+          0.035,
+          0.085,
+          0.065,
+          0.194,
+          0.221,
+          0.186,
+          0.23,
+          0.197,
+          0.186,
+          0.372,
+          0.414,
+          0.362,
+          0.283,
+          0.266,
+          0.35,
+          0.105,
+          0.016,
+          0.105,
+          0.324,
+          0.285,
+          0.306,
+          0.35,
+          0.346,
+          0.307,
+          0.281,
+          0.153,
+          0.194,
+          0.298,
+          0.317,
+          0.273,
+          0.212,
+          0.047,
+          0.117,
+          0.092,
+          0.285,
+          0.331,
+          0.316,
+          0.186,
+          0.176,
+          0.265,
+          0.282,
+          0.151,
+          0.159,
+          0.158,
+          0.115,
+          0.093,
+          0.071,
+          0.018,
+          0.008,
+          0.001,
+          0,
+          0
+        ],
+        "hearings": [
+          {
+            "id": "run_e7d90c1c732d4becb75d.ha.6.t1.h1",
+            "takeId": "run_e7d90c1c732d4becb75d.ha.6.t1",
+            "listener": {
+              "provider": "google",
+              "model": "gemini-transcribe-1"
+            },
+            "sharesProviderWithVoice": false,
+            "transcript": "Shekaru uku su na amincewa da kowane umarni ta waya.",
+            "detectedLanguage": null,
+            "backTranslation": "",
+            "numbersHeard": [
+              "3"
+            ],
+            "namesHeard": []
+          }
+        ],
+        "verdict": {
+          "takeId": "run_e7d90c1c732d4becb75d.ha.6.t1",
+          "outcome": "rejected",
+          "reasons": [
+            "overrun"
+          ],
+          "checks": [
+            {
+              "check": "audio",
+              "passed": true,
+              "expected": "clear speech",
+              "observed": "clear speech"
+            },
+            {
+              "check": "timing",
+              "passed": false,
+              "expected": "3700 ms",
+              "observed": "3929 ms"
+            },
+            {
+              "check": "numbers",
+              "passed": true,
+              "expected": "3",
+              "observed": "3"
+            }
+          ],
+          "skipped": [
+            {
+              "check": "meaning",
+              "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+            },
+            {
+              "check": "dropped-words",
+              "why": "It failed 1 of 5 clean takes, so it is off for Hausa."
+            }
+          ]
+        },
+        "decision": {
+          "id": "route_96cb7d76f99047448ccf",
+          "unitId": "run_e7d90c1c732d4becb75d.ha.6",
+          "takeId": "run_e7d90c1c732d4becb75d.ha.6.t1",
+          "rule": "R3",
+          "next": "tighten the take, then listen again",
+          "route": {
+            "provider": "elevenlabs",
+            "model": "eleven_v4"
+          },
+          "measured": {
+            "take": 1,
+            "timing": "heard 3929 ms, expected 3700 ms",
+            "overrunMs": 229,
+            "takeLimit": 4,
+            "overrunShare": 0.062
+          },
+          "createdAt": "2026-12-30T06:54:54.620Z"
+        },
+        "plan": {
+          "rule": "R3",
+          "kind": "fit",
+          "writtenText": null,
+          "spokenText": "Shekaru 3 suna amincewa da kowane umarni ta waya.",
+          "respellings": []
+        }
+      },
+      "kept": {
+        "take": {
+          "id": "run_e7d90c1c732d4becb75d.ha.6.t3",
+          "unitId": "run_e7d90c1c732d4becb75d.ha.6",
+          "draftId": "run_e7d90c1c732d4becb75d.ha.6.d1",
+          "number": 3,
+          "lane": "run",
+          "voice": {
+            "provider": "elevenlabs",
+            "model": "eleven_v4",
+            "voiceId": "JBFqnCBsd6RMkjVDRZzb"
+          },
+          "spoken": "Shekaru 3 suna amincewa da kowane umarni ta waya.",
+          "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/takes/run_e7d90c1c732d4becb75d/run_e7d90c1c732d4becb75d.ha.6.t3-IroHlI0wuLRwAoSMDWwWAkaa0zpw6x.mp3",
+          "tempo": 1.0518918918918918,
+          "reusedFrom": null,
+          "measurement": {
+            "durationMs": 3683,
+            "speechMs": 3683,
+            "leadSilenceMs": 0,
+            "tailSilenceMs": 0,
+            "loudnessLufs": -22.1,
+            "peakDb": -5,
+            "slotMs": 3700,
+            "overrunMs": 0
+          },
+          "createdAt": "2026-12-30T06:54:56.357Z"
+        },
+        "peaks": [
+          0.004,
+          0.039,
+          0.065,
+          0.137,
+          0.227,
+          0.523,
+          0.374,
+          0.204,
+          0.224,
+          0.323,
+          0.361,
+          0.464,
+          0.472,
+          0.361,
+          0.354,
+          0.374,
+          0.184,
+          0.042,
+          0.142,
+          0.214,
+          0.193,
+          0.012,
+          0.039,
+          0.16,
+          0.191,
+          0.187,
+          0.12,
+          0.08,
+          0.045,
+          0.035,
+          0.225,
+          0.228,
+          0.25,
+          0.321,
+          0.241,
+          0.066,
+          0.276,
+          0.438,
+          0.392,
+          0.212,
+          0.306,
+          0.24,
+          0.284,
+          0.252,
+          0.13,
+          0.028,
+          0.053,
+          0.093,
+          0.104,
+          0.2,
+          0.22,
+          0.249,
+          0.265,
+          0.235,
+          0.321,
+          0.257,
+          0.213,
+          0.234,
+          0.205,
+          0.054,
+          0.011,
+          0.03,
+          0.153,
+          0.237,
+          0.145,
+          0.009,
+          0.003,
+          0.001,
+          0.031,
+          0.077,
+          0.056,
+          0.054,
+          0.199,
+          0.16,
+          0.208,
+          0.175,
+          0.161,
+          0.338,
+          0.372,
+          0.369,
+          0.255,
+          0.228,
+          0.32,
+          0.19,
+          0.064,
+          0.201,
+          0.291,
+          0.26,
+          0.275,
+          0.276,
+          0.316,
+          0.311,
+          0.252,
+          0.165,
+          0.156,
+          0.198,
+          0.287,
+          0.256,
+          0.213,
+          0.165,
+          0.109,
+          0.078,
+          0.245,
+          0.27,
+          0.298,
+          0.272,
+          0.148,
+          0.167,
+          0.25,
+          0.225,
+          0.126,
+          0.145,
+          0.14,
+          0.106,
+          0.084,
+          0.06,
+          0.016,
+          0.006,
+          0.002,
+          0
+        ],
+        "hearings": [
+          {
+            "id": "run_e7d90c1c732d4becb75d.ha.6.t3.h1",
+            "takeId": "run_e7d90c1c732d4becb75d.ha.6.t3",
+            "listener": {
+              "provider": "google",
+              "model": "gemini-transcribe-1"
+            },
+            "sharesProviderWithVoice": false,
+            "transcript": "Shekaru uku suna amincewa da kowanne umarni ta waya.",
+            "detectedLanguage": null,
+            "backTranslation": "",
+            "numbersHeard": [
+              "3"
+            ],
+            "namesHeard": []
+          }
+        ],
+        "verdict": {
+          "takeId": "run_e7d90c1c732d4becb75d.ha.6.t3",
+          "outcome": "passed",
+          "reasons": [],
+          "checks": [
+            {
+              "check": "audio",
+              "passed": true,
+              "expected": "clear speech",
+              "observed": "clear speech"
+            },
+            {
+              "check": "timing",
+              "passed": true,
+              "expected": "3700 ms",
+              "observed": "3683 ms"
+            },
+            {
+              "check": "numbers",
+              "passed": true,
+              "expected": "3",
+              "observed": "3"
+            }
+          ],
+          "skipped": [
+            {
+              "check": "meaning",
+              "why": "The back-translation changed correct numbers in testing, so it is shown to people and never decides a line."
+            },
+            {
+              "check": "dropped-words",
+              "why": "It failed 1 of 5 clean takes, so it is off for Hausa."
+            }
+          ]
+        },
+        "decision": null,
+        "plan": null
+      }
+    },
+    "words": [
+      {
+        "id": "word_9710f2ad8efc4846a421",
+        "workspaceId": "public",
+        "term": "Wangari",
+        "kind": "name",
+        "language": "yo",
+        "written": "Wangari",
+        "spoken": "Wángárì",
+        "source": {
+          "type": "learned",
+          "runId": "run_f1375f33eeb948f59448",
+          "line": 3,
+          "take": 2
+        },
+        "confirmedBy": "Machine",
+        "uses": 3
+      }
+    ],
+    "comparison": {
+      "language": "Yoruba",
+      "first": {
+        "id": "run_f1375f33eeb948f59448",
+        "lines": 39,
+        "firstTake": 31,
+        "retake": 7,
+        "byPerson": 0,
+        "needPerson": 1,
+        "settled": 39,
+        "waiting": 0,
+        "takes": 46,
+        "reused": 31,
+        "rejected": 8,
+        "retakes": 7,
+        "disagreements": 0,
+        "audioMs": 169896,
+        "keptMs": 133320,
+        "reasons": {
+          "wrong-name": 2,
+          "words-dropped": 2,
+          "overrun": 5
+        }
+      },
+      "second": {
+        "id": "run_7d325a183b134e68bea7",
+        "lines": 39,
+        "firstTake": 33,
+        "retake": 5,
+        "byPerson": 0,
+        "needPerson": 1,
+        "settled": 39,
+        "waiting": 0,
+        "takes": 44,
+        "reused": 34,
+        "rejected": 6,
+        "retakes": 5,
+        "disagreements": 1,
+        "audioMs": 163224,
+        "keptMs": 133056,
+        "reasons": {
+          "overrun": 5
+        }
+      },
+      "used": 1
+    },
+    "languages": [
+      {
+        "code": "yo",
+        "name": "Yoruba",
+        "label": {
+          "kind": "machine",
+          "names": [],
+          "lines": 0
+        }
+      },
+      {
+        "code": "fr",
+        "name": "French",
+        "label": {
+          "kind": "machine",
+          "names": [],
+          "lines": 0
+        }
+      },
+      {
+        "code": "ha",
+        "name": "Hausa",
+        "label": {
+          "kind": "machine",
+          "names": [],
+          "lines": 0
+        }
+      }
+    ]
+  },
+  "planted": [
+    {
+      "language": "yo",
+      "fault": "number",
+      "approved": "Wangari died in 2011.",
+      "written": "Wangari kú ní ọdún 2011.",
+      "spoken": "Wangari kú ní ọdún ẹgbẹ̀rún méjì àti ogún.",
+      "id": "yo-number-1",
+      "voice": "spitch-tts",
+      "heard": [
+        {
+          "model": "scribe_v3",
+          "text": "Wọ́nńgárí kú ní ọdún ẹgbẹ̀rún méjì àti ogún."
+        },
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Wọn gari ku ní ọdún ẹgbẹ̀rún méjì àti ogun."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "wrong-number"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/yo-number-1-MYAdfTBiMgfhGpMVVlh28zYaI2Lgby.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "yo",
+      "fault": "number",
+      "approved": "One bag of rice costs 48,500 naira.",
+      "written": "Àpò ìrẹsì kan jẹ́ náírà 48,500.",
+      "spoken": "Àpò ìrẹsì kan jẹ́ náírà ẹgbẹ̀rún méjìdínláàádọ́ta àti ẹgbẹ̀ta.",
+      "id": "yo-number-2",
+      "voice": "spitch-tts",
+      "heard": [
+        {
+          "model": "scribe_v3",
+          "text": "Àpò ìrẹsì kan jẹ́ náírà ẹgbẹ̀rún méjìdínláàádọ́ta àti ẹgbẹ̀ta."
+        },
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Àpò ìrẹsì kan jẹ náírà ẹgbẹ̀rún méjìdínlógún àti ẹgbẹ̀ta."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "wrong-number"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/yo-number-2-Ng0nd9Gujpmztd73I4HXofJl2Anuyf.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "yo",
+      "fault": "name",
+      "approved": "Her name was Wangari.",
+      "written": "Orúkọ rẹ̀ ni Wangari.",
+      "spoken": "Orúkọ rẹ̀ ni Wanjiru.",
+      "id": "yo-name-3",
+      "voice": "spitch-tts",
+      "heard": [
+        {
+          "model": "scribe_v3",
+          "text": "Orúkọ rẹ̀ ni Wọ́njírú."
+        },
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Oruko re ni won jiru."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "wrong-name",
+        "words-dropped"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/yo-name-3-dCiYxYf3zbvfEDeGg7G5H9XAaNqtik.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "yo",
+      "fault": "name",
+      "approved": "Wangari knew what to do.",
+      "written": "Wangari mọ nǹkan tí òun lè ṣe.",
+      "spoken": "Margari mọ nǹkan tí òun lè ṣe.",
+      "id": "yo-name-4",
+      "voice": "spitch-tts",
+      "heard": [
+        {
+          "model": "scribe_v3",
+          "text": "Máa garí mọ́ nǹkan tí òun lè ṣe."
+        },
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Ma gari mọ nkan tí òun lè ṣe."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "wrong-name",
+        "words-dropped"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/yo-name-4-hMP5v4HSXyTtdvfoaDLTtgP4fZgVar.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "yo",
+      "fault": "dropped-words",
+      "approved": "The women sold the trees and used the money to look after their families.",
+      "written": "Àwọn obìnrin náà ta àwọn igi náà, wọ́n sì lo owó tí wọ́n rí láti fi tọ́jú ẹbí wọn.",
+      "spoken": "Àwọn obìnrin náà ta àwọn igi náà, wọ́n sì lo owó.",
+      "id": "yo-dropped-words-5",
+      "voice": "spitch-tts",
+      "heard": [
+        {
+          "model": "scribe_v3",
+          "text": "Àwọn obìnrin náà ta àwọn igi náà, wọ́n sì lo owó."
+        },
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Àwọn obìnrin náà ta àwọn igi náà, wọ́n sì lo owó"
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "words-dropped"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/yo-dropped-words-5-4wobeScQ9R6NtZAEAN1n2jxRdUoFAE.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "yo",
+      "fault": "dropped-words",
+      "approved": "In her family’s food garden she broke up the soil with her machete.",
+      "written": "Ní ọgbà ilé oúnjẹ ẹbí rẹ̀, ó tu ilẹ̀ pẹ̀lú àdá rẹ̀.",
+      "spoken": "Ní ọgbà ilé oúnjẹ, ó tu ilẹ̀.",
+      "id": "yo-dropped-words-6",
+      "voice": "spitch-tts",
+      "heard": [
+        {
+          "model": "scribe_v3",
+          "text": "Ní ọgbà ilé oúnjẹ, ó tu ilẹ̀."
+        },
+        {
+          "model": "gemini-transcribe-1",
+          "text": "ni ogba ile ounjẹ o tú ilẹ"
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "words-dropped"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/yo-dropped-words-6-DbFl2i0Em3RcvZQOR6JsqgwvE8GzOT.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "fr",
+      "fault": "number",
+      "approved": "Wangari died in 2011.",
+      "written": "Wangari mourut en 2011.",
+      "spoken": "Wangari mourut en 2012.",
+      "id": "fr-number-7",
+      "voice": "eleven_v4",
+      "heard": [
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Vangari mourut en 2012."
+        },
+        {
+          "model": "scribe_v3",
+          "text": "Wangari mourut en 2012."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "wrong-number",
+        "words-dropped"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/fr-number-7-pDDz4hytji6AuUTdafbG4MnQjIHLZp.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "fr",
+      "fault": "number",
+      "approved": "One bag of rice costs 48,500 naira.",
+      "written": "Un sac de riz coûte 48 500 nairas.",
+      "spoken": "Un sac de riz coûte 45 800 nairas.",
+      "id": "fr-number-8",
+      "voice": "eleven_v4",
+      "heard": [
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Un sac de riz coûte 45800 nairas."
+        },
+        {
+          "model": "scribe_v3",
+          "text": "Un sac de riz coûte 45 800 nairas."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "wrong-number"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/fr-number-8-Pt55o2sMqXPIGSYUYciqeFLxmQ3N1X.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "fr",
+      "fault": "name",
+      "approved": "Her name was Wangari.",
+      "written": "Son nom était Wangari.",
+      "spoken": "Son nom était Wanjiru.",
+      "id": "fr-name-9",
+      "voice": "eleven_v4",
+      "heard": [
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Son nom était Wang Jiru."
+        },
+        {
+          "model": "scribe_v3",
+          "text": "Son nom était Wanjiru."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "wrong-name",
+        "words-dropped"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/fr-name-9-gywDwlfLkDn2C0iRlos4nhhjCSutip.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "fr",
+      "fault": "name",
+      "approved": "Wangari knew what to do.",
+      "written": "Wangari savait ce qu’il fallait faire.",
+      "spoken": "Margari savait ce qu’il fallait faire.",
+      "id": "fr-name-10",
+      "voice": "eleven_v4",
+      "heard": [
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Margerie savait ce qu'il fallait faire."
+        },
+        {
+          "model": "scribe_v3",
+          "text": "Margary savait ce qu'il fallait faire."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "wrong-name"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/fr-name-10-3Ex8mifX5LZIVFzKYrCMRiIrecOSZi.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "fr",
+      "fault": "dropped-words",
+      "approved": "People all over the world took notice, and gave her a famous prize.",
+      "written": "Partout dans le monde, les gens s’en aperçurent et lui donnèrent un prix renommé.",
+      "spoken": "Partout dans le monde, les gens s’en aperçurent.",
+      "id": "fr-dropped-words-11",
+      "voice": "eleven_v4",
+      "heard": [
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Partout dans le monde, les gens s'en aperçurent."
+        },
+        {
+          "model": "scribe_v3",
+          "text": "Partout dans le monde, les gens s'en aperçurent."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "words-dropped"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/fr-dropped-words-11-23lH2pD0RkbQe7gFiIuS8kvTTKvJWD.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "fr",
+      "fault": "dropped-words",
+      "approved": "But her mother and father wanted her to stay and help them at home.",
+      "written": "Mais sa mère et son père voulaient qu’elle reste à la maison pour les aider.",
+      "spoken": "Mais sa mère voulait qu’elle reste.",
+      "id": "fr-dropped-words-12",
+      "voice": "eleven_v4",
+      "heard": [
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Mais sa mère voulait qu'elle reste."
+        },
+        {
+          "model": "scribe_v3",
+          "text": "Mais sa mère voulait qu'elle reste."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "words-dropped"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/fr-dropped-words-12-BczFhchTRRqTRQ2ZUyhRF0rWKv31Vn.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "ha",
+      "fault": "number",
+      "approved": "Chinedu sent 35 bags back.",
+      "written": "Chinedu ya dawo da buhu 35.",
+      "spoken": "Chinedu ya dawo da buhu 25.",
+      "id": "ha-number-13",
+      "voice": "eleven_v4",
+      "heard": [
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Chinedu ya dawo da buhu ashirin da biyar."
+        },
+        {
+          "model": "scribe_v3",
+          "text": "Chinedu ya dawo da buhu ashirin da biyar."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "wrong-number"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/ha-number-13-4BvVzAOfMzf3YNQ20iCD9pIGnn1kRw.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "ha",
+      "fault": "number",
+      "approved": "The extra transport cost Amina 60,000 naira.",
+      "written": "Karin kudin sufurin ya ci Amina naira 60,000.",
+      "spoken": "Karin kudin sufurin ya ci Amina naira 16,000.",
+      "id": "ha-number-14",
+      "voice": "eleven_v4",
+      "heard": [
+        {
+          "model": "gemini-transcribe-1",
+          "text": "Karin kudin sufurin ya ci Amina naira dubu goma sha shida."
+        },
+        {
+          "model": "scribe_v3",
+          "text": "Karin kuɗin sufurin ya ci Amina naira dubu goma sha shida."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "wrong-number"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/ha-number-14-PXE1UvB1JLEzxE2oZ97VGTSO7Qs6WN.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "ha",
+      "fault": "name",
+      "approved": "That night she told her sister Ngozi what had happened.",
+      "written": "A daren nan ta gaya wa yayarta Ngozi abin da ya faru.",
+      "spoken": "A daren nan ta gaya wa yayarta Zainab abin da ya faru.",
+      "id": "ha-name-15",
+      "voice": "eleven_v4",
+      "heard": [
+        {
+          "model": "gemini-transcribe-1",
+          "text": "A daren nan ta gayawa yayarta Zainab abun da ya faru."
+        },
+        {
+          "model": "scribe_v3",
+          "text": "A daren nan ta gaya wa yayarta Zainab abin da ya faru."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "wrong-name"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/ha-name-15-j4Jr8Esq6bBl3eoXXLkrqSCQcW1K31.mp3",
+      "on": "2026-12-30"
+    },
+    {
+      "language": "ha",
+      "fault": "name",
+      "approved": "On 14 March, Chinedu called from a noisy bus park.",
+      "written": "A ranar 14 ga Maris, Chinedu ya kira daga tashar mota.",
+      "spoken": "A ranar 14 ga Maris, Emeka ya kira daga tashar mota.",
+      "id": "ha-name-16",
+      "voice": "eleven_v4",
+      "heard": [
+        {
+          "model": "gemini-transcribe-1",
+          "text": "A ranar goma sha hudu ga Maris Emeka ya kira daga tashar mota."
+        },
+        {
+          "model": "scribe_v3",
+          "text": "A ranar goma sha huɗu ga Maris, Emeka ya kira daga tashar mota."
+        }
+      ],
+      "outcome": "rejected",
+      "reasons": [
+        "wrong-name"
+      ],
+      "caught": true,
+      "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/ha-name-16-3f1VF0v53XRs7m5oYV2iRhImVrrSz2.mp3",
+      "on": "2026-12-30"
+    }
+  ],
+  "natural": [
+    {
+      "title": "The voice that misread 2011",
+      "approved": "Wangari died in 2011, but we can think of her every time we see a beautiful tree.",
+      "language": "yo",
+      "confirmedBy": "Divine Dilibe",
+      "on": "2026-12-29",
+      "clips": [
+        {
+          "label": "Year in digits",
+          "spoken": "Wangari kú ní ọ̀dún 2011, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkígbà tí a bá rí igi arẹwà kan.",
+          "right": false,
+          "voice": "eleven_v4",
+          "heard": [
+            {
+              "model": "scribe_v3",
+              "text": "Wangari kú ní ọdún ẹgbẹ̀rún méjìlélọ́gbọ̀n, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkigbà tí a bá rí igi arẹwà kan."
+            },
+            {
+              "model": "gemini-transcribe-1",
+              "text": "Wandari ku ní ọdún ẹgbẹrún méjìlé lọ́gọ́rùn-ún, ṣùgbọ́n a le rínu nípa rẹ̀ nígbàkigbà tí a bá rí ìyà rẹ̀ wákan."
+            }
+          ],
+          "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/year-2011-1-DE7QiHUSrKmYWbkfKiALHC5IClSD60.mp3"
+        },
+        {
+          "label": "Year in words",
+          "spoken": "Wangari kú ní ọdún ẹgbẹ̀rún méjì àti mọ́kànlá, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkígbà tí a bá rí igi arẹwà kan.",
+          "right": true,
+          "voice": "eleven_v4",
+          "heard": [
+            {
+              "model": "scribe_v3",
+              "text": "Wangari ku ni ọdún ẹgbẹ̀rún méjì àti mọ́kànlá, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkigbà tí a bá rí igi arẹwà kan."
+            },
+            {
+              "model": "gemini-transcribe-1",
+              "text": "Wangari ku ní ọdún ẹgbẹrun méjì àti mọ́kànlá, ṣùgbọ́n a le ronu nípa rẹ̀ nígbàkigbà tí a bá rí igi àrẹwà kan."
+            }
+          ],
+          "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/year-2011-2-K7pGdohkDYbj4gaT7J22vobEbXEqAW.mp3"
+        },
+        {
+          "label": "Year in words, other voice",
+          "spoken": "Wangari kú ní ọdún ẹgbẹ̀rún méjì àti mọ́kànlá, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkígbà tí a bá rí igi arẹwà kan.",
+          "right": true,
+          "voice": "spitch-tts",
+          "heard": [
+            {
+              "model": "scribe_v3",
+              "text": "Wangari kú ní ọdún ẹgbẹ̀rún méjì àti mọ́kànlá, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkigbà tí a bá rí igi arẹwà kan."
+            },
+            {
+              "model": "gemini-transcribe-1",
+              "text": "Wọ́n ń gbé kú ní ọdún ẹgbẹ̀rún méjì àti mọ́kànlá ṣùgbọ́n a le rò nípa rẹ̀ nígbàkigbà tí a bá rí igi àrẹwà kan."
+            }
+          ],
+          "audioUrl": "https://wem71di13fhqppzw.public.blob.vercel-storage.com/evidence/year-2011-3-Lq50JiGEOSMDzaI69Zhm9F6VYXXs1i.mp3"
+        }
+      ]
+    }
+  ],
+  "slipped": [
+    {
+      "text": "Say the Number, line 9, Hausa. The translator turned \"the number\" into \"number 1\", and the take was kept. Drafts with an added number are now refused.",
+      "href": "/runs/run_e7d90c1c732d4becb75d/lines/9?lang=ha",
+      "on": "2026-12-30"
+    },
+    {
+      "text": "Say the Number, line 14, Hausa. The listener heard \"Logozi\" for Ngozi, and the take was kept. Names that open a sentence weren't checked then. They are now.",
+      "href": "/runs/run_e7d90c1c732d4becb75d/lines/14?lang=ha",
+      "on": "2026-12-30"
+    },
+    {
+      "text": "Say the Number, line 15, Hausa. \"After every call\" became \"after 1 call\", and the take was kept.",
+      "href": "/runs/run_e7d90c1c732d4becb75d/lines/15?lang=ha",
+      "on": "2026-12-30"
+    },
+    {
+      "text": "Say the Number, line 16, Hausa. \"The number of bags\" became \"4 bags\", and the take was kept.",
+      "href": "/runs/run_e7d90c1c732d4becb75d/lines/16?lang=ha",
+      "on": "2026-12-30"
+    }
+  ],
+  "tests": [
+    {
+      "name": "Words heard, Yoruba",
+      "result": "Of 11 good takes, the 80% rule wrongly failed 0 with Scribe and 3 with Gemini. That is why Scribe listens first.",
+      "on": "2026-12-29"
+    },
+    {
+      "name": "Words heard, French",
+      "result": "Of 7 good takes, the 80% rule wrongly failed none with either listener.",
+      "on": "2026-12-29"
+    },
+    {
+      "name": "Words heard, Hausa",
+      "result": "Of 5 good takes, the 80% rule wrongly failed 2 with Scribe and 1 with Gemini. The dropped-words check is off for Hausa.",
+      "on": "2026-12-29"
+    },
+    {
+      "name": "Speeding up a take",
+      "result": "Three Yoruba takes sped up by 4% and 8%. Scribe still heard every word in all six. Gemini fell to 68% of the words on one at 8%.",
+      "on": "2026-12-29"
+    },
+    {
+      "name": "Back-translation",
+      "result": "It turned a correct 2,050 into 2,250 and 2,500 in an Igbo test, so it never decides anything here.",
+      "on": "2026-12-29"
+    },
+    {
+      "name": "ffmpeg on Vercel",
+      "result": "1,108 ms on a cold start, then 847 and 879 ms.",
+      "on": "2026-12-29"
+    }
+  ]
+}
