@@ -11,6 +11,8 @@ const otherPlatforms = [
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  /** The commit this build was made from, passed in by the deploy command. */
+  env: { TAILPOP_COMMIT: process.env.TAILPOP_COMMIT ?? "" },
   serverExternalPackages: ["ffmpeg-static", "ffprobe-static"],
   outputFileTracingIncludes: { "/.well-known/workflow/**": audio },
   outputFileTracingExcludes: { "/**": otherPlatforms },

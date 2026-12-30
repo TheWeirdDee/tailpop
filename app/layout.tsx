@@ -26,6 +26,7 @@ const theme = `try{var t=localStorage.getItem("theme");if(t)document.documentEle
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   const { nav } = copy;
+  const commit = process.env.TAILPOP_COMMIT;
   return (
     <html lang="en" className={`${display.variable} ${sans.variable} ${mono.variable} ${lang.variable}`} suppressHydrationWarning>
       <body>
@@ -47,6 +48,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 <ul>
                   <li><a href={site.repo}>{nav.source}</a></li>
                   <li><a href="/llms.txt">{nav.llms}</a></li>
+                  {commit && <li><a href={`${site.repo}/commit/${commit}`}>{nav.version(commit.slice(0, 7))}</a></li>}
                 </ul>
               </nav>
             </div>
