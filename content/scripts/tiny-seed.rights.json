@@ -5,5 +5,10 @@
   "sourceUrl": "https://africanstorybook.org/reader.php?id=9809",
   "licence": "CC BY 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "changes": "Text taken from the Storybooks Nigeria edition, split into one sentence per line, with timings added."
+  "changes": "Text taken from the Storybooks Nigeria and Global Storybooks editions, split into one sentence per line, with timings added. One missing space added in the Yoruba text.",
+  "illustrator": "Maya Marshak",
+  "translations": {
+    "yo": "Storybooks Nigeria edition, translator not named",
+    "fr": "Boulanger Mirei, Translators without Borders"
+  }
 }

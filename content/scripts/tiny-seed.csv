@@ -1,40 +1,40 @@
-line,start,end,speaker,text
-1,00:00:01.000,00:00:09.200,narrator,"In a village on the slopes of Mount Kenya in East Africa, a little girl worked in the fields with her mother."
-2,00:00:09.600,00:00:11.600,narrator,Her name was Wangari.
-3,00:00:12.000,00:00:14.400,narrator,Wangari loved being outside.
-4,00:00:14.800,00:00:20.000,narrator,In her family’s food garden she broke up the soil with her machete.
-5,00:00:20.400,00:00:23.900,narrator,She pressed tiny seeds into the warm earth.
-6,00:00:24.300,00:00:28.100,narrator,Her favourite time of day was just after sunset.
-7,00:00:28.500,00:00:34.300,narrator,"When it got too dark to see the plants, Wangari knew it was time to go home."
-8,00:00:34.700,00:00:41.000,narrator,"She would follow the narrow paths through the fields, crossing rivers as she went."
-9,00:00:41.400,00:00:46.200,narrator,Wangari was a clever child and couldn’t wait to go to school.
-10,00:00:46.600,00:00:51.800,narrator,But her mother and father wanted her to stay and help them at home.
-11,00:00:52.200,00:00:59.200,narrator,"When she was seven years old, her big brother persuaded her parents to let her go to school."
-12,00:00:59.600,00:01:01.600,narrator,She liked to learn!
-13,00:01:02.000,00:01:06.300,narrator,Wangari learnt more and more with every book she read.
-14,00:01:06.700,00:01:13.400,narrator,She did so well at school that she was invited to study in the United States of America.
-15,00:01:13.800,00:01:15.800,narrator,Wangari was excited!
-16,00:01:16.200,00:01:19.500,narrator,She wanted to know more about the world.
-17,00:01:19.900,00:01:24.400,narrator,At the American university Wangari learnt many new things.
-18,00:01:24.800,00:01:27.800,narrator,She studied plants and how they grow.
-19,00:01:28.200,00:01:37.400,narrator,And she remembered how she grew: playing games with her brothers in the shade of the trees in the beautiful Kenyan forests.
-20,00:01:37.800,00:01:43.800,narrator,"The more she learnt, the more she realised that she loved the people of Kenya."
-21,00:01:44.200,00:01:47.200,narrator,She wanted them to be happy and free.
-22,00:01:47.600,00:01:52.400,narrator,"The more she learnt, the more she remembered her African home."
-23,00:01:52.800,00:01:57.300,narrator,"When she had finished her studies, she returned to Kenya."
-24,00:01:57.700,00:02:00.100,narrator,But her country had changed.
-25,00:02:00.500,00:02:03.500,narrator,Huge farms stretched across the land.
-26,00:02:03.900,00:02:07.200,narrator,Women had no wood to make cooking fires.
-27,00:02:07.600,00:02:11.600,narrator,The people were poor and the children were hungry.
-28,00:02:12.000,00:02:14.100,narrator,Wangari knew what to do.
-29,00:02:14.500,00:02:18.500,narrator,She taught the women how to plant trees from seeds.
-30,00:02:18.900,00:02:24.500,narrator,The women sold the trees and used the money to look after their families.
-31,00:02:24.900,00:02:27.200,narrator,The women were very happy.
-32,00:02:27.600,00:02:31.700,narrator,Wangari had helped them to feel powerful and strong.
-33,00:02:32.100,00:02:38.600,narrator,"As time passed, the new trees grew into forests, and the rivers started flowing again."
-34,00:02:39.000,00:02:42.200,narrator,Wangari’s message spread across Africa.
-35,00:02:42.600,00:02:47.100,narrator,"Today, millions of trees have grown from Wangari’s seeds."
-36,00:02:47.500,00:02:49.600,narrator,Wangari had worked hard.
-37,00:02:50.000,00:02:55.200,narrator,"People all over the world took notice, and gave her a famous prize."
-38,00:02:55.600,00:03:02.500,narrator,"It is called the Nobel Peace Prize, and she was the first African woman ever to receive it."
-39,00:03:02.900,00:03:09.100,narrator,"Wangari died in 2011, but we can think of her every time we see a beautiful tree."
+line,start,end,speaker,text,text_yo,text_fr
+1,00:00:01.000,00:00:09.200,narrator,"In a village on the slopes of Mount Kenya in East Africa, a little girl worked in the fields with her mother.","Ní abúlé kan lórí Òkè Kenya ní Ìlà-oòrùn Afrika, ọmọ kékeré kan ṣiṣẹ́ nínú oko pẹ̀lú màmá rẹ̀.","Dans un village situé sur les flancs du Mont Kenya en Afrique de l’Est, une petite fille travaillait dans les champs avec sa mère."
+2,00:00:09.600,00:00:11.600,narrator,Her name was Wangari.,Orúkọ rẹ̀ ni Wangari.,Son nom était Wangari.
+3,00:00:12.000,00:00:14.400,narrator,Wangari loved being outside.,Wangari fẹ́ràn láti wà ní ìta.,Wangari aimait beaucoup être dehors.
+4,00:00:14.800,00:00:20.000,narrator,In her family’s food garden she broke up the soil with her machete.,"Ní ọgbà ilé oúnjẹ ẹbí rẹ̀, ó tu ilẹ̀ pẹ̀lú àdá rẹ̀.","Dans le potager de sa famille, elle faisait des trous dans le sol avec sa machette."
+5,00:00:20.400,00:00:23.900,narrator,She pressed tiny seeds into the warm earth.,Ó fi àwọn èso kékeré sínú ilẹ̀.,Elle enfouissait des petites graines dans la terre chaude.
+6,00:00:24.300,00:00:28.100,narrator,Her favourite time of day was just after sunset.,Àkókò tí ó fẹ́ràn ni ìrọ̀lẹ́.,Son moment préféré de la journée était juste après le coucher du soleil.
+7,00:00:28.500,00:00:34.300,narrator,"When it got too dark to see the plants, Wangari knew it was time to go home.","Nígbà tí alẹ́ bá ti lẹ́ jù, Wangari mọ̀ pé àkókò ti tó láti lọlé.","Quand il faisait trop nuit pour voir les plantes, Wangari savait qu’il était l’heure de rentrer à la maison."
+8,00:00:34.700,00:00:41.000,narrator,"She would follow the narrow paths through the fields, crossing rivers as she went.",Ó máa gba ọ̀nà tínínrín inú oko tí ó wà ní ẹ̀gbẹ́ odò tí ó bá tí ń padà lọlé.,"Pour rentrer, elle devait suivre des sentiers étroits à travers champs et traverser des rivières."
+9,00:00:41.400,00:00:46.200,narrator,Wangari was a clever child and couldn’t wait to go to school.,"Wangari jẹ́ ọlọ́gbọ́n ọmọ, kò lè dúró títí tí ó máa fi lọ sí ilé-ìwé.",Wangari était une enfant intelligente et avait hâte d’aller à l’école.
+10,00:00:46.600,00:00:51.800,narrator,But her mother and father wanted her to stay and help them at home.,Ṣùgbọ́n màmá àti bàbá rẹ̀ fẹ́ jẹ́kí ó dúró sílé láti ràn wọ́n lọ́wọ́.,Mais sa mère et son père voulaient qu’elle reste à la maison pour les aider.
+11,00:00:52.200,00:00:59.200,narrator,"When she was seven years old, her big brother persuaded her parents to let her go to school.","Nígbà tí ó jẹ́ ọmọ ọ̀dún méje, ẹ̀gbọ́n rẹ̀ ọkùnrin sọ fún àwọn òbí wọn kí wọ́n jẹ́ kí ó lọ sí ilé-ìwé.","Quand elle eut sept ans, son grand frère persuada ses parents de la laisser aller à l’école."
+12,00:00:59.600,00:01:01.600,narrator,She liked to learn!,Ó fẹ́ràn láti kàwé!,Elle aimait apprendre !
+13,00:01:02.000,00:01:06.300,narrator,Wangari learnt more and more with every book she read.,Wangari kọ́ oríṣiríṣi nǹkan nínú ìwé tí ó kà.,Wangari apprenait de plus en plus avec chaque livre qu’elle lisait.
+14,00:01:06.700,00:01:13.400,narrator,She did so well at school that she was invited to study in the United States of America.,Ó ṣe dáradára ní ilé-ìwé débi pé wọ́n pè wá sí ìlú Amerika láti kàwé.,Elle travaillait si bien à l’école qu’elle fut invitée à étudier aux Etats Unis d’Amérique.
+15,00:01:13.800,00:01:15.800,narrator,Wangari was excited!,Inú Wangari dùn gán an ni!,Wangari était enthousiaste !
+16,00:01:16.200,00:01:19.500,narrator,She wanted to know more about the world.,Ó fẹ́ mọ̀ si nípa gbogbo ayé.,Elle voulait en savoir plus sur le monde.
+17,00:01:19.900,00:01:24.400,narrator,At the American university Wangari learnt many new things.,"Ní Yunifásítì kan ní ìlú Amerika, Wangari kọ́ ọ̀pọ̀lọpọ̀ nǹkan tuntun.","A l’université américaine, Wangari apprit beaucoup de choses nouvelles."
+18,00:01:24.800,00:01:27.800,narrator,She studied plants and how they grow.,Ó kọ́ nípa bí àwọn ewé ṣe ń dàgbà.,Elle étudia les plantes et la manière dont elles grandissent.
+19,00:01:28.200,00:01:37.400,narrator,And she remembered how she grew: playing games with her brothers in the shade of the trees in the beautiful Kenyan forests.,Ó rántí bí òun ṣe dàgbà: bí òun ṣe ń ṣeré pẹ̀lú àwọn ẹbí rẹ̀ lábẹ́ àwọn igi inú igbó Kenya.,Et elle se rappela comment elle avait grandi : en jouant avec ses frères à l’ombre des arbres dans les magnifiques forêts du Kenya.
+20,00:01:37.800,00:01:43.800,narrator,"The more she learnt, the more she realised that she loved the people of Kenya.",Bí ó ṣe ń kàwé si ni ó ń ri bí òun ṣe fẹ́ràn àwọn ènìyàn Kenya.,"Plus elle apprenait, plus elle réalisait qu’elle aimait les habitants du Kenya."
+21,00:01:44.200,00:01:47.200,narrator,She wanted them to be happy and free.,Ó fẹ́ jẹ́ kí wọ́n ní ayọ̀ àtí òmìnira.,Elle voulait qu’ils soient heureux et libres.
+22,00:01:47.600,00:01:52.400,narrator,"The more she learnt, the more she remembered her African home.",Bí ó ṣe ń kàwé si ni ó ń rántí ilé rẹ̀ ní Afrika.,"Plus elle apprenait, plus elle se rappelait son foyer africain."
+23,00:01:52.800,00:01:57.300,narrator,"When she had finished her studies, she returned to Kenya.","Nígbá tí ó parí ẹ̀kọ́ rẹ̀, ó padà sí Kenya.","Quand elle eut terminé ses études, elle retourna au Kenya."
+24,00:01:57.700,00:02:00.100,narrator,But her country had changed.,Ṣùgbọ́n orílẹ̀-èdè rẹ̀ ti yípadà.,Mais son pays avait changé.
+25,00:02:00.500,00:02:03.500,narrator,Huge farms stretched across the land.,Àwọn oko ńlá ti pọ̀si nílẹ̀.,De larges fermes s’étendaient à travers la campagne.
+26,00:02:03.900,00:02:07.200,narrator,Women had no wood to make cooking fires.,Àwọn obìnrin kò ní igi láti fi dáná.,Les femmes n’avaient plus de bois pour cuire les aliments.
+27,00:02:07.600,00:02:11.600,narrator,The people were poor and the children were hungry.,Àwọn ènìyàn tòṣì. Ebi sì ń pa àwọn ọmọdé.,Les gens étaient pauvres et les enfants avaient toujours faim.
+28,00:02:12.000,00:02:14.100,narrator,Wangari knew what to do.,Wangari mọ nǹkan tí óun lè ṣe.,Wangari savait ce qu’il fallait faire.
+29,00:02:14.500,00:02:18.500,narrator,She taught the women how to plant trees from seeds.,Ó kọ́ àwọn obìnrin láti gbin igi pẹ̀lú èso.,Elle apprit aux femmes comment planter des arbres en utilisant des graines.
+30,00:02:18.900,00:02:24.500,narrator,The women sold the trees and used the money to look after their families.,"Àwọn obìnrin náà ta àwọn igi náà, wọ́n sì lo owó tí wọ́n rí láti fi tọ́jú ẹbí wọn.",Les femmes vendirent les arbres et utilisèrent l’argent pour faire vivre leurs familles.
+31,00:02:24.900,00:02:27.200,narrator,The women were very happy.,Inú àwọn obìnrin náà dùn púpọ̀.,Les femmes étaient très heureuses.
+32,00:02:27.600,00:02:31.700,narrator,Wangari had helped them to feel powerful and strong.,Wangari ràn wọ́n lọ́wọ́ láti lè borí wàhálà wọn.,Wangari les avait aidées à se sentir puissantes et fortes.
+33,00:02:32.100,00:02:38.600,narrator,"As time passed, the new trees grew into forests, and the rivers started flowing again.","Lẹ́hìn àkókò púpọ̀, àwọn igi tuntun náà dàgbà sí igbó, àwọn odò náà sì padà.","Avec le temps, les nouveaux arbres se transformèrent en forêts, et les rivières recommencèrent à couler."
+34,00:02:39.000,00:02:42.200,narrator,Wangari’s message spread across Africa.,Gbogbo ènìyàn ní Afrika ni ó gbọ́ nǹkan tí Wangari ṣe.,Le message de Wangari traversa toute l’Afrique.
+35,00:02:42.600,00:02:47.100,narrator,"Today, millions of trees have grown from Wangari’s seeds.","Lónìí, ọ̀pọ̀lọpọ̀ àwọn igi ni ó ti dàgbà nípasẹ èso ti Wangari.",Aujourd’hui des millions d’arbres ont grandi grâce aux graines de Wangari.
+36,00:02:47.500,00:02:49.600,narrator,Wangari had worked hard.,Wangari tí ṣiṣẹ́ gan an.,Wangari avait travaillé dur.
+37,00:02:50.000,00:02:55.200,narrator,"People all over the world took notice, and gave her a famous prize.","Gbogbo ènìyàn káàkiri àgbáyé ni ó mọ̀, wọ́n sì fun ní ẹ̀bùn ńlá kan.","Partout dans le monde, les gens s’en aperçurent et lui donnèrent un prix renommé."
+38,00:02:55.600,00:03:02.500,narrator,"It is called the Nobel Peace Prize, and she was the first African woman ever to receive it.","Wọ́n ń pè é ní ẹ̀bùn ti Nobel Peace, òun sì ni obìnrin àkọ́kọ́ tí ó kọ́kọ́ gbà á.",Il s’appelle le Prix Nobel de la Paix et elle fut la première femme africaine à le recevoir.
+39,00:03:02.900,00:03:09.100,narrator,"Wangari died in 2011, but we can think of her every time we see a beautiful tree.","Wangari kú ní ọ̀dún 2011, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkígbà tí a bá rí igi arẹwà kan.",Wangari mourut en 2011 mais nous pensons à elle à chaque fois que nous voyons un bel arbre.
