@@ -11,17 +11,17 @@ const check = { check: "timing", passed: true, expected: "3600", observed: "3400
 const valid: Record<keyof typeof records, Record<string, unknown>> = {
   Draft: {
     id: "d1", unitId: "u1", attempt: 1, translator: { provider: "google", model: "m" },
-    written: "a", spoken: "a", glossaryUsed: [], numbersRendered: ["2500"], budgetChars: 60,
+    written: "a", spoken: "a", glossaryUsed: [], numbersRendered: ["2500"], namesRendered: [], budgetChars: 60,
     backTranslation: null, createdAt: now,
   },
   Measurement: measurement,
   Take: {
     id: "t1", unitId: "u1", draftId: "d1", number: 1, lane: "run",
     voice: { provider: "elevenlabs", model: "m", voiceId: "v" }, spoken: "a",
-    audioUrl: "https://example.com/t1.flac", tempo: 1, measurement, createdAt: now,
+    audioUrl: "https://example.com/t1.mp3", tempo: 1, reusedFrom: null, measurement, createdAt: now,
   },
   Hearing: {
-    id: "h1", takeId: "t1", listener: { provider: "openai", model: "m" },
+    id: "h1", takeId: "t1", listener: { provider: "google", model: "m" },
     sharesProviderWithVoice: false, transcript: "a", detectedLanguage: null,
     backTranslation: "a", numbersHeard: [], namesHeard: [],
   },

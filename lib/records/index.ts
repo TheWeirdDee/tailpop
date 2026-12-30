@@ -6,7 +6,7 @@ const ms = z.number().int();
 const language = z.string().min(2);
 const usd = z.number().nonnegative();
 
-export const Provider = z.enum(["google", "elevenlabs", "spitch", "openai"]);
+export const Provider = z.enum(["google", "elevenlabs", "spitch", "supplied"]);
 
 export const Route = z.object({ provider: Provider, model: z.string().min(1) });
 
@@ -64,6 +64,7 @@ export const Draft = z.object({
   spoken: z.string().min(1),
   glossaryUsed: z.array(z.string()),
   numbersRendered: z.array(z.string()),
+  namesRendered: z.array(z.object({ term: z.string().min(1), written: z.string().min(1) })),
   budgetChars: z.number().int().positive(),
   backTranslation: z.string().nullable(),
   createdAt: at,
@@ -90,6 +91,7 @@ export const Take = z.object({
   spoken: z.string().min(1),
   audioUrl: z.url({ protocol: /^https$/ }),
   tempo: z.number().min(1).max(1.08),
+  reusedFrom: z.string().nullable(),
   measurement: Measurement.nullable(),
   createdAt: at,
 });
@@ -198,6 +200,13 @@ export const GuardrailEvent = z.object({
   createdAt: at,
 });
 
+export const Term = z.object({
+  term: z.string().min(1),
+  kind: z.enum(["name", "glossary", "keep"]),
+  written: z.string().min(1),
+  spoken: z.string().nullable(),
+});
+
 export const DictionaryEntry = z.object({
   id,
   workspaceId: id,
@@ -268,5 +277,6 @@ export type RouteDecision = z.infer<typeof RouteDecision>;
 export type ToolName = z.infer<typeof ToolName>;
 export type ToolCall = z.infer<typeof ToolCall>;
 export type GuardrailEvent = z.infer<typeof GuardrailEvent>;
+export type Term = z.infer<typeof Term>;
 export type DictionaryEntry = z.infer<typeof DictionaryEntry>;
 export type Review = z.infer<typeof Review>;
