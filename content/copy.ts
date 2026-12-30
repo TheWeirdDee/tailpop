@@ -127,12 +127,14 @@ export const copy = {
       rejected: "Rejected",
       kept: "Kept",
       from: (title: string, line: number, language: string, date: string) => `${title}, line ${line}, ${language}. Saved run, ${date}.`,
-      none: "The first saved run will play here.",
+      said: (approved: string) => `It says ${approved}. Both listeners heard it too.`,
+      clip: (ms: number) => `${seconds(ms)} of speech.`,
+      test: (language: string, name: string, date: string) => `A voice test in ${language}, ${date}. ${name}, who speaks it, confirmed both. Hear all three clips`,
     },
     rejected: {
       label: "Before and after",
-      claim: "Hear the mistake. Then hear the fix.",
-      line: "Every take it throws away stays on the line, with the reason.",
+      claim: "Too long. Then it fits.",
+      line: "The first take runs past its slot, so Tailpop rewords the line and records it again. Both takes stay, with the reason.",
     },
     listeners: {
       label: "Two listeners",

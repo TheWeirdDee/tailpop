@@ -62,6 +62,7 @@ for (const [i, plant] of plants.entries()) {
 
 const space = process.env.TAILPOP_PUBLIC_WORKSPACE;
 if (!space) throw new Error("TAILPOP_PUBLIC_WORKSPACE is not set");
-Object.assign(saved, { home: await homeData(space), savedAt: new Date().toISOString() });
+const home: unknown = JSON.parse(JSON.stringify(await homeData(space)).replaceAll(space, "public"));
+Object.assign(saved, { home, savedAt: new Date().toISOString() });
 save();
 process.stdout.write("Home copy saved.\n");

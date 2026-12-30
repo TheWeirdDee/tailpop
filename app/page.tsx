@@ -2,13 +2,15 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { Leader } from "@/components/leader";
 import { Motion } from "@/components/motion";
-import { BackToBack } from "@/components/player";
+import { BackToBack, Player } from "@/components/player";
 import { lineHref } from "@/components/run";
 import { Icon, LanguageLabel } from "@/components/state";
 import { Marked, TakePlayer, why } from "@/components/take";
 import { date, dateTime } from "@/components/ui";
 import { languageName } from "@/config/languages";
 import { site } from "@/config/site";
+import { checkNumbers } from "@/lib/checks";
+import { numbersApproved } from "@/lib/checks/expect";
 import { copy, seconds } from "@/content/copy";
 import type { Example, TakeView } from "@/lib/db/read";
 import { evidence } from "@/lib/evidence";
@@ -32,13 +34,21 @@ const Screen = ({ id, label, claim, line, children, className = "" }: { id: stri
   </section>
 );
 
-const Strip = ({ view, kept, e }: { view: TakeView; kept: boolean; e: Example }) => (
-  <div className={`cue ${kept ? "good" : "bad"}`}>
-    <p className={`tag ${kept ? "good" : "bad"}`}><Icon name={kept ? "tick" : "cross"} />{kept ? home.hero.kept : home.hero.rejected}</p>
-    <TakePlayer view={view} label={`${kept ? home.hero.kept : home.hero.rejected}, ${languageName(e.language)}`} />
-    <p className={kept ? "text-ink2" : "text-lg"}>{why(view)}</p>
-  </div>
-);
+type Mistake = (typeof evidence.natural)[number];
+
+/** The checks judge the saved transcript here too, so the reason shown is the one a run would give. */
+function Clip({ clip, of }: { clip: Mistake["clips"][number]; of: Mistake }) {
+  const year = numbersApproved(of.approved);
+  const found = checkNumbers({ language: of.language, written: clip.spoken, slotMs: 0, numbers: year, names: [], glossary: [] }, clip.heard[0]?.text ?? "");
+  const tone = found.passed ? "good" : "bad";
+  return (
+    <div className={`cue ${tone}`}>
+      <p className={`tag ${tone}`}><Icon name={found.passed ? "tick" : "cross"} />{found.passed ? copy.review.right : copy.review.wrong}</p>
+      <Player url={clip.audioUrl} peaks={clip.peaks} caption={home.hero.clip(clip.speechMs)} label={`${clip.label}, ${languageName(of.language)}`} />
+      <p className={found.passed ? "text-ink2" : "text-lg"}>{found.passed ? home.hero.said(found.expected) : home.hero.wrongNumber(found.observed, found.expected)}</p>
+    </div>
+  );
+}
 
 const From = ({ e }: { e: Example }) => (
   <p className="hint mt-4"><Link href={lineHref(e.runId, e.line.n, e.language)}>{home.hero.from(e.title, e.line.n, languageName(e.language), date(e.date))}</Link></p>
@@ -50,7 +60,7 @@ function Side({ view, e, kept }: { view: TakeView; e: Example; kept: boolean }) 
     <div className="grid content-start gap-5 border-t-2 pt-5" style={{ borderColor: kept ? "var(--good)" : "var(--signal)" }}>
       <p className={`tag ${kept ? "good" : "bad"}`}><Icon name={kept ? "tick" : "cross"} />{kept ? home.hero.kept : home.hero.rejected}</p>
       <TakePlayer view={view} />
-      {heard && <div className="text-2xl leading-snug lg:text-3xl"><Marked text={heard.transcript} against={`${e.line.written ?? ""} ${view.take.spoken}`} names={e.line.names} lang={e.language} /></div>}
+      {heard && <div className="text-2xl leading-snug lg:text-3xl"><Marked text={heard.transcript} against={`${e.line.written ?? ""} ${view.take.spoken}`} names={e.line.names} lang={e.language} passed={kept} /></div>}
       <p className="text-ink2">{why(view)}</p>
     </div>
   );
@@ -119,6 +129,7 @@ export default async function Home() {
   const { data, savedAt } = await load();
   const { hero, before, heard, slot } = data ?? { hero: null, before: null, heard: null, slot: null };
   const run = data?.finishedRun;
+  const mistake = evidence.natural[0];
   return (
     <>
       <Leader />
@@ -137,17 +148,16 @@ export default async function Home() {
               <p className="hint mt-4">{home.hero.noSignUp}</p>
             </div>
             <div className="cues">
-              {hero ? (
+              {mistake && (
                 <>
                   <div className="cue">
                     <p className="tag">{home.hero.approved}</p>
-                    <p className="font-display text-2xl leading-snug md:text-[1.75rem]">{hero.line.approved}</p>
+                    <p className="font-display text-2xl leading-snug md:text-[1.75rem]">{mistake.approved}</p>
                   </div>
-                  <Strip view={hero.rejected} kept={false} e={hero} />
-                  <Strip view={hero.kept} kept e={hero} />
-                  <From e={hero} />
+                  {mistake.clips.slice(0, 2).map((c) => <Clip key={c.audioUrl} clip={c} of={mistake} />)}
+                  <p className="hint mt-4"><Link href="/evidence">{home.hero.test(languageName(mistake.language), mistake.confirmedBy, date(mistake.on))}</Link></p>
                 </>
-              ) : <p className="cue text-ink2">{home.hero.none}</p>}
+              )}
               {savedAt && <p className="hint mt-2">{home.savedCopy(dateTime(savedAt))}</p>}
             </div>
           </div>

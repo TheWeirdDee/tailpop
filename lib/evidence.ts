@@ -30,7 +30,7 @@ export const Natural = z.object({
   language: z.string(),
   confirmedBy: z.string(),
   on: z.string(),
-  clips: z.array(z.object({ label: z.string(), spoken: z.string(), right: z.boolean(), voice: z.string(), heard: z.array(Heard), audioUrl: z.url() })),
+  clips: z.array(z.object({ label: z.string(), spoken: z.string(), right: z.boolean(), voice: z.string(), heard: z.array(Heard), audioUrl: z.url(), peaks: z.array(z.number()), speechMs: z.number() })),
 });
 
 const Evidence = z.object({

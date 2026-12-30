@@ -19,13 +19,15 @@ export async function homeData(workspaceId: string): Promise<HomeData> {
   const failed = (e: Example, reason: string) => e.rejected.verdict?.reasons.some((r) => r === reason) ?? false;
   const run = runs.find((r) => r.state === "finished");
   const hero = found[0] ?? null;
-  const spoken = found.filter((e) => !(e.rejected.verdict?.reasons.length === 1 && failed(e, "overrun")));
+  const over = (e: Example) => (e.rejected.take.measurement?.overrunMs ?? 0) / (e.rejected.take.measurement?.slotMs ?? 1);
+  /** The longest overrun that was fixed: the one difference anyone can hear, in any language. */
+  const before = found.filter((e) => failed(e, "overrun") && e.kept.take.measurement).sort((a, b) => over(b) - over(a))[0] ?? null;
   return {
     finishedRun: hero ? { id: hero.runId, title: hero.title } : run ? { id: run.id, title: run.title } : null,
     hero,
-    before: spoken.find((e) => e !== hero) ?? spoken[0] ?? null,
+    before,
     heard: found.find((e) => e.rejected.hearings.length === 2) ?? null,
-    slot: found.find((e) => failed(e, "overrun") && e.kept.take.measurement) ?? null,
+    slot: found.find((e) => failed(e, "overrun") && e.kept.take.measurement && e.line.approved !== before?.line.approved) ?? before,
     words: memory.entries.filter((e) => e.source.type === "learned").slice(0, 3),
     comparison: memory.comparison,
     languages: languages.map((l) => ({ code: l.code, name: l.name, label: marks[l.code] ?? null })),
