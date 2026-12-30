@@ -78,11 +78,17 @@ Checks and deploy:
 ```
 npm run typecheck
 npm test
+npm run test:integration
 npm run build
-npx vercel deploy --prod
+npx vercel deploy --prod --build-env TAILPOP_COMMIT=$(git rev-parse HEAD)
+npm run smoke
 ```
 
-The tests need no keys and no network. They judge saved transcripts of real recordings in [tests/fixtures/heard.json](tests/fixtures/heard.json).
+No test needs a key. `npm test` judges saved transcripts of real recordings in [tests/fixtures/heard.json](tests/fixtures/heard.json).
+
+`npm run test:integration` starts a throwaway Postgres and the real workflow engine, then drives the site's own routes: a script goes in, a planted wrong number is caught and fixed, a person approves a line, and a finished track comes out. It also breaks a step halfway, hits the spend limit and resumes, sends 20 requests at once, and tries every door of a private run without its key. ffmpeg is real. Google, ElevenLabs and Blob are stand-ins, so this says nothing about how good the voices are.
+
+`npm run smoke` checks the live site and that it was built from your commit. The footer of every page links to that commit. `npm run smoke -- --take` records one real sentence too.
 
 ## How it works
 
@@ -137,7 +143,7 @@ The diagram and the tables are in [docs/architecture.md](docs/architecture.md).
 
 **System design.** One Next.js app on Vercel. A run is a [Vercel Workflow](https://vercel.com/docs/workflow) that starts three lines at a time, each its own workflow. Every step reads its line from Postgres, does one thing, writes a record and ends. Ids are fixed by run, language, line and take, so a repeated step finds a take or transcript that was already saved instead of paying again. Lines waiting for a person sleep in a workflow of their own until someone answers.
 
-**Audio.** No function accepts or returns audio. Scripts upload from the browser straight to Blob. Steps write takes to Blob and pages play them from there. ffmpeg runs inside the function for measuring, tightening and assembling.
+**Audio.** No function accepts or returns audio. Scripts are sent as text, parsed and saved as lines in Postgres, and the file is not stored. Steps write takes to Blob and pages play them from there. ffmpeg runs inside the function for measuring, tightening and assembling.
 
 **Models and tools.**
 
@@ -160,7 +166,7 @@ The diagram and the tables are in [docs/architecture.md](docs/architecture.md).
 - If the database can't be reached, the home page shows a dated saved copy and other pages say so.
 - Tone marks, spacing and long vowels are folded before words are compared, because listeners spell them differently.
 
-**How to test.** `npm test` runs 94 tests over the number readers, the checks, the retake rules, the ten guardrails, the providers, the script parser and the record shapes. [CI](.github/workflows/ci.yml) runs types, tests and a build on every push to `main`. On the live site, `/try` with a 2 s slot forces the reword path.
+**How to test.** `npm test` runs 94 tests over the number readers, the checks, the retake rules, the ten guardrails, the providers, the script parser and the record shapes. `npm run test:integration` runs 12 more over whole runs ([tests/integration](tests/integration)). [CI](.github/workflows/ci.yml) runs types, both sets of tests and a build on every push to `main`. On the live site, `/try` with a 2 s slot forces the reword path.
 
 ## Evidence
 
@@ -195,7 +201,7 @@ The two Yoruba runs reused 31 and 34 recordings from earlier runs of the same te
 | French | ElevenLabs | Google | ElevenLabs | meaning | Machine-only |
 | Hausa | ElevenLabs | Google | ElevenLabs | meaning, dropped words | Machine-only |
 
-Machine-only means no one who speaks the language has reviewed a full run. A reviewer link changes the label to Human-checked, with the reviewer's name and how many lines they heard.
+Machine-only means no one who speaks the language has reviewed a full run. A reviewer link changes the label to Human-checked, with the name the reviewer typed and how many lines they heard. Tailpop doesn't verify who they are or that they speak the language, and the label says so.
 
 Not offered: Igbo, because the listeners misheard amounts that were spoken correctly. Nigerian Pidgin and Spanish, because they weren't tested enough.
 
@@ -215,10 +221,12 @@ Not offered: Igbo, because the listeners misheard amounts that were spoken corre
 
 ## Built during the event
 
-The first commit is dated 29 Dec 2026. Nothing here existed before the event.
+The event's build window is 1 to 31 December 2026. The first commit is dated 29 Dec 2026. Nothing here existed before the event.
 
 ## Limits
 
+- Audio is stored under long, unguessable public addresses. Anyone who has an address can play it. Scripts are not stored as files.
+- Reviewer names, and the name on an approved line, are whatever the person typed.
 - Tone marks and tone are not judged. A take with the wrong tone can pass. A person has to hear that.
 - A check is only as good as its listener. A line both listeners mishear the same way can pass or fail wrongly.
 - When ElevenLabs speaks, the second listener is also from ElevenLabs. The page says so on those lines.

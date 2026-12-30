@@ -2,8 +2,8 @@
 
 ```mermaid
 flowchart TD
-  U[Browser] -->|script, straight to storage| B[(Vercel Blob)]
-  U -->|start a run| R[Run workflow]
+  U[Browser] -->|script| S[(Postgres)]
+  S --> R[Run workflow]
   R -->|three at a time| D
   subgraph Line workflow
     D[Draft] --> T{Text check, in code}
@@ -23,7 +23,7 @@ flowchart TD
   P -->|approve| K
   P -->|reword| D
   K --> A[Assemble the track]
-  A --> B
+  A --> B[(Vercel Blob)]
   K -->|a respelling that worked| Y[(Dictionary)]
   Y --> D
 ```
@@ -55,6 +55,18 @@ Edit keys and review links are stored as hashes. The key itself is shown once.
 - A take with the same voice, language and text as an earlier one in the workspace is reused, unless it is a deliberate retake.
 - A paid call reserves its estimate first. The real cost replaces it afterwards.
 - Visitors have their own daily limit, so they can't stop a full run.
+- Limits on visitor runs and new workspaces are counted and taken in one transaction behind a Postgres advisory lock, so requests that arrive together can't all slip under them.
+
+## Who can open what
+
+- Scripts are sent in the request, parsed and saved as lines in Postgres. No copy of the file is stored.
+- A run opens for its own workspace. Runs in the public workspace open for everyone. Anything else answers as if the run didn't exist.
+- Audio is in a public Blob store under unguessable addresses. Anyone who has an address can play it.
+- Review links are bearer links. Reviewer names are typed by the reviewer and aren't verified. One link can't replace another link's answers.
+
+## Tests
+
+`npm test` checks the rules, the number readers and the provider replies. `npm run test:integration` starts a throwaway Postgres and the real workflow engine, then drives the site's own routes from a script to a finished track. ffmpeg is real too. Google, ElevenLabs and Blob are stand-ins, so it costs nothing and proves nothing about the voices. `npm run smoke` checks the live site.
 
 ## Layout
 
