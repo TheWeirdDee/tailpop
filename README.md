@@ -1,6 +1,16 @@
 Tailpop listens to every dubbed line against the approved script and re-records the ones that came out wrong.
 
-On 30 Dec 2026 it finished four full runs in Yoruba, French and Hausa: 141 lines, 163 takes. It threw away 32 takes after checking them and handed 10 lines to a person. Every take is playable at **https://tailpop.vercel.app**, including the bad ones.
+**It is live at [tailpop.vercel.app](https://tailpop.vercel.app).** On 30 Dec 2026 it finished four full runs in Yoruba, French and Hausa:
+
+| | |
+| --- | --- |
+| Lines dubbed | 141, in 163 takes |
+| Finished with no person needed | 131 of 141 |
+| Failed a check on the first take | 25, of which the loop fixed 17 by itself |
+| Errors planted on purpose and caught | 16 of 16, a small set picked by hand |
+| Cost of the 39-line French run | $0.23 at list prices |
+
+Every take is playable, including the ones it threw away. The same checks that ran the loop did the counting, and [Evidence](#evidence) says how.
 
 [![ci](https://github.com/TheWeirdDee/tailpop/actions/workflows/ci.yml/badge.svg)](https://github.com/TheWeirdDee/tailpop/actions/workflows/ci.yml)
 
@@ -86,7 +96,7 @@ npm run smoke
 
 No test needs a key. `npm test` judges saved transcripts of real recordings in [tests/fixtures/heard.json](tests/fixtures/heard.json).
 
-`npm run test:integration` starts a throwaway Postgres and the real workflow engine, then drives the site's own routes: a script goes in, a planted wrong number is caught and fixed, a person approves a line, and a finished track comes out. It also breaks a step halfway, hits the spend limit and resumes, sends 20 requests at once, and tries every door of a private run without its key. ffmpeg is real. Google, ElevenLabs and Blob are stand-ins, so this says nothing about how good the voices are.
+`npm run test:integration` starts a throwaway Postgres and the real workflow engine, then drives the site's own routes: a script goes in, a planted wrong number is caught and fixed, a person approves a line, and a finished track comes out. It also breaks steps halfway and checks that no voice is paid for twice, hits the spend limit and resumes, sends 20 requests at once, and tries every door of a private run without its key. ffmpeg is real. Google, ElevenLabs and Blob are stand-ins, so this says nothing about how good the voices are.
 
 `npm run smoke` checks the live site and that it was built from your commit. The footer of every page links to that commit. `npm run smoke -- --take` records one real sentence too.
 
@@ -166,7 +176,7 @@ The diagram and the tables are in [docs/architecture.md](docs/architecture.md).
 - If the database can't be reached, the home page shows a dated saved copy and other pages say so.
 - Tone marks, spacing and long vowels are folded before words are compared, because listeners spell them differently.
 
-**How to test.** `npm test` runs 94 tests over the number readers, the checks, the retake rules, the ten guardrails, the providers, the script parser and the record shapes. `npm run test:integration` runs 12 more over whole runs ([tests/integration](tests/integration)). [CI](.github/workflows/ci.yml) runs types, both sets of tests and a build on every push to `main`. On the live site, `/try` with a 2 s slot forces the reword path.
+**How to test.** `npm test` runs 94 tests over the number readers, the checks, the retake rules, the ten guardrails, the providers, the script parser and the record shapes. `npm run test:integration` runs 16 more over whole runs ([tests/integration](tests/integration)). [CI](.github/workflows/ci.yml) runs types, both sets of tests and a build on every push to `main`. On the live site, `/try` with a 2 s slot forces the reword path.
 
 ## Evidence
 
@@ -201,7 +211,7 @@ The two Yoruba runs reused 31 and 34 recordings from earlier runs of the same te
 | French | ElevenLabs | Google | ElevenLabs | meaning | Machine-only |
 | Hausa | ElevenLabs | Google | ElevenLabs | meaning, dropped words | Machine-only |
 
-Machine-only means no one who speaks the language has reviewed a full run. A reviewer link changes the label to Human-checked, with the name the reviewer typed and how many lines they heard. Tailpop doesn't verify who they are or that they speak the language, and the label says so.
+Machine-only means no one who speaks the language has reviewed a full run. Answers from a reviewer link change the label to Reviewer feedback, with the name the reviewer typed and how many lines they answered. Tailpop doesn't verify who they are or that they speak the language, and the label says so.
 
 Not offered: Igbo, because the listeners misheard amounts that were spoken correctly. Nigerian Pidgin and Spanish, because they weren't tested enough.
 
@@ -225,23 +235,10 @@ The event's build window is 1 to 31 December 2026. The first commit is dated 29 
 
 ## Limits
 
-- Audio is stored under long, unguessable public addresses. Anyone who has an address can play it. Scripts are not stored as files.
-- Reviewer names, and the name on an approved line, are whatever the person typed.
-- Tone marks and tone are not judged. A take with the wrong tone can pass. A person has to hear that.
-- A check is only as good as its listener. A line both listeners mishear the same way can pass or fail wrongly.
-- When ElevenLabs speaks, the second listener is also from ElevenLabs. The page says so on those lines.
-- All three languages are Machine-only. One Yoruba speaker has confirmed a few test clips, not a full run. No Hausa or French speaker has heard anything.
-- Nobody outside the project has tested it yet.
-- The dropped-words check is off for Hausa. It failed 1 of 5 good takes. Of the 17 Hausa lines that passed, 8 had no number, name or fixed term, so only their timing and audio were judged. A Hausa take with under 40% of its words is now refused.
-- Some rejected takes sound nearly right. The rejected take of Yoruba line 3 was judged wrong by a Yoruba speaker on one listen and acceptable on another. Most rejections are for length, not for words.
-- One short missing word, such as "not", can pass, because up to 20% of the words may go unheard.
-- A take approved by a person can run over the start of the next line.
-- Anyone can make a workspace, and all full runs share one daily limit, so a busy day can stop new ones.
-- The clean-take tests are small: 11 Yoruba, 7 French and 5 Hausa takes.
-- French spells endings that aren't pronounced, so a listener can write a different form of the same sound. French line 21 failed four takes on such words. No French speaker has judged it.
-- Yoruba line 39 is with a person because the published translation, with its year in words, doesn't fit its slot.
-- Voices give a different result each time, so a second run won't match the first.
-- A crash in the seconds between a voice answering and the take being saved would pay for that take twice.
-- It runs on free allowances. Google's free tier may use text to improve its products, and heavy use will meet rate limits. The site says this before you type.
+- **Tone is not judged.** A take can have every word right and a tone wrong. A person has to hear that.
+- **No language has had a full review by a speaker.** All three are labelled Machine-only. One Yoruba speaker has confirmed a few clips. Hausa is the weakest of the three.
+- **The checks are as good as the listeners.** If both mishear a line the same way, the verdict can be wrong.
+- **It runs on free allowances**, so a busy day can reach the daily limit. Saved runs always play.
 - It makes audio tracks. It doesn't edit video or match lip movement.
-- Prices and model names are as of 30 Dec 2026.
+
+The details, with the counts behind them, are in [docs/limits.md](docs/limits.md).
