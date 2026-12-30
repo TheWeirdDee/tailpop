@@ -1,6 +1,8 @@
 Tailpop listens to every dubbed line against the approved script and re-records the ones that came out wrong.
 
-**It is live at [tailpop.vercel.app](https://tailpop.vercel.app).** On 30 Dec 2026 it finished four full runs in Yoruba, French and Hausa:
+**It is live at [tailpop.vercel.app](https://tailpop.vercel.app). [Watch the demo](https://youtu.be/pDx6BvqnDIs), 2 min 45 s.**
+
+On 30 Dec 2026 it finished four full runs in Yoruba, French and Hausa:
 
 | | |
 | --- | --- |
