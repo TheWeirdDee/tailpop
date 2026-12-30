@@ -40,8 +40,7 @@ export const copy = {
   },
 
   languageLabels: {
-    human: "Human-checked",
-    humanBy: (names: readonly string[], lines: number) => `Human-checked by ${list(names)}, ${plural(lines, "line")}. Name not verified`,
+    humanBy: (names: readonly string[], lines: number) => `Reviewer feedback on ${plural(lines, "line")}, signed ${list(names)}. Not verified`,
     machine: "Machine-only",
     notOffered: "Not offered",
   },
@@ -258,6 +257,9 @@ export const copy = {
     personWhy: (reason: string) => `${reason}. Listen to the last take, then approve it or change the wording.`,
     ownerOnly: "Only the workspace owner can settle it. Until then its slot stays silent in the track.",
     approvedBy: (name: string) => `Approved by ${name}.`,
+    overlaps: (ms: number, next: number) => `It runs ${seconds(ms)} into line ${next}.`,
+    allowOverlap: "Let it talk over the next line",
+    overlapRefused: (ms: number, next: number) => `This take runs ${seconds(ms)} into line ${next}. Change the wording, or allow the overlap.`,
     yourName: "Your name",
     newWording: "New wording",
     sent: "Sent. The line is moving again.",

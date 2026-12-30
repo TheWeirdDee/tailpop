@@ -1,8 +1,10 @@
-import { and, asc, eq, inArray, sql } from "drizzle-orm";
+import { and, asc, eq, gt, inArray, sql } from "drizzle-orm";
 import { join } from "node:path";
 import { policy } from "@/config/policy";
+import { copy } from "@/content/copy";
 import { judge, reasonFor } from "@/lib/checks";
 import { hasDigits, inWords, numbersIn, showNumber } from "@/lib/checks/numbers";
+import { overlapOf } from "@/lib/checks/overlap";
 import { termHeard } from "@/lib/checks/text";
 import { db } from "@/lib/db/client";
 import { adjust, newId, now, recordBlock, setState, SpendStop, useTool } from "@/lib/db/log";
@@ -15,7 +17,7 @@ import { Hearing, RetakePlan, RouteDecision, Take, type Reason, type Route, type
 import { geminiText, listenersFor, voiceAt } from "@/lib/router/routes";
 import { decide, leadReason, rules, type Decision } from "@/lib/router/rules";
 import { assemble, fit, inFolder, measure, peaks } from "@/lib/tools/audio";
-import { download, fetchStored, store, upload } from "@/lib/tools/blob";
+import { download, fetchStored, findStored, storeOnce, upload } from "@/lib/tools/blob";
 import { draftLine, expectedFor, numberRespellings, type Plan, type Respelling } from "./draft";
 import { draftById, history, loadUnit, takeById, type Loaded } from "./load";
 import { requestKey } from "./key";
@@ -128,22 +130,27 @@ export async function voiceStep(unitId: string, number: number, plan: Plan): Pro
         reusedFrom = same.id;
       }
     }
+    /** Named from the take and its text, so a step that died after paying finds the audio it already has. */
+    const place = `takes/${u.run.id}/${takeId}`;
+    audioUrl ??= await findStored(place, key);
     if (!audioUrl) {
       try {
-        const speech = await useTool(u.place, {
+        await useTool(u.place, {
           tool: "synthesize",
           route: voice,
           input: plan.spoken,
           estimateUsd: speechEstimate(voice.provider, plan.spoken),
           work: () => speak(voice, plan.spoken, u.unit.language),
           outcome: (s) => ({ usd: s.usd, requestId: s.requestId, output: `${s.audio.length} bytes` }),
-        });
-        audioUrl = await useTool(u.place, {
-          tool: "store",
-          route: { provider: "vercel-blob", model: null },
-          input: `${takeId}.mp3`,
-          work: () => store(`takes/${u.run.id}/${takeId}.mp3`, speech.audio, "audio/mpeg"),
-          outcome: (output) => ({ output }),
+          keep: async (s) => {
+            audioUrl = await useTool(u.place, {
+              tool: "store",
+              route: { provider: "vercel-blob", model: null },
+              input: `${takeId}.mp3`,
+              work: () => storeOnce(place, key, s.audio),
+              outcome: (output) => ({ output }),
+            });
+          },
         });
       } catch (error) {
         if (!(error instanceof ProviderError) || plan.voice + 1 >= u.language.voices.length) throw error;
@@ -504,14 +511,18 @@ export async function askAgain(unitId: string): Promise<void> {
   await toPerson(u, "spend-limit", "The new wording is waiting on a spend limit. Send it again later.");
 }
 
-export async function approveStep(unitId: string, name: string): Promise<{ runId: string; language: string } | null> {
+/** The overlap is checked again here, because this is the step that puts the take in the track. */
+export async function approveStep(unitId: string, name: string, allowOverlap = false): Promise<{ runId: string; language: string } | null> {
   "use step";
   const u = await loadUnit(unitId);
   if (u.unit.state !== "needs-person") return null;
   const { takes } = await history(unitId);
   const best = takes.at(-1);
   if (!best) return null;
-  await setState(unitId, u.run.id, "approved-by-person", `${name} approved take ${best.number}.`, {
+  const [next] = await db().select().from(t.line).where(and(eq(t.line.runId, u.run.id), gt(t.line.n, u.line.n))).orderBy(asc(t.line.n)).limit(1);
+  const overlap = overlapOf(u.line, best.measurement?.speechMs ?? 0, next);
+  if (overlap && !allowOverlap) return null;
+  await setState(unitId, u.run.id, "approved-by-person", `${name} approved take ${best.number}.${overlap ? ` ${copy.line.overlaps(overlap.ms, overlap.next)}` : ""}`, {
     keptTakeId: best.id,
     approvedBy: name,
     settledAt: now(),

@@ -128,7 +128,7 @@ A language is offered when a voice can speak it and two listeners from two provi
 ${notOffered.map((l) => `- ${l.name}. ${l.reason}`).join("\n")}
 
 ## Labels
-- Human-checked means people have listened to its lines. The label says who and how many. They type their own names, and Tailpop doesn't verify them.
+- Reviewer feedback means someone with a review link has answered on its lines. The label says how many lines and the name they typed. Tailpop doesn't verify who they are or that they speak the language.
 - Machine-only means no one has reviewed it yet.
 
 ## Checks that are off
@@ -179,7 +179,7 @@ ${Object.entries(guardrails).map(([id, text]) => `- ${id}. ${text}`).join("\n")}
 - QC sheet, on the page, as CSV, or printed.
 - Dictionary, as a CSV you can upload to another workspace.
 
-A line that hasn't passed is silent in the track and left out of the SRT. The QC sheet lists it first. When a person approves it, the track is made again with the line in it.`,
+A line that hasn't passed is silent in the track and left out of the SRT. The QC sheet lists it first. When a person approves it, the track is made again with the line in it. If that take would talk over the next line, it can only be approved by ticking a box that allows it, and the QC sheet says so.`,
   },
   {
     slug: "reviewer-links",

@@ -8,7 +8,7 @@ import {
 } from "./steps";
 
 export const Answer = z.discriminatedUnion("action", [
-  z.object({ action: z.literal("approve"), name: z.string().min(1).max(80) }),
+  z.object({ action: z.literal("approve"), name: z.string().min(1).max(80), allowOverlap: z.boolean().default(false) }),
   z.object({ action: z.literal("reword"), name: z.string().min(1).max(80), text: z.string().min(1).max(2000) }),
 ]);
 export const personHook = defineHook({ schema: Answer });
@@ -88,7 +88,7 @@ export async function personWorkflow(unitId: string) {
   using hook = personHook.create({ token: personToken(unitId) });
   for await (const answer of hook) {
     if (answer.action === "approve") {
-      const place = await approveStep(unitId, answer.name);
+      const place = await approveStep(unitId, answer.name, answer.allowOverlap);
       if (!place) continue;
       await trackStep(place.runId, place.language);
       return;

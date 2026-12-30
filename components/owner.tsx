@@ -48,18 +48,19 @@ export function RaiseLimit({ runId, capUsd, most }: { runId: string; capUsd: num
       }}
     >
       <label className="field"><span>{copy.runs.raise}</span><input className="input" name="cap" type="number" step="0.01" min={capUsd} max={most} defaultValue={Math.min(capUsd + 0.25, most).toFixed(2)} /></label>
-      <button className="btn btn-go" disabled={busy}>{copy.runs.raiseGo}</button>
+      <button type="submit" className="btn btn-go" disabled={busy}>{copy.runs.raiseGo}</button>
       {note}
     </form>
   );
 }
 
 /** A person approves the last take, or rewrites the line and sends it round again. */
-export function PersonForm({ runId, line, language, written, canApprove }: { runId: string; line: number; language: string; written: string; canApprove: boolean }) {
+export function PersonForm({ runId, line, language, written, canApprove, overlap }: { runId: string; line: number; language: string; written: string; canApprove: boolean; overlap: string | null }) {
   const { busy, go, note, router } = useSend();
   const [name, setName] = useState("");
   const [text, setText] = useState(written);
   const [sent, setSent] = useState(false);
+  const [allowOverlap, setAllow] = useState(false);
   useEffect(() => {
     if (!sent) return;
     const again = setInterval(() => router.refresh(), 3000);
@@ -79,7 +80,13 @@ export function PersonForm({ runId, line, language, written, canApprove }: { run
   return (
     <div className="grid gap-4">
       <label className="field max-w-sm"><span>{copy.line.yourName}</span><input className="input" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} /></label>
-      {canApprove && <button type="button" className="btn btn-go justify-self-start" disabled={!ready} onClick={() => answer({ action: "approve" })}>{copy.line.actions.approve}</button>}
+      {canApprove && overlap && (
+        <div>
+          <p className="text-signaltext">{overlap}</p>
+          <label className="flex min-h-11 items-center gap-3"><input type="checkbox" checked={allowOverlap} onChange={(e) => setAllow(e.target.checked)} />{copy.line.allowOverlap}</label>
+        </div>
+      )}
+      {canApprove && <button type="button" className="btn btn-go justify-self-start" disabled={!ready || (overlap !== null && !allowOverlap)} onClick={() => answer({ action: "approve", allowOverlap })}>{copy.line.actions.approve}</button>}
       <label className="field"><span>{copy.line.newWording}</span><textarea className="input" lang={language} value={text} onChange={(e) => setText(e.target.value)} /></label>
       <button type="button" className="btn justify-self-start" disabled={!ready || !text.trim() || (canApprove && text === written)} onClick={() => answer({ action: "reword", text })}>{copy.line.actions.reword}</button>
       {note}
@@ -121,7 +128,7 @@ export function EntryForm({ id, written, spoken, children }: { id: string; writt
         <label className="field"><span>{copy.dictionary.columns[3]}</span><input className="input" name="spoken" defaultValue={spoken} /></label>
         <label className="field"><span>{copy.line.yourName}</span><input className="input" name="name" required minLength={2} /></label>
         <div className="flex gap-2">
-          <button className="btn btn-sm btn-go" disabled={busy}>{copy.dictionary.edit}</button>
+          <button type="submit" className="btn btn-sm btn-go" disabled={busy}>{copy.dictionary.edit}</button>
           <button type="button" className="btn btn-sm" disabled={busy} onClick={() => void go(() => send(`/api/dictionary/${id}`, undefined, "DELETE"), copy.dictionary.saved)}>{copy.dictionary.remove}</button>
         </div>
         {note}

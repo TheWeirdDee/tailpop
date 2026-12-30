@@ -31,6 +31,17 @@ describe("limits under requests that arrive together", () => {
     await settled();
   });
 
+  it("G3 counts an old run that is still working, and frees the place of one that died", async () => {
+    await seed(policy.visitor.running, "running", "someone");
+    await rows("update run set created_at = now() - interval '20 minutes'");
+    await rows("insert into tool_call (id, run_id, data) select 'c' || id, id, '{}' from run");
+    expect(await together(1)).toEqual([429]);
+    await rows("update tool_call set created_at = now() - interval '11 minutes' where run_id = 'run_running1'");
+    expect(await together(2)).toContain(201);
+    await rows("update run set state = 'finished' where id like 'run_running%'");
+    await settled();
+  });
+
   it("stops new workspaces at the day's limit", async () => {
     await rows("insert into workspace (id, key_hash) select 'ws_' || g, 'k' || g from generate_series(1, 97) g");
     const answers = await Promise.all(Array.from({ length: 12 }, () => makeWorkspace(post({}), undefined)));

@@ -3,7 +3,8 @@ import { HookNotFoundError } from "workflow/errors";
 import { z } from "zod";
 import { copy } from "@/content/copy";
 import { db } from "@/lib/db/client";
-import { take, unit } from "@/lib/db/schema";
+import { boardLines } from "@/lib/db/read";
+import { unit } from "@/lib/db/schema";
 import { Answer, personHook, personToken } from "@/lib/machine/workflows";
 import { readableRun } from "@/lib/server/auth";
 import { body, refuse, route } from "@/lib/server/reply";
@@ -20,8 +21,9 @@ export const POST = route<{ params: Promise<{ id: string; line: string }> }>(asy
     .where(and(eq(unit.runId, id), eq(unit.language, language), eq(unit.n, Number(line) || 0)));
   if (!row || row.state !== "needs-person") return refuse(copy.line.notWaiting, 409);
   if (answer.action === "approve") {
-    const [made] = await db().select({ id: take.id }).from(take).where(eq(take.unitId, row.id)).limit(1);
-    if (!made) return refuse(copy.line.nothingToApprove, 409);
+    const asked = (await boardLines(id, language)).find((l) => l.unitId === row.id);
+    if (!asked?.takes.length) return refuse(copy.line.nothingToApprove, 409);
+    if (asked.overlap && !answer.allowOverlap) return refuse(copy.line.overlapRefused(asked.overlap.ms, asked.overlap.next), 409, { overlap: asked.overlap });
   }
   try {
     await personHook.resume(personToken(row.id), answer);

@@ -103,6 +103,10 @@ const answer: typeof fetch = async (target, init) => {
   const url = new URL(request.url);
   if (url.pathname === "/sql") return neon(await request.text());
   if (url.hostname === "blob.test") {
+    const wanted = url.searchParams.get("url");
+    const known = wanted && [...world.files.keys()].find((k) => k.startsWith(`${storeHost}/${wanted}?`));
+    if (known) return Response.json({ url: known, downloadUrl: known, pathname: wanted, size: 1, contentType: "audio/mpeg", contentDisposition: "inline", cacheControl: "", uploadedAt: new Date().toISOString(), etag: "1" });
+    if (wanted) return Response.json({ error: { code: "not_found", message: "The requested blob does not exist" } }, { status: 404 });
     const path = url.searchParams.get("pathname") ?? url.pathname.slice(1);
     const stored = `${storeHost}/${path}?v=${world.files.size}`;
     world.files.set(stored, Buffer.from(await request.arrayBuffer()));

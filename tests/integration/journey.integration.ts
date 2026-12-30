@@ -129,6 +129,29 @@ describe("a script to a finished track", () => {
   });
 });
 
+describe("a take that is too long for its line", () => {
+  it("can't be approved over the next line unless a person allows it, and then says so", async () => {
+    const long = "Sa mère rentre à la maison le soir après une très longue journée de travail au marché du village, puis elle se repose un peu.";
+    await openWorkspace();
+    const id = await start({
+      takeLimit: 1,
+      script: ["line,start,end,speaker,text,text_fr", `1,00:00:00.000,00:00:03.000,narrator,Her mother walks home.,"${long}"`, "2,00:00:03.000,00:00:08.000,narrator,Amina sells rice.,Amina vend du riz."].join("\n"),
+    });
+    const line = async () => (await boardLines(id, "fr"))[0];
+    expect((await line())?.raw).toBe("needs-person");
+    expect((await line())?.overlap?.next).toBe(2);
+    const settle = (allowOverlap?: boolean) => approve(post({ language: "fr", answer: { action: "approve", name: "Ada", allowOverlap } }), at({ id, line: "1" }));
+    const refused = await settle();
+    expect(refused.status).toBe(409);
+    expect(((await refused.json()) as { error: string }).error).toContain("into line 2");
+    expect((await line())?.raw).toBe("needs-person");
+    await vi.waitFor(async () => expect((await settle(true)).status).toBe(200), { timeout: 20_000, interval: 300 });
+    await vi.waitFor(async () => expect((await line())?.raw).toBe("approved-by-person"), { timeout: 20_000, interval: 300 });
+    expect((await rows<{ cause: string }>("select cause from line_event where state = 'approved-by-person'"))[0]?.cause).toContain("into line 2");
+    expect(await (await qcSheet(get("?lang=fr"), at({ id }))).text()).toMatch(/talks_over_next_ms[\s\S]*,\d{4}/);
+  });
+});
+
 describe("when something stops a run", () => {
   it("picks up after a failed step without paying for the take again", async () => {
     await openWorkspace();
@@ -137,6 +160,21 @@ describe("when something stops a run", () => {
     expect(world.breakOn).toBeNull();
     expect((await boardLines(id, "fr")).map((l) => l.raw)).toEqual(["passed", "passed", "passed"]);
     expect(world.calls.voice).toHaveLength(3);
+  });
+
+  it.each(['insert into "take"', 'insert into "tool_call"'])("doesn't pay for a voice twice when it dies on: %s", async (query) => {
+    await openWorkspace();
+    const step = world.say;
+    /** Armed by the first voice call, so the failure lands between paying and saving the take. */
+    world.say = (text) => {
+      if (world.calls.voice.length === 1) world.breakOn = query;
+      return step(text);
+    };
+    const id = await start();
+    expect(world.breakOn).toBeNull();
+    expect((await boardLines(id, "fr")).map((l) => l.raw)).toEqual(["passed", "passed", "passed"]);
+    expect(world.calls.voice).toHaveLength(3);
+    expect(new Set(world.calls.voice).size).toBe(3);
   });
 
   it("stops at the spend limit, makes no more paid calls, and finishes when the limit is raised", async () => {

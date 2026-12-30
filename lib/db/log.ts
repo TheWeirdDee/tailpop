@@ -74,6 +74,8 @@ interface Job<T> {
   estimateUsd?: number;
   work: () => Promise<T>;
   outcome?: (value: T) => { usd?: number; requestId?: string | null; output?: string };
+  /** Saves what was paid for. It runs before anything else can fail, and its time isn't counted as the tool's. */
+  keep?: (value: T) => Promise<void>;
 }
 
 /** Runs a tool, holds its cost against both limits first, and records what happened either way. */
@@ -81,16 +83,19 @@ export async function useTool<T>(place: Place, job: Job<T>): Promise<T> {
   const hold = job.estimateUsd ?? 0;
   if (hold > 0) await reserve(place.runId, place.lane, hold);
   const startedAt = now();
+  let finishedAt: string | null = null;
   let status: ToolCall["status"] = "ok";
   let result: { usd?: number; requestId?: string | null; output?: string } = {};
   try {
     const value = await job.work();
+    finishedAt = now();
     result = job.outcome?.(value) ?? {};
+    await job.keep?.(value);
     return value;
   } catch (error) {
     const kind = error instanceof ProviderError ? error.kind : null;
     status = kind === "timeout" ? "timeout" : kind === "rate-limited" || kind === "quota" ? "rate-limited" : "error";
-    result = { usd: 0, output: error instanceof Error ? error.message.slice(0, 200) : "Failed" };
+    result = { ...result, output: error instanceof Error ? error.message.slice(0, 200) : "Failed" };
     throw error;
   } finally {
     const usd = result.usd ?? 0;
@@ -105,7 +110,7 @@ export async function useTool<T>(place: Place, job: Job<T>): Promise<T> {
       inputRef: job.input.slice(0, 600),
       outputRef: result.output?.slice(0, 600) ?? null,
       startedAt,
-      finishedAt: now(),
+      finishedAt: finishedAt ?? now(),
       costUsd: usd,
       costBasis: usd > 0 ? "estimated" : "none",
       requestId: result.requestId ?? null,

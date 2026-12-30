@@ -2,6 +2,7 @@ import { and, asc, count, desc, eq, inArray, isNotNull, sql } from "drizzle-orm"
 import { cache } from "react";
 import { languageByCode, languages } from "@/config/languages";
 import { policy } from "@/config/policy";
+import { overlapOf, type Overlap } from "@/lib/checks/overlap";
 import { dictionary, ratesFor } from "@/lib/memory";
 import {
   Draft, GuardrailEvent, Hearing, LineState, RetakePlan, Review, RouteDecision, Take, ToolCall, Verdict, type Reason,
@@ -56,6 +57,8 @@ export interface BoardLine {
   reason: Reason | null;
   disagreed: boolean;
   approvedBy: string | null;
+  /** How far the kept take, or the last one, talks over the line after it. */
+  overlap: Overlap | null;
   takes: TakeView[];
   kept: TakeView | null;
 }
@@ -106,7 +109,7 @@ export const boardLines = cache(async (runId: string, language: string): Promise
   const judged = verdicts.map((r) => Verdict.parse(r.data));
   const decided = decisions.map((r) => RouteDecision.parse(r.data));
   const written = drafts.map((r) => Draft.parse(r.data));
-  return units.map(({ unit, line }) => {
+  return units.map(({ unit, line }, i) => {
     const views = takes
       .filter((r) => r.unitId === unit.id)
       .map((r): TakeView => {
@@ -136,6 +139,7 @@ export const boardLines = cache(async (runId: string, language: string): Promise
       reason: unit.reason as Reason | null,
       disagreed: unit.disagreed,
       approvedBy: unit.approvedBy,
+      overlap: overlapOf(line, (kept ?? views.at(-1))?.take.measurement?.speechMs ?? 0, units[i + 1]?.line),
       takes: views,
       kept,
     };
@@ -247,7 +251,7 @@ export interface Label {
   lines: number;
 }
 
-/** A language is human-checked only while there are named answers behind it. */
+/** Says that reviewers have answered, never that they were verified. */
 export const labels = cache(async (runId?: string): Promise<Record<string, Label>> => {
   const reviews = await reviewsOf(runId);
   return Object.fromEntries(

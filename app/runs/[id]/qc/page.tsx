@@ -77,7 +77,7 @@ export default async function Qc({ params, searchParams }: Props) {
               seconds(l.endMs - l.startMs),
               l.kept?.take.measurement ? seconds(l.kept.take.measurement.speechMs) : "–",
               l.takes.length,
-              <span key="s"><StateTag state={l.state} />{l.raw === "needs-person" && l.reason && <><br />{copy.reasons[l.reason]}</>}{l.approvedBy && <><br />{l.approvedBy}</>}</span>,
+              <span key="s"><StateTag state={l.state} />{l.raw === "needs-person" && l.reason && <><br />{copy.reasons[l.reason]}</>}{l.approvedBy && <><br />{l.approvedBy}{l.overlap && <><br />{copy.line.overlaps(l.overlap.ms, l.overlap.next)}</>}</>}</span>,
               <span key="r" className="block min-w-48">{l.takes.filter((v) => v.verdict && v.verdict.outcome !== "passed").map((v) => <span key={v.take.id} className="block">{`${v.take.number}. ${why(v)}`}</span>)}</span>,
               <span key="h" className="block min-w-64">{last?.hearings.map((h) => <span key={h.id} className="block"><span className="hint">{h.listener.model}</span> <span lang={language}>{h.transcript}</span></span>)}</span>,
             ];

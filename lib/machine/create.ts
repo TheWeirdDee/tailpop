@@ -66,8 +66,15 @@ async function insertRun(input: NewRun) {
 }
 
 const hourAgo = sql`now() - interval '1 hour'`;
-/** A visitor run takes under a minute. One that has been going longer than this has died and holds no place. */
-const fresh = sql`now() - interval '6 minutes'`;
+/**
+ * A run holds its place for as long as it is doing something, however old it is. One that has written nothing for ten minutes has died:
+ * the longest a live step can stay quiet, waiting out a provider's limits, is under six.
+ */
+const alive = sql`run.kind = 'try' and run.state = 'running' and greatest(
+  run.created_at,
+  (select max(created_at) from line_event where run_id = run.id),
+  (select max(created_at) from tool_call where run_id = run.id)
+) > now() - interval '10 minutes'`;
 
 /** Adds the run only while both visitor limits have room. The limits are read in the same statement that takes the place. */
 const visitorRun = (run: { id: string; workspaceId: string; kind: string; title: string; rights: Rights; settings: Settings; capUsd: number; visitor: string }) =>
@@ -75,7 +82,7 @@ const visitorRun = (run: { id: string; workspaceId: string; kind: string; title:
     insert into run (id, workspace_id, kind, title, rights, settings, cap_usd, visitor)
     select ${run.id}, ${run.workspaceId}, ${run.kind}, ${run.title}, ${JSON.stringify(run.rights)}::jsonb, ${JSON.stringify(run.settings)}::jsonb, ${run.capUsd}::float8, ${run.visitor}
     where (select count(*) from run where visitor = ${run.visitor} and created_at > ${hourAgo}) < ${policy.visitor.takesPerHour}
-      and (select count(*) from run where kind = 'try' and state = 'running' and created_at > ${fresh}) < ${policy.visitor.running}`);
+      and (select count(*) from run where ${alive}) < ${policy.visitor.running}`);
 
 /** When no run was added, its lines have nothing to belong to, so Postgres refuses them and undoes the whole batch. */
 function lostItsRun(error: unknown): boolean {
@@ -112,7 +119,7 @@ export interface TryInput {
 export async function visitorUse(visitor: string) {
   const [[mine], [running]] = await Promise.all([
     db().select({ n: count() }).from(t.run).where(and(eq(t.run.visitor, visitor), gt(t.run.createdAt, hourAgo))),
-    db().select({ n: count() }).from(t.run).where(and(eq(t.run.kind, "try"), eq(t.run.state, "running"), gt(t.run.createdAt, fresh))),
+    db().select({ n: count() }).from(t.run).where(alive),
   ]);
   return { thisHour: mine?.n ?? 0, running: running?.n ?? 0 };
 }

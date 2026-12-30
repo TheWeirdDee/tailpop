@@ -76,7 +76,7 @@ export default async function LinePage({ params, searchParams }: Props) {
             <p className="hint">{languageName(language)}</p>
             <p lang={language} className="mt-2 text-2xl md:text-3xl">{line.written ?? say.noTranslation}</p>
             {draft?.backTranslation && <><p className="hint mt-4">{say.inEnglish}</p><p className="text-ink2">{draft.backTranslation}</p></>}
-            {line.approvedBy && <p className="mt-3 text-good">{say.approvedBy(line.approvedBy)}</p>}
+            {line.approvedBy && <p className="mt-3 text-good">{say.approvedBy(line.approvedBy)}{line.overlap && ` ${say.overlaps(line.overlap.ms, line.overlap.next)}`}</p>}
           </div>
         </div>
         <div className="mt-8 flex flex-wrap items-start gap-2">
@@ -88,7 +88,7 @@ export default async function LinePage({ params, searchParams }: Props) {
       </div>
       {line.raw === "needs-person" && (
         <Section title={say.person} note={say.personWhy(copy.reasons[line.reason ?? "take-limit"])}>
-          {found.owner ? <PersonForm runId={id} line={line.n} language={language} written={line.written ?? ""} canApprove={Boolean(best)} /> : <p className="text-ink2">{say.ownerOnly}</p>}
+          {found.owner ? <PersonForm runId={id} line={line.n} language={language} written={line.written ?? ""} canApprove={Boolean(best)} overlap={line.overlap && say.overlaps(line.overlap.ms, line.overlap.next)} /> : <p className="text-ink2">{say.ownerOnly}</p>}
         </Section>
       )}
       <Section title={say.takes}>
