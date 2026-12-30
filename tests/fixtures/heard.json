@@ -1,0 +1,205 @@
+{
+ "about": "Real transcripts of real takes, 29 Dec 2026. Text: A Tiny Seed, CC BY 4.0.",
+ "takes": [
+  {
+   "id": "yo.2",
+   "language": "yo",
+   "voice": "spitch",
+   "written": "Orúkọ rẹ̀ ni Wangari.",
+   "scribe": "Orúkọ rẹ̀ ni Wangari.",
+   "gemini": "Oruko re ni Wangari."
+  },
+  {
+   "id": "yo.3",
+   "language": "yo",
+   "voice": "spitch",
+   "written": "Wangari fẹ́ràn láti wà ní ìta.",
+   "scribe": "Wọ́n garri fẹ́ràn láti wà ní ìta.",
+   "gemini": "Wọn gari fẹran lati wa ní ìta."
+  },
+  {
+   "id": "yo.4",
+   "language": "yo",
+   "voice": "spitch",
+   "written": "Ní ọgbà ilé oúnjẹ ẹbí rẹ̀, ó tu ilẹ̀ pẹ̀lú àdá rẹ̀.",
+   "scribe": "Ní ọgbà ilé oúnjẹ ẹbí rẹ̀, ó tú ilẹ̀ pẹ̀lú àdá rẹ̀.",
+   "gemini": "nígbà tí ó gbé ilé oúnjẹ bí i rẹ̀, ó tu ìlẹ̀ pẹ̀lú adá rẹ̀."
+  },
+  {
+   "id": "yo.9",
+   "language": "yo",
+   "voice": "spitch",
+   "written": "Wangari jẹ́ ọlọ́gbọ́n ọmọ, kò lè dúró títí tí ó máa fi lọ sí ilé-ìwé.",
+   "scribe": "Wangari jẹ́ ọlọ́gbọ́n ọmọ, kò lè dúró títí tí ó máa fi lọ sí ilé-ìwé.",
+   "gemini": "Wangari jẹ ọlọgbọ́n ọmọ, kò le dúró títí ó ma fi lọ sí ilé ìwe."
+  },
+  {
+   "id": "yo.14",
+   "language": "yo",
+   "voice": "spitch",
+   "written": "Ó ṣe dáradára ní ilé-ìwé débi pé wọ́n pè wá sí ìlú Amerika láti kàwé.",
+   "scribe": "Ó ṣe dáradára ní ilé ìwé dé bi pé wọ́n pè wá sí ìlú Amẹ́ríkà láti kàwé.",
+   "gemini": "Ó ṣe dáradára ní ilé ìwé débi pé wọn pè wá sí ìlú Amerika láti kawe."
+  },
+  {
+   "id": "yo.23",
+   "language": "yo",
+   "voice": "spitch",
+   "written": "Nígbá tí ó parí ẹ̀kọ́ rẹ̀, ó padà sí Kenya.",
+   "scribe": "Nígbà tí ó parí ẹ̀kọ́ rẹ̀, ó padà sí Kenya.",
+   "gemini": "Nigba ti o pari eko re, o pada si Kenya."
+  },
+  {
+   "id": "yo.26",
+   "language": "yo",
+   "voice": "spitch",
+   "written": "Àwọn obìnrin kò ní igi láti fi dáná.",
+   "scribe": "Àwọn obìnrin kò ní igi láti fi dáná.",
+   "gemini": "Àwọn obìnrin kò ní ìyí láti fi dá ná"
+  },
+  {
+   "id": "yo.30",
+   "language": "yo",
+   "voice": "spitch",
+   "written": "Àwọn obìnrin náà ta àwọn igi náà, wọ́n sì lo owó tí wọ́n rí láti fi tọ́jú ẹbí wọn.",
+   "scribe": "Àwọn obìnrin náà ta àwọn igi náà, wọ́n sì lo owó tí wọ́n rí láti fi tọ́jú ẹbí wọn.",
+   "gemini": "Àwọn obìnrin náà ta àwọn igi náà, wọ́n sì lowo tí wọ́n rí láti fi tójú ẹbí wọn."
+  },
+  {
+   "id": "yo.34",
+   "language": "yo",
+   "voice": "spitch",
+   "written": "Gbogbo ènìyàn ní Afrika ni ó gbọ́ nǹkan tí Wangari ṣe.",
+   "scribe": "Gbogbo ènìyàn ní Áfíríkà ni ó gbọ́ nǹkan tí Wangari ṣe.",
+   "gemini": "Gbogbo eniyan ní Áfíríkà ní ó gbọ́ nkan tí wọ́n ń gári ṣe."
+  },
+  {
+   "id": "yo.39d",
+   "language": "yo",
+   "voice": "spitch",
+   "written": "Wangari kú ní ọ̀dún 2011, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkígbà tí a bá rí igi arẹwà kan.",
+   "scribe": "Wangari kú ní ọdún 2011, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkigbà tí a bá rí igi arẹwà kan.",
+   "gemini": "Wangari ku ní ọdún 2011 ṣùgbọ́n a le ronu nípa rẹ̀ nígbàkigbà tí a bá rí igi àrẹwà kan."
+  },
+  {
+   "id": "yo.39w",
+   "language": "yo",
+   "voice": "spitch",
+   "written": "Wangari kú ní ọdún ẹgbẹ̀rún méjì àti mọ́kànlá, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkígbà tí a bá rí igi arẹwà kan.",
+   "scribe": "Wangari kú ní ọdún ẹgbẹ̀rún méjì àti mọ́kànlá, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkigbà tí a bá rí igi arẹwà kan.",
+   "gemini": "Wọ́n ń gbé kú ní ọdún ẹgbẹ̀rún méjì àti mọ́kànlá ṣùgbọ́n a le rò nípa rẹ̀ nígbàkigbà tí a bá rí igi àrẹwà kan."
+  },
+  {
+   "id": "yoE.39d",
+   "language": "yo",
+   "voice": "eleven_v4",
+   "written": "Wangari kú ní ọ̀dún 2011, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkígbà tí a bá rí igi arẹwà kan.",
+   "scribe": "Wangari kú ní ọdún ẹgbẹ̀rún méjìlélọ́gbọ̀n, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkigbà tí a bá rí igi arẹwà kan.",
+   "gemini": "Wandari ku ní ọdún ẹgbẹrún méjìlé lọ́gọ́rùn-ún, ṣùgbọ́n a le rínu nípa rẹ̀ nígbàkigbà tí a bá rí ìyà rẹ̀ wákan."
+  },
+  {
+   "id": "yoE.39w",
+   "language": "yo",
+   "voice": "eleven_v4",
+   "written": "Wangari kú ní ọdún ẹgbẹ̀rún méjì àti mọ́kànlá, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkígbà tí a bá rí igi arẹwà kan.",
+   "scribe": "Wangari ku ni ọdún ẹgbẹ̀rún méjì àti mọ́kànlá, ṣùgbọ́n a lè ronú nípa rẹ̀ nígbàkigbà tí a bá rí igi arẹwà kan.",
+   "gemini": "Wangari ku ní ọdún ẹgbẹrun méjì àti mọ́kànlá, ṣùgbọ́n a le ronu nípa rẹ̀ nígbàkigbà tí a bá rí igi àrẹwà kan."
+  },
+  {
+   "id": "ha.1",
+   "language": "ha",
+   "voice": "eleven_v4",
+   "written": "Sunan wannan yarinya Wangari Maathai, 'yar kasar Kenya ce a gabashin Afrika.",
+   "scribe": "Sunan wannan yarinya Wangari Maathai, 'yar ƙasar Kenya ce a gabashin Afirka.",
+   "gemini": "Sunan wannan yarinya Wangari Maathai yar kasar Kenya ce a gabashin Afirka."
+  },
+  {
+   "id": "ha.2",
+   "language": "ha",
+   "voice": "eleven_v4",
+   "written": "Ta na sha'awar zama a waje, shi ya sa ta shuka iri a lambun gidansu.",
+   "scribe": "Ta na sha'awar zama a waje, shi ya sa ta shuka iri a lambun gidansu.",
+   "gemini": "Tana sha'awar zama a waje shi ya sa ta shuka iri a lambun gidansu."
+  },
+  {
+   "id": "ha.3",
+   "language": "ha",
+   "voice": "eleven_v4",
+   "written": "Da ta cika shekara bakwai sai yayanta ya rinjayi iyayenta domin ta je makaranta.",
+   "scribe": "Da ta cika shekara bakwai, sai yayanta ya rinjayi iyayenta domin ta je makaranta.",
+   "gemini": "Da ta cika shekara bakwai sai yayanta ya runjayi iyayenta domin ta je makaranta."
+  },
+  {
+   "id": "ha.4",
+   "language": "ha",
+   "voice": "eleven_v4",
+   "written": "Amma kasarta ta canja, manyan gonaki sun hade hade da hanya.",
+   "scribe": "Amma ƙasar ta ta kanja, manyan gonaki sun hadɗe-hadde da hanya.",
+   "gemini": "An makasarta kanja manyan gonaki sun hadde hadde da hanya."
+  },
+  {
+   "id": "ha.5",
+   "language": "ha",
+   "voice": "eleven_v4",
+   "written": "Wangari ta mutu a shekara ta dubu biyu da sha daya, amma mu kan tuna ta duk lokacin da muka ga kyawawan bishiyoyi.",
+   "scribe": "Wangari ta mutu a shekara ta 2011, amma mukan tuna ta duk lokacin da muka ga kyawawan bishiyoyi.",
+   "gemini": "Wangari ta mutu a shekara ta dubu biyu da sha daya amma mu kan tuna ta duk lokacin da muka ga kyawawan bishiyoyi."
+  },
+  {
+   "id": "fr.2",
+   "language": "fr",
+   "voice": "eleven_v4",
+   "written": "Son nom était Wangari.",
+   "scribe": "Son nom était Wangari.",
+   "gemini": "Son nom était Wangari."
+  },
+  {
+   "id": "fr.3",
+   "language": "fr",
+   "voice": "eleven_v4",
+   "written": "Wangari aimait beaucoup être dehors.",
+   "scribe": "Wangari aimait beaucoup être dehors.",
+   "gemini": "Van Gogh aimait beaucoup être dehors."
+  },
+  {
+   "id": "fr.11",
+   "language": "fr",
+   "voice": "eleven_v4",
+   "written": "Quand elle eut sept ans, son grand frère persuada ses parents de la laisser aller à l’école.",
+   "scribe": "Quand elle eut sept ans, son grand frère persuada ses parents de la laisser aller à l'école.",
+   "gemini": "Quand elle eut 7 ans, son grand frère persuada ses parents de la laisser aller à l'école."
+  },
+  {
+   "id": "fr.13",
+   "language": "fr",
+   "voice": "eleven_v4",
+   "written": "Wangari apprenait de plus en plus avec chaque livre qu’elle lisait.",
+   "scribe": "Wangari apprenait de plus en plus avec chaque livre qu'elle lisait.",
+   "gemini": "Wangari apprenait de plus en plus avec chaque livre qu'elle lisait."
+  },
+  {
+   "id": "fr.26",
+   "language": "fr",
+   "voice": "eleven_v4",
+   "written": "Les femmes n’avaient plus de bois pour cuire les aliments.",
+   "scribe": "Les femmes n'avaient plus de bois pour cuire les aliments.",
+   "gemini": "Les femmes n'avaient plus de bois pour cuire les aliments."
+  },
+  {
+   "id": "fr.34",
+   "language": "fr",
+   "voice": "eleven_v4",
+   "written": "Le message de Wangari traversa toute l’Afrique.",
+   "scribe": "Le message de Wangari traversa toute l'Afrique.",
+   "gemini": "Le message de Wangari traversa toute l'Afrique."
+  },
+  {
+   "id": "fr.39",
+   "language": "fr",
+   "voice": "eleven_v4",
+   "written": "Wangari mourut en 2011 mais nous pensons à elle à chaque fois que nous voyons un bel arbre.",
+   "scribe": "Wangari mourut en 2011, mais nous pensons à elle à chaque fois que nous voyons un bel arbre.",
+   "gemini": "Wangari mourut en 2011, mais nous pensons à elle à chaque fois que nous voyons un bel arbre."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+[
+  { "language": "yo", "fault": "number", "approved": "Wangari died in 2011.", "written": "Wangari kú ní ọdún 2011.", "spoken": "Wangari kú ní ọdún ẹgbẹ̀rún méjì àti ogún." },
+  { "language": "yo", "fault": "number", "approved": "One bag of rice costs 48,500 naira.", "written": "Àpò ìrẹsì kan jẹ́ náírà 48,500.", "spoken": "Àpò ìrẹsì kan jẹ́ náírà ẹgbẹ̀rún méjìdínláàádọ́ta àti ẹgbẹ̀ta." },
+  { "language": "yo", "fault": "name", "approved": "Her name was Wangari.", "written": "Orúkọ rẹ̀ ni Wangari.", "spoken": "Orúkọ rẹ̀ ni Wanjiru." },
+  { "language": "yo", "fault": "name", "approved": "Wangari knew what to do.", "written": "Wangari mọ nǹkan tí òun lè ṣe.", "spoken": "Margari mọ nǹkan tí òun lè ṣe." },
+  { "language": "yo", "fault": "dropped-words", "approved": "The women sold the trees and used the money to look after their families.", "written": "Àwọn obìnrin náà ta àwọn igi náà, wọ́n sì lo owó tí wọ́n rí láti fi tọ́jú ẹbí wọn.", "spoken": "Àwọn obìnrin náà ta àwọn igi náà, wọ́n sì lo owó." },
+  { "language": "yo", "fault": "dropped-words", "approved": "In her family’s food garden she broke up the soil with her machete.", "written": "Ní ọgbà ilé oúnjẹ ẹbí rẹ̀, ó tu ilẹ̀ pẹ̀lú àdá rẹ̀.", "spoken": "Ní ọgbà ilé oúnjẹ, ó tu ilẹ̀." },
+  { "language": "fr", "fault": "number", "approved": "Wangari died in 2011.", "written": "Wangari mourut en 2011.", "spoken": "Wangari mourut en 2012." },
+  { "language": "fr", "fault": "number", "approved": "One bag of rice costs 48,500 naira.", "written": "Un sac de riz coûte 48 500 nairas.", "spoken": "Un sac de riz coûte 45 800 nairas." },
+  { "language": "fr", "fault": "name", "approved": "Her name was Wangari.", "written": "Son nom était Wangari.", "spoken": "Son nom était Wanjiru." },
+  { "language": "fr", "fault": "name", "approved": "Wangari knew what to do.", "written": "Wangari savait ce qu’il fallait faire.", "spoken": "Margari savait ce qu’il fallait faire." },
+  { "language": "fr", "fault": "dropped-words", "approved": "People all over the world took notice, and gave her a famous prize.", "written": "Partout dans le monde, les gens s’en aperçurent et lui donnèrent un prix renommé.", "spoken": "Partout dans le monde, les gens s’en aperçurent." },
+  { "language": "fr", "fault": "dropped-words", "approved": "But her mother and father wanted her to stay and help them at home.", "written": "Mais sa mère et son père voulaient qu’elle reste à la maison pour les aider.", "spoken": "Mais sa mère voulait qu’elle reste." },
+  { "language": "ha", "fault": "number", "approved": "Chinedu sent 35 bags back.", "written": "Chinedu ya dawo da buhu 35.", "spoken": "Chinedu ya dawo da buhu 25." },
+  { "language": "ha", "fault": "number", "approved": "The extra transport cost Amina 60,000 naira.", "written": "Karin kudin sufurin ya ci Amina naira 60,000.", "spoken": "Karin kudin sufurin ya ci Amina naira 16,000." },
+  { "language": "ha", "fault": "name", "approved": "That night she told her sister Ngozi what had happened.", "written": "A daren nan ta gaya wa yayarta Ngozi abin da ya faru.", "spoken": "A daren nan ta gaya wa yayarta Zainab abin da ya faru." },
+  { "language": "ha", "fault": "name", "approved": "On 14 March, Chinedu called from a noisy bus park.", "written": "A ranar 14 ga Maris, Chinedu ya kira daga tashar mota.", "spoken": "A ranar 14 ga Maris, Emeka ya kira daga tashar mota." }
+]
