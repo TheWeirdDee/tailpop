@@ -33,7 +33,9 @@ export function why(v: TakeView): string {
   return parts.join(" ") || verdict.reasons.map((r) => `${copy.reasons[r]}.`).join(" ");
 }
 
-export function Marked({ text, against, names, lang }: { text: string; against: string; names: string[]; lang: string }) {
+/** Words the script doesn't have stand out, unless the take passed. */
+export function Marked({ text, against, names, lang, passed = false }: { text: string; against: string; names: string[]; lang: string; passed?: boolean }) {
+  if (passed) return <p lang={lang}>{text}</p>;
   return (
     <p lang={lang}>
       {markMissing(text, against, names).map((w, i) => (
@@ -89,7 +91,7 @@ export function TakeCard({ view, written, names, language }: { view: TakeView; w
         {view.hearings.map((h) => (
           <div key={h.id}>
             <h4 className="hint">{say.heardBy(h.listener.model, copy.providers[h.listener.provider])}</h4>
-            <Marked text={h.transcript || say.heardNothing} against={`${written} ${take.spoken}`} names={names} lang={language} />
+            <Marked text={h.transcript || say.heardNothing} against={`${written} ${take.spoken}`} names={names} lang={language} passed={view.verdict?.outcome === "passed"} />
             {h.sharesProviderWithVoice && <p className="hint">{say.shares}</p>}
           </div>
         ))}
