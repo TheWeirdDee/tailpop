@@ -164,7 +164,7 @@ The diagram and the tables are in [docs/architecture.md](docs/architecture.md).
 | Speak French and Hausa, back up Yoruba | `eleven_v4` | ElevenLabs |
 | Listen | `scribe_v3` | ElevenLabs |
 | Listen | `gemini-transcribe-1` | Google |
-| English back-translation, for people only | Spitch or Gemini, whichever didn't translate | Spitch, Google |
+| English back-translation, for people and to see what a shorter wording lost | Spitch or Gemini, whichever didn't translate. Gemini if Spitch can't answer | Spitch, Google |
 | Measure, tighten, assemble | ffmpeg and ffprobe | local binary |
 
 **Errors and edge cases.**
@@ -176,7 +176,7 @@ The diagram and the tables are in [docs/architecture.md](docs/architecture.md).
 - If the database can't be reached, the home page shows a dated saved copy and other pages say so.
 - Tone marks, spacing and long vowels are folded before words are compared, because listeners spell them differently.
 
-**How to test.** `npm test` runs 94 tests over the number readers, the checks, the retake rules, the ten guardrails, the providers, the script parser and the record shapes. `npm run test:integration` runs 16 more over whole runs ([tests/integration](tests/integration)). [CI](.github/workflows/ci.yml) runs types, both sets of tests and a build on every push to `main`. On the live site, `/try` with a 2 s slot forces the reword path.
+**How to test.** `npm test` runs 94 tests over the number readers, the checks, the retake rules, the ten guardrails, the providers, the script parser and the record shapes. `npm run test:integration` runs 18 more over whole runs ([tests/integration](tests/integration)). [CI](.github/workflows/ci.yml) runs types, both sets of tests and a build on every push to `main`. On the live site, `/try` with a 2 s slot forces the reword path.
 
 ## Evidence
 
@@ -238,7 +238,7 @@ The event's build window is 1 to 31 December 2026. The first commit is dated 29 
 - **Tone is not judged.** A take can have every word right and a tone wrong. A person has to hear that.
 - **No language has had a full review by a speaker.** All three are labelled Machine-only. One Yoruba speaker has confirmed a few clips. Hausa is the weakest of the three.
 - **The checks are as good as the listeners.** If both mishear a line the same way, the verdict can be wrong.
-- **It runs on free allowances**, so a busy day can reach the daily limit. Saved runs always play.
+- **It runs on free allowances**, so a busy day can reach the daily limit. Saved runs always play. The free Spitch credit ran out on 30 Dec 2026, so new Yoruba lines are spoken by the backup voice, ElevenLabs. That is the fallback working as designed.
 - It makes audio tracks. It doesn't edit video or match lip movement.
 
 The details, with the counts behind them, are in [docs/limits.md](docs/limits.md).

@@ -16,11 +16,14 @@ const seed = (n: number, state: string, visitor: string) =>
 
 describe("limits under requests that arrive together", () => {
   it("G3 lets exactly the allowed number of visitor runs start", async () => {
+    let release = () => {};
+    world.hold = new Promise((resolve) => (release = resolve));
     const answers = await together(20);
     expect(answers.filter((s) => s === 201)).toHaveLength(policy.visitor.running);
     expect(answers.filter((s) => s === 429)).toHaveLength(20 - policy.visitor.running);
     const made = await rows<{ runs: string; units: string }>("select (select count(*) from run) runs, (select count(*) from unit) units");
     expect(made[0]).toEqual({ runs: String(policy.visitor.running), units: String(policy.visitor.running) });
+    release();
     await settled();
   });
 

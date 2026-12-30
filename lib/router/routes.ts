@@ -23,7 +23,7 @@ export function listenersFor(voice: Provider): ListenerPair {
   return { first, second, secondSharesVoice: second.provider === voice };
 }
 
-/** The translator and the back-translator never share a provider. */
+/** The translator and the back-translator don't share a provider, unless Spitch is down and Gemini has to do both. */
 export const backTranslatorFor = (translator: Provider): Route =>
   translator === "google" ? spitchTranslate : geminiText;
 

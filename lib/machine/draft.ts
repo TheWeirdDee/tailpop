@@ -4,7 +4,7 @@ import { chatResidue, lostWords, namesApproved, namesShared, numbersApproved, nu
 import { inWords, numbersIn, sayNumber, showNumber } from "@/lib/checks/numbers";
 import { edits, fold, termHeard } from "@/lib/checks/text";
 import { db } from "@/lib/db/client";
-import { now, recordBlock, useTool } from "@/lib/db/log";
+import { now, recordBlock, SpendStop, useTool } from "@/lib/db/log";
 import * as t from "@/lib/db/schema";
 import { Blocked } from "@/lib/guardrails";
 import { dictionary, entriesFor, markUsed, rateOf, respell } from "@/lib/memory";
@@ -87,13 +87,18 @@ export function textFaults(u: Loaded, draft: Draft, entries: DictionaryEntry[], 
   if (from) {
     if (draft.written.length > from.written.length * 0.95)
       faults.push({ reason: "overrun", what: `it has ${draft.written.length} characters and the longer line had ${from.written.length}` });
-    const lost = lostWords(u.line.approved, from.backTranslation ?? "", draft.backTranslation ?? from.backTranslation ?? "");
-    if (lost.length) faults.push({ reason: "words-dropped", what: `it lost ${lost.join(", ")}` });
+    if (from.backTranslation && draft.backTranslation) {
+      const lost = lostWords(u.line.approved, from.backTranslation, draft.backTranslation);
+      if (lost.length) faults.push({ reason: "words-dropped", what: `it lost ${lost.join(", ")}` });
+    } else faults.push({ reason: "meaning-changed", what: "nothing could check that it keeps the meaning" });
   }
   return faults;
 }
 
-/** Shown to people. It never decides a line, so a failed back-translation is left empty. */
+/**
+ * Shown to people, and used to see whether a shorter wording lost a fact. When Spitch can't answer, Gemini does.
+ * When neither can, it is left empty, and a shorter wording is then refused because nothing checked it.
+ */
 export async function backTranslate(u: Loaded, text: string, route: Route): Promise<string> {
   if (!text.trim()) return "";
   try {
@@ -112,8 +117,9 @@ export async function backTranslate(u: Loaded, text: string, route: Route): Prom
       },
       outcome: (r) => ({ usd: r.usd, requestId: r.requestId, output: r.english }),
     }).then((r) => r.english);
-  } catch {
-    return "";
+  } catch (error) {
+    if (error instanceof SpendStop) throw error;
+    return route.provider === "spitch" ? backTranslate(u, text, geminiText) : "";
   }
 }
 

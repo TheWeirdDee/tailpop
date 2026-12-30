@@ -152,6 +152,24 @@ describe("a take that is too long for its line", () => {
   });
 });
 
+describe("a shorter wording when Spitch has no credit left, as on 30 Dec 2026", () => {
+  const full = "She paid 2,500 naira for three bags of rice and carried them home alone.";
+  const long = "Elle a payé 2500 nairas pour trois sacs de riz et les a ramenés seule à la maison.";
+  const tight = ["line,start,end,speaker,text", `1,00:00:00.000,00:00:02.000,narrator,"${full}"`].join("\n");
+
+  it.each([
+    ["Gemini reads it back and finds what it lost", (prompt: string) => (prompt.includes("maison") ? full : "2500, 3 rice")],
+    ["nothing can read it back", (prompt: string) => (prompt.includes("maison") ? full : null)],
+  ])("is refused before it is voiced: %s", async (_name, english) => {
+    Object.assign(world, { draft: long, shorter: "2500, trois riz", english });
+    await openWorkspace();
+    const id = await start({ script: tight });
+    const [line] = await boardLines(id, "fr");
+    expect([line?.raw, line?.takes.length]).toEqual(["needs-person", 1]);
+    expect(world.calls.voice).toEqual([long]);
+  });
+});
+
 describe("when something stops a run", () => {
   it("picks up after a failed step without paying for the take again", async () => {
     await openWorkspace();

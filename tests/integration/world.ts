@@ -26,6 +26,12 @@ export const world = {
   browser,
   /** What the voice really says when it is given a text. Tests swap this to plant a mistake. */
   say: (text: string): string => text,
+  /** Gemini waits for this before it answers, so a test can keep runs going. */
+  hold: Promise.resolve(),
+  /** Gemini's stand-in as a translator: the first draft, the shorter one, and what a text means in English. */
+  draft: "",
+  shorter: "",
+  english: (_prompt: string): string | null => "A literal translation.",
   /** Makes the next query that contains this text fail, as if the database dropped out. */
   breakOn: null as string | null,
   calls: { voice: [] as string[], listen: 0, write: 0 },
@@ -93,8 +99,14 @@ async function google(body: string): Promise<Response> {
   const { input, response_format } = JSON.parse(body) as { input: string | { data: string }[]; response_format?: { schema: { properties: object } } };
   if (typeof input !== "string") return said(heard(Buffer.from(input[0]?.data ?? "", "base64")));
   world.calls.write++;
+  await world.hold;
   const fields = response_format?.schema.properties ?? {};
-  if ("english" in fields) return said(JSON.stringify({ english: "A literal translation." }));
+  if ("english" in fields) {
+    const english = world.english(input);
+    return english === null ? new Response("down", { status: 400 }) : said(JSON.stringify({ english }));
+  }
+  if ("names" in fields) return said(JSON.stringify({ written: world.draft, names: [] }));
+  if ("written" in fields) return said(JSON.stringify({ written: world.shorter }));
   throw new Error(`No stand-in for a reply with ${Object.keys(fields).join(", ")}`);
 }
 
@@ -127,6 +139,7 @@ const answer: typeof fetch = async (target, init) => {
     if (!(file instanceof Blob)) throw new Error("The listener was sent no file");
     return Response.json({ text: heard(new Uint8Array(await file.arrayBuffer())), language_code: "fra" });
   }
+  if (url.hostname === "api.spitch.app") return Response.json({ error: { code: "insufficient_credits" } }, { status: 402 });
   throw new Error(`A test tried to reach ${url.hostname}`);
 };
 
@@ -147,6 +160,8 @@ beforeEach(async () => {
   browser.cookies.clear();
   browser.ip = "203.0.113.1";
   world.say = (text) => text;
+  world.english = () => "A literal translation.";
+  world.hold = Promise.resolve();
   world.breakOn = null;
   world.calls = { voice: [], listen: 0, write: 0 };
   world.files.clear();
