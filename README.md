@@ -238,7 +238,7 @@ The event's build window is 1 to 31 December 2026. The first commit is dated 29 
 - **Tone is not judged.** A take can have every word right and a tone wrong. A person has to hear that.
 - **No language has had a full review by a speaker.** All three are labelled Machine-only. One Yoruba speaker has confirmed a few clips. Hausa is the weakest of the three.
 - **The checks are as good as the listeners.** If both mishear a line the same way, the verdict can be wrong.
-- **It runs on free allowances**, so a busy day can reach the daily limit. Saved runs always play. The free Spitch credit ran out on 30 Dec 2026, so new Yoruba lines are spoken by the backup voice, ElevenLabs. That is the fallback working as designed.
+- **It runs on free allowances**, so a busy day can reach the daily limit. Saved runs always play. The free Spitch credit ran out on 30 Dec 2026, so new Yoruba lines are spoken by the backup voice, ElevenLabs, and more of them may end with a person.
 - It makes audio tracks. It doesn't edit video or match lip movement.
 
 The details, with the counts behind them, are in [docs/limits.md](docs/limits.md).

@@ -5,7 +5,7 @@ import { StateTag, toneOf } from "@/components/state";
 import { TakeCard } from "@/components/take";
 import { TryForm } from "@/components/try-form";
 import { Page, Section, span } from "@/components/ui";
-import { languages, languageName } from "@/config/languages";
+import { languages, languageName, tryFirst } from "@/config/languages";
 import { policy } from "@/config/policy";
 import { copy, seconds } from "@/content/copy";
 import { boardLines, draftsOf, runHead, traceOf } from "@/lib/db/read";
@@ -62,7 +62,7 @@ export default async function Try({ searchParams }: { searchParams: Promise<{ ru
     <Page title={say.title} lede={say.lede}>
       <div className="grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-16">
         <div className="lg:sticky lg:top-8 lg:self-start">
-          <TryForm languages={languages.map(({ code, name }) => ({ code, name }))} chips={say.sentences} busy={shown?.run.state === "running"} />
+          <TryForm first={tryFirst} languages={languages.map(({ code, name }) => ({ code, name }))} chips={say.sentences} busy={shown?.run.state === "running"} />
           <p className="hint mt-4">{`${say.takesLeft(Math.max(0, policy.visitor.takesPerHour - use.thisHour))} ${say.publicNote}`}</p>
         </div>
         <div className="grid content-start gap-10">{run ? <Result id={run} /> : <Section title={say.how}><ol className="grid gap-3 text-lg text-ink2">{say.stages.map((s, i) => <li key={s} className="flex gap-4 border-b border-soft pb-3"><span className="mono text-ink3">{i + 1}</span>{s}</li>)}</ol></Section>}</div>

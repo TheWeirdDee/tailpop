@@ -98,6 +98,9 @@ export const notOffered: NotOffered[] = [
   { code: "es", name: "Spanish", reason: "Its wrong-amount test wasn't finished on every voice." },
 ];
 
+/** What "Try it" opens on. French, while new Yoruba lines have only their backup voice. */
+export const tryFirst = "fr";
+
 export const languageByCode = (code: string) => languages.find((l) => l.code === code);
 export const languageName = (code: string) =>
   languageByCode(code)?.name ?? notOffered.find((l) => l.code === code)?.name ?? code;

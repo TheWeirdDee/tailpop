@@ -6,10 +6,10 @@ import { policy } from "@/config/policy";
 import { copy, seconds } from "@/content/copy";
 import { send } from "./send";
 
-export function TryForm({ languages, chips, busy }: { languages: { code: string; name: string }[]; chips: readonly string[]; busy: boolean }) {
+export function TryForm({ languages, first, chips, busy }: { languages: { code: string; name: string }[]; first: string; chips: readonly string[]; busy: boolean }) {
   const router = useRouter();
   const [text, setText] = useState("");
-  const [language, setLanguage] = useState(languages[0]?.code ?? "");
+  const [language, setLanguage] = useState(first);
   const [slotMs, setSlot] = useState<number>(policy.trySlotMs.default);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState<string | null>(null);
