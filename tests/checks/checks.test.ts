@@ -123,6 +123,10 @@ describe("what a line must say", () => {
   it("allows numbers the English implies", () => {
     expect(numbersInvented("fr", "In the 1960s she planted a hundred trees.", "Dans les années 1960, elle planta cent arbres.")).toEqual([]);
     expect(numbersInvented("ha", "Welcome to the 21st century.", "Barka da zuwa karni na 21.")).toEqual([]);
+    expect(numbersInvented("fr", "Amina sells rice in a small shop in Kano.", "Amina vend du riz dans une petite boutique à Kano.")).toEqual([]);
+    expect(numbersInvented("fr", "Amina sells rice.", "Amina vend 2 sacs de riz.")).toEqual([2]);
+    expect(numbersInvented("yo", "Her mother counted the money twice.", "Ìyá rẹ̀ ka owó lẹ́ẹ̀mejì.")).toEqual([]);
+    expect(numbersInvented("yo", "Her mother counted the money twice.", "Ìyá rẹ̀ ka 2 lẹ́ẹ̀mejì.")).toEqual([2]);
     expect(numbersInvented("ha", "The SMS shows the number of bags.", "SMS na nuna buhu 4.")).toEqual([4]);
   });
   it("rejects a number nobody wrote", () => {

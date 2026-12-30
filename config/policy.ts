@@ -24,7 +24,7 @@ export const policy = {
   googleTimeoutMs: 30_000,
   providerWaitMaxMs: 65_000,
   /** Raised whenever a check changes what it accepts. Runs are only compared with runs of the same version. */
-  checksVersion: 5,
+  checksVersion: 6,
   /** The oldest version whose verdicts still count as evidence. Later versions are stricter, and what the older ones let through is listed on the evidence page. */
   countedFrom: 2,
 

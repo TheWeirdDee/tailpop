@@ -87,7 +87,7 @@ interface Grammar {
 const grammars: Record<string, Grammar> = {
   yo: { say: yoruba, thousand: "egberun", thousandFirst: true, and: ["ati"], loose: ["kan", "igba", "ogun", "ogbon"], extra: { eji: 2, eta: 3 } },
   ha: { say: hausa, thousand: "dubu", thousandFirst: true, and: ["da"], loose: ["daya", "tara"], extra: { metan: 200 } },
-  fr: { say: french, thousand: "mille", thousandFirst: false, and: ["et"], loose: ["un", "neuf"], extra: { une: 1 } },
+  fr: { say: french, thousand: "mille", thousandFirst: false, and: ["et"], loose: ["un", "une", "neuf"], extra: { une: 1 } },
   en: { say: english, thousand: "thousand", thousandFirst: false, and: ["and"], loose: ["one"], extra: {} },
 };
 
@@ -178,6 +178,14 @@ export const maybeNumbers = (language: string, text: string): number[] =>
   find(language, tokensOf(language, text))
     .filter((f) => f.loose)
     .map((f) => f.value);
+
+const times: Record<string, [string, number][]> = { yo: [["lẹ́ẹ̀kan", 1], ["lẹ́ẹ̀mejì", 2], ["lẹ́ẹ̀mẹta", 3]] };
+
+/** "Once", "twice" and "three times", where a language says them in one word that isn't a number. */
+export function timesIn(language: string, text: string): number[] {
+  const tokens = tokensOf(language, text);
+  return (times[language] ?? []).flatMap(([word, n]) => tokens.filter((t) => t === tokensOf(language, word)[0]).map(() => n));
+}
 
 /** Words with each spoken number collapsed to digits, so "2011" and its spoken form compare equal. */
 export function comparable(language: string, text: string): string[] {

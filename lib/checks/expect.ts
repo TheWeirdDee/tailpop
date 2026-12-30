@@ -1,4 +1,4 @@
-import { maybeNumbers, numbersIn } from "./numbers";
+import { maybeNumbers, numbersIn, timesIn } from "./numbers";
 import { edits, fold } from "./text";
 
 export interface Term {
@@ -101,6 +101,11 @@ export function numbersMissing(language: string, wanted: readonly number[], text
 /** Numbers in a translation that the English doesn't have. A translator that adds "4" to "the number of bags" has made it up. */
 export function numbersInvented(language: string, approved: string, written: string): number[] {
   const allowed = [...numbersApproved(approved), ...implied(approved)];
+  /** A line that already says "twice" in a word has used up the 2 that "twice" allows. */
+  for (const n of timesIn(language, written)) {
+    const at = allowed.indexOf(n);
+    if (at >= 0) allowed.splice(at, 1);
+  }
   return numbersIn(language, written).filter((n) => {
     const at = allowed.indexOf(n);
     if (at >= 0) allowed.splice(at, 1);

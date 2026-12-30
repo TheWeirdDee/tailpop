@@ -30,7 +30,7 @@ export const draftPrompt = (a: DraftAsk) =>
     rule,
     `Use natural, correct ${languageName(a.language)} spelling${a.language === "yo" ? " with every tone mark and under-dot" : ""}.`,
     `It should fit about ${a.budgetChars} characters, because it has a fixed time slot. Never drop a fact to fit.`,
-    "Write every number that is in the English as digits, with the same value. Never add a number the English doesn't have. Translate everything else, including the names of months and days. Leave nothing out and add nothing.",
+    "Write every number that is in the English as digits, with the same value. Never add a number the English doesn't have. Words such as \"once\", \"twice\" and \"first\" are not numbers, so translate them as words. Translate everything else, including the names of months and days. Leave nothing out and add nothing.",
     style[a.language] ?? "",
     `"names" lists each person or place in the English with the form used in your line.`,
     a.failed.length ? `The last draft was refused: ${a.failed.join("; ")}. Fix that.` : "",
